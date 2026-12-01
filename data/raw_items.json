@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-01T13:02:14.952162+00:00",
-  "duration_s": 68.06,
-  "sources_ok": 38,
-  "sources_fail": 3,
+  "fetched_at": "2026-12-01T16:09:57.367957+00:00",
+  "duration_s": 61.88,
+  "sources_ok": 39,
+  "sources_fail": 2,
   "stale_sources": [
     {
       "id": "yt_bvb_nachrichten",
@@ -12,14 +12,14 @@
     {
       "id": "reddit_soccer_bvb",
       "newest_item": "2026-11-10T14:20:25+00:00",
-      "days_silent": 20,
-      "fail_runs": 192
+      "days_silent": 21,
+      "fail_runs": 193
     },
     {
       "id": "reddit_bvb",
       "newest_item": "2026-11-17T10:27:46+00:00",
       "days_silent": 14,
-      "fail_runs": 144
+      "fail_runs": 145
     }
   ],
   "items": [
@@ -332,18 +332,19 @@
       "kind": "rss"
     },
     {
-      "id": "e4a233fd197aba23",
-      "title": "Schalkes Saisonstart des Grauens - und was dennoch Hoffnung macht",
-      "summary": "Schalke taumelt nach dem 1:8 in Paderborn Richtung Negativrekorde - ausgerechnet vor dem Revierderby gegen den BVB. Doch trotz der erschreckenden Zahlen gibt es für Miron Muslic und Co. einen Hoffnungsschimmer.",
-      "url": "https://www.kicker.de/schalkes-saisonstart-des-grauens-und-was-dennoch-hoffnung-macht-1276466/artikel#omrss",
-      "published": "2026-11-30T10:37:19+00:00",
-      "source_id": "kicker_bundesliga",
-      "source_name": "kicker Bundesliga",
+      "id": "fc97e2e07808113b",
+      "title": "BVB-Spiel am Mittwoch vorverlegt: Anpfiff plötzlich früher",
+      "summary": "Planänderung beim BVB: Im Kampf um den Einzug in die Endrunde muss die U19 mit einer neuen Anstoßzeit leben.",
+      "url": "https://www.ruhr24.de/bvb/bvb-termin-uefa-youth-league-u19-inter-mailand-vorverlegt-nachwuchs-wann-borussia-dortmund-94617336.html",
+      "published": "2026-12-01T14:25:17+00:00",
+      "source_id": "ruhr24_bvb",
+      "source_name": "RUHR24 BVB",
       "tier": 2,
-      "credibility": 8,
-      "host": "www.kicker.de",
+      "credibility": 7,
+      "host": "www.ruhr24.de",
       "lang": "de",
-      "kind": "rss"
+      "kind": "rss",
+      "image": "https://www.ruhr24.de/assets/images/45/85/45085698-die-bvb-u19-ist-international-gefordert-24GRaAY4bxef.jpg"
     },
     {
       "id": "6047e46c7370dc20",
@@ -419,51 +420,6 @@
       "lang": "de",
       "kind": "rss",
       "image": "https://www.ruhr24.de/assets/images/45/76/45076768-vereinslogos-fc-schalke-04-borussia-dortmund-veltins-arena-2o3Wpe2jRBef.jpg"
-    },
-    {
-      "id": "fde1d1fdfa560e04",
-      "title": "Verkaufsoffener Sonntag am 6. Dezember in NRW: Diese Städte öffnen zum 2. Advent",
-      "summary": "Wer am Nikolaustag in NRW einkaufen möchte, bekommt reichlich Gelegenheit dazu. Dortmund und 51 weitere Städte öffnen ihre Geschäfte.",
-      "url": "https://www.ruhr24.de/nrw/freizeit-in-nrw/nrw-verkaufsoffener-sonntag-nikolaus-6-dezember-staedte-2-advent-dortmund-weihnachtsmarkt-94615338.html",
-      "published": "2026-12-01T06:53:00+00:00",
-      "source_id": "ruhr24_bvb",
-      "source_name": "RUHR24 BVB",
-      "tier": 2,
-      "credibility": 7,
-      "host": "www.ruhr24.de",
-      "lang": "de",
-      "kind": "rss",
-      "image": "https://www.ruhr24.de/assets/images/36/487/36487490-der-weihnachtsmarkt-dortmund-mit-blick-auf-die-kleppingstrasse-2ky9jw4U2Oef.jpg"
-    },
-    {
-      "id": "fc606739adb719aa",
-      "title": "Brisante Fährmann-Vermutung: BVB-Fans sind neidisch auf Schalke-Zustände",
-      "summary": "Vor dem Derby sorgt Ex-Schalker Ralf Fährmann für Zündstoff: Der BVB wirke „steril“, Schalke sei näher an den Fans. Was dahintersteckt.",
-      "url": "https://www.ruhr24.de/bvb/bvb-derby-fc-schalke-04-ralf-faehrmann-fans-fannaehe-oeffentliches-training-s04-borussia-dortmund-94616269.html",
-      "published": "2026-12-01T06:01:00+00:00",
-      "source_id": "ruhr24_bvb",
-      "source_name": "RUHR24 BVB",
-      "tier": 2,
-      "credibility": 7,
-      "host": "www.ruhr24.de",
-      "lang": "de",
-      "kind": "rss",
-      "image": "https://www.ruhr24.de/assets/images/45/64/45064670-ex-schalker-ralf-faehrmann-spricht-ueber-das-anstehende-derby-gegen-den-bvb-2vteylFuB6ef.jpg"
-    },
-    {
-      "id": "c8a009a7de62dd9c",
-      "title": "Vor BVB-Duell: Schmeißt Schalke jetzt Muslic raus?",
-      "summary": "Paderborn vermöbelt Schalke mit 8:1. Muss Trainer Miron Muslic vor dem Derby gegen den BVB gehen? Die Antwort des S04 fällt deutlich aus.",
-      "url": "https://www.ruhr24.de/bvb/bvb-schalke-04-derby-miron-muslic-trainer-entlassung-news-aktuell-baumann-borussia-dortmund-94616138.html",
-      "published": "2026-11-30T20:24:02+00:00",
-      "source_id": "ruhr24_bvb",
-      "source_name": "RUHR24 BVB",
-      "tier": 2,
-      "credibility": 7,
-      "host": "www.ruhr24.de",
-      "lang": "de",
-      "kind": "rss",
-      "image": "https://www.ruhr24.de/assets/images/45/54/45054673-schalke-trainer-miron-muslic-und-das-bvb-wappen-2nIf3B6bl5ef.jpg"
     },
     {
       "id": "be44174e471624a4",
@@ -1049,6 +1005,21 @@
       "lang": "de",
       "kind": "rss",
       "image": "https://www.schwatzgelb.de/imager/assets/1194692/IMG_4352_a12e44e3210bc53d16e237a7c4555e81.JPG"
+    },
+    {
+      "id": "2e4c9875a65e1d1c",
+      "title": "Manchester United track 12-goal La Liga sensation ahead of potential transfer",
+      "summary": "Bayern Munich, Borussia Dortmund, Manchester United, and several other European heavyweights are reportedly keeping close tabs on Moroccan striker Yassir Zabiri, who has emerged as one of Spanish football&#8217;s most exciting young attacking talents. The 21-year-old has enjoyed a sensational campaign with Racing Santander, scoring 12 goals in 14 La Liga appearances and attracting considerable [&#8230;] The post Manchester United track 12-goal La Liga sensation ahead of potential transfer appear",
+      "url": "https://www.caughtoffside.com/2026/12/01/manchester-united-track-12-goal-la-liga-sensation-ahead-of-potential-transfer/",
+      "published": "2026-12-01T16:00:00+00:00",
+      "source_id": "caughtoffside",
+      "source_name": "CaughtOffside",
+      "tier": 4,
+      "credibility": 5,
+      "host": "www.caughtoffside.com",
+      "lang": "en",
+      "kind": "rss",
+      "image": "https://icdn.caughtoffside.com/2026/09/COS-FeaturedHero-Image-Templates-2026-09-23T095903.086.jpg"
     },
     {
       "id": "23c6e1e7f1d788c8",
@@ -48576,18 +48547,19 @@
       "kind": "rss"
     },
     {
-      "id": "4eb2ed7f84a91b41",
-      "title": "Frankfurts Plan gegen Dortmund: Alles auf die Karte Atubolu setzen?",
-      "summary": "Vier Pflichtspiele in Folge war Eintracht Frankfurt nahe dran, Borussia Dortmund ein Bein zu stellen. Am Mittwoch im DFB-Pokal-Achtelfinale klingt ein Gleichstand nach 120 Minuten aufgrund von Elfmeterkiller Noah Atubolu verlockend, aber Trainer Adi Hütter reicht das nicht.",
-      "url": "https://www.kicker.de/frankfurts-plan-gegen-dortmund-alles-auf-die-karte-atubolu-setzen-1276565/artikel#omrss",
-      "published": "2026-11-30T14:02:18+00:00",
-      "source_id": "kicker_pokal",
-      "source_name": "kicker DFB-Pokal",
+      "id": "e0b85d3b9a7f6a74",
+      "title": "Could Southampton- and AC Milan-linked Dortmund youngster end up at Elversberg?",
+      "summary": "SV Elversberg have emerged as a potential destination for Borussia Dortmund defender Luca Reggiani, who has previously been linked with Southampton and AC Milan.",
+      "url": "https://bulinews.com/southampton-and-milan-linked-dortmund-youngster-end-elversberg",
+      "published": "2026-12-01T13:14:00+00:00",
+      "source_id": "bulinews_bvb",
+      "source_name": "Bulinews Dortmund",
       "tier": 2,
-      "credibility": 8,
-      "host": "www.kicker.de",
-      "lang": "de",
-      "kind": "rss"
+      "credibility": 7,
+      "host": "bulinews.com",
+      "lang": "en",
+      "kind": "rss",
+      "image": "https://bulinews.com/i/1280/22640.jpg"
     },
     {
       "id": "fc1b48c7029428db",
@@ -49323,21 +49295,6 @@
       "lang": "en",
       "kind": "rss",
       "image": "https://bulinews.com/i/1280/22255.jpg"
-    },
-    {
-      "id": "d8e6ed485e3ece2f",
-      "title": "Dortmund face wage dilemma after Schlotterbeck's lucrative contract extension",
-      "summary": "Bild suggests that Borussia Dortmund may have created a problem for themselves by handing Nico Schlotterbeck a lucrative contract extension, with other stars likely to point to his wages during their own contract negotiations.",
-      "url": "https://bulinews.com/dortmund-face-wage-dilemma-after-schlotterbeck-lucrative-extension",
-      "published": "2026-11-16T14:09:00+00:00",
-      "source_id": "bulinews_bvb",
-      "source_name": "Bulinews Dortmund",
-      "tier": 2,
-      "credibility": 7,
-      "host": "bulinews.com",
-      "lang": "en",
-      "kind": "rss",
-      "image": "https://bulinews.com/i/1280/22243.jpg"
     },
     {
       "id": "f1be5722c3c5e92f",
@@ -50829,6 +50786,21 @@
       "lang": "en",
       "kind": "rss",
       "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4482,h_2521,x_0,y_467/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/395/01m5ee1ze6rx8hkgzqnm.jpg"
+    },
+    {
+      "id": "8ed38ca8a26f0617",
+      "title": "Post Match Reaction: Dortmund Not Invincibles",
+      "summary": "Ah, what a shame. I certainly thought Dortmund would complete the entire 2026-27 campaign without a single loss, especially the way they’ve been playing. Right. BVB deservedly lost on Sunday to a Leverkusen side who have lost a lot of might over the last few seasons, but still have plenty of spunk. Niko Kovac was [&#8230;]",
+      "url": "https://www.fearthewall.com/bvb-league/25538/post-match-reaction-dortmund-not-invincibles",
+      "published": "2026-12-01T13:45:00+00:00",
+      "source_id": "fearthewall",
+      "source_name": "Fear The Wall",
+      "tier": 4,
+      "credibility": 6,
+      "host": "www.fearthewall.com",
+      "lang": "en",
+      "kind": "rss",
+      "image": "https://platform.fearthewall.com/wp-content/uploads/sites/79/2026/11/gettyimages-2307027926.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "id": "95fe5d9ebf09fdec",
@@ -57566,6 +57538,21 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/70bd/live/d8fa0930-fc9f-11f0-b7e1-afb6d0884c18.jpg"
     },
     {
+      "id": "7af294898d06aa51",
+      "title": "Nachricht aufs Handy: BVB-Trainer Kovac und sein besonderes Pokalspiel in Frankfurt",
+      "summary": "Im DFB-Pokal-Achtelfinale trifft BVB-Trainer Niko Kovac auf seinen Ex-Klub Eintracht Frankfurt – und stellt ausgerechnet in dieser Partie einen Rekord ein.",
+      "url": "https://www.waz.de/sport/borussia-dortmund/article413821698/nachricht-aufs-handy-bvb-trainer-kovac-und-sein-besonderes-pokalspiel-in-frankfurt.html",
+      "published": "2026-12-01T15:15:00+00:00",
+      "source_id": "waz_sport",
+      "source_name": "WAZ Sport",
+      "tier": 2,
+      "credibility": 7,
+      "host": "www.waz.de",
+      "lang": "de",
+      "kind": "rss",
+      "image": "https://img.sparknews.funkemedien.de/413830288/413830288_1796134563_v16_9_600.jpeg"
+    },
+    {
       "id": "79eb232b3ae940c4",
       "title": "Wieder das Sprunggelenk! Das sagt BVB-Coach Kovac zum nächsten Karetsas-Schock",
       "summary": "Nach der Niederlage gegen Bayer Leverkusen geht es für den BVB im DFB-Pokal weiter gegen Eintracht Frankfurt. Die PK mit Niko Kovac zum Nachlesen.",
@@ -57579,6 +57566,21 @@
       "lang": "de",
       "kind": "rss",
       "image": "https://img.sparknews.funkemedien.de/413823151/413823151_1796071683_v16_9_600.jpeg"
+    },
+    {
+      "id": "2fc8107e00aaa4a6",
+      "title": "Wie Ex-BVB-Trainer Marco Rose mit Bournemouth sogar Real Madrid abhängt",
+      "summary": "Der AFC Bournemouth ist das formstärkste Team im europäischen Spitzenfußball. Großen Anteil daran hat der frühere Bundesliga-Trainer Marco Rose.",
+      "url": "https://www.waz.de/sport/article413825811/.html",
+      "published": "2026-12-01T15:18:50+00:00",
+      "source_id": "waz_sport",
+      "source_name": "WAZ Sport",
+      "tier": 2,
+      "credibility": 7,
+      "host": "www.waz.de",
+      "lang": "de",
+      "kind": "rss",
+      "image": "https://img.sparknews.funkemedien.de/413830711/413830711_1796136637_v16_9_600.jpeg"
     },
     {
       "id": "b22228059ddb55f9",
@@ -57686,21 +57688,6 @@
       "image": "https://img.sparknews.funkemedien.de/413748885/413748885_1795371826_v16_9_600.jpeg"
     },
     {
-      "id": "afb678b1e493d2d3",
-      "title": "Schiri-Ärger bei BVB-Niederlage: Das sagt der DFB zu den drei strittigen Szenen",
-      "summary": "Nach dem 1:2 gegen Bayer Leverkusen hadert Borussia Dortmund mit Schiedsrichter Daniel Schlager. Wurde der BVB benachteiligt? Schiri-Sprecher Alexander Feuerherdt klärt auf.",
-      "url": "https://www.waz.de/sport/borussia-dortmund/article413819870/schiri-aerger-bei-bvb-niederlage-das-sagt-der-dfb-zu-den-drei-strittigen-szenen.html",
-      "published": "2026-11-30T14:58:16+00:00",
-      "source_id": "waz_sport",
-      "source_name": "WAZ Sport",
-      "tier": 2,
-      "credibility": 7,
-      "host": "www.waz.de",
-      "lang": "de",
-      "kind": "rss",
-      "image": "https://img.sparknews.funkemedien.de/413820031/413820031_1796048471_v16_9_600.jpeg"
-    },
-    {
       "id": "1eba84db482ee974",
       "title": "Schlimme 1:8-Blamage vor dem Derby: Das sind mögliche Konsequenzen",
       "summary": "Trainer Miron Muslic rückte nach der 1:8-Demütigung in Paderborn von Schalkes Mannschaft ab. Am Sonntag kommt Borussia Dortmund.",
@@ -57729,21 +57716,6 @@
       "lang": "de",
       "kind": "rss",
       "image": "https://img.sparknews.funkemedien.de/413812707/413812707_1795993603_v16_9_600.jpeg"
-    },
-    {
-      "id": "5af72e212aaf08c1",
-      "title": "Erst einmal frei – so läuft für die Schalke-Profis die Derbywoche",
-      "summary": "Am Sonntag tritt Schalke 04 im Revierderby gegen Borussia Dortmund an. So trainieren die Königsblauen nach dem 1:8 in Paderborn.",
-      "url": "https://www.waz.de/sport/fc-schalke-04/article413813462/erst-einmal-frei-so-laeuft-fuer-die-schalke-profis-die-derbywoche.html",
-      "published": "2026-11-30T11:41:00+00:00",
-      "source_id": "waz_sport",
-      "source_name": "WAZ Sport",
-      "tier": 2,
-      "credibility": 7,
-      "host": "www.waz.de",
-      "lang": "de",
-      "kind": "rss",
-      "image": "https://img.sparknews.funkemedien.de/413817295/413817295_1796038173_v16_9_600.jpeg"
     },
     {
       "id": "2f6674af379bb6cb",
@@ -58253,6 +58225,76 @@
       "tier": 2,
       "credibility": 8,
       "host": "bsky.app",
+      "lang": "de",
+      "kind": "rss"
+    },
+    {
+      "id": "6c42026080b16d64",
+      "title": "Gustavo Varela im Visier des BVB: Monza fordert 40-50 Millionen - Tu Futbolero",
+      "summary": "Gustavo Varela im Visier des BVB: Monza fordert 40-50 Millionen &nbsp;&nbsp; Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVjVoSzVmRG52WUpvdlpOSlBINVlIRlF6MjNVQ084bjNqN0wyeUxMb0xfb21WaTZNNkVZMERJb0pEX0M2VGtYZTNGZUJzeU4zOTdhcVlZOG5BdkFKQTVYVWdtSDk1MjV1XzVTRjVpTnYwam9lbldBbk9Na2hzMUk2dDN3LVlBdjRfdHlRTi1VSUVmX1NTTXJjX1VERGtSRGUzNlpFWg?oc=5",
+      "published": "2026-12-01T09:30:43+00:00",
+      "source_id": "gnews_romano",
+      "source_name": "Insider-Radar Romano",
+      "tier": 1,
+      "credibility": 7,
+      "host": "news.google.com",
+      "lang": "de",
+      "kind": "rss"
+    },
+    {
+      "id": "a0df698fa6a886b5",
+      "title": "Fußball-Transfergerüchte heute: Olise-Tür für Real nun geöffnet? Zieht Barça per Klausel einen BVB-Star an Land? - 90min.de",
+      "summary": "Fußball-Transfergerüchte heute: Olise-Tür für Real nun geöffnet? Zieht Barça per Klausel einen BVB-Star an Land? &nbsp;&nbsp; 90min.de",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQWduZi1veC1lalhKZFJLazNiMUxPS0xjenptY0VYckJndVJzR1BDdjBPLW00bmJITndzWW0yLTJTQ05SN1NVSWlTcV9MeFBQS3NRYlY0R2Q5VGhwQVEteXBPTkVJTGFGMHoxRnU3NG9tRXBycFFqQ3c1dlhNejd6QVFxS2U2aWJXTzJrcENlSWgwRHA5SVlJV0R2aW5Nb3dMRE8zYTVQaVIzbDdxMUVWMmZ3QTBPQWotZXlfSEdFMS02bUlOR0RYckFzcWNBQm5jVUZmdW1vX2dPMHg2?oc=5",
+      "published": "2026-11-29T10:21:21+00:00",
+      "source_id": "gnews_romano",
+      "source_name": "Insider-Radar Romano",
+      "tier": 1,
+      "credibility": 7,
+      "host": "news.google.com",
+      "lang": "de",
+      "kind": "rss"
+    },
+    {
+      "id": "bbfa31a954ee56b6",
+      "title": "Fußball-Transfergerüchte heute: Barça-Deals mit Musiala & Adeyemi? Interesse BVB-Shootingstar wächst - 90min.de",
+      "summary": "Fußball-Transfergerüchte heute: Barça-Deals mit Musiala & Adeyemi? Interesse BVB-Shootingstar wächst &nbsp;&nbsp; 90min.de",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sRFdmVC10X09VVWRNQmx5U09OVXRaRlZyRU1WVXYzUnl2dml5MVNMd2tsNllUajVDbU9ZR0JieVlpZGpodmpOS3hwYWo0WmgwSFFjZVBiVkZoaWhBdXdQeThJUllYNUhYak1USUJtNks?oc=5",
+      "published": "2026-11-30T07:59:52+00:00",
+      "source_id": "gnews_romano",
+      "source_name": "Insider-Radar Romano",
+      "tier": 1,
+      "credibility": 7,
+      "host": "news.google.com",
+      "lang": "de",
+      "kind": "rss"
+    },
+    {
+      "id": "8bdb5a69322e2378",
+      "title": "Ist der BVB besser aufgestellt? Serhou Guirassy sieht großes Potenzial für diese Saison - Tribuna.com",
+      "summary": "Ist der BVB besser aufgestellt? Serhou Guirassy sieht großes Potenzial für diese Saison &nbsp;&nbsp; Tribuna.com",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTXZMVzdVRzRDTjBvTzg2dkFuOXdocXNZR0tldktJNnVkZWR5b3UwQ1R3NkY4alJQa0poUVFSOXhMT0l4TTRtYWxWNVRpOTh4QUUzWWZUSENKdjFjZWRXSms2b1RtZ19TUXh1Umh2aWdSNkd3MFlUbzVsYXhNbVFfVHJOaVZ5RTFKOGpuVXdDZnRPcm00RkNRNV9vQ3RIZjRUd1NtNC10Q3R6MmJyTGQyXzVveHVOZTh3Q2VDMEVqNWhZenRoVlHSAcsBQVVfeXFMTXlQOE9UZExCZzRYcmNZVWlycEJkVHI3TWJhZWxNSUdvMUw2OXdCdGV6X1hoX25QVi1NMDBYQUZIbmJfaERIcmFaQTBtT05sZDBIZlM0QkpjTDZId2cxb1h6UVVWMzExOXVvQ093VEdFMjk0MVNPZHVIMjQ0NF9zQ05wX0o3U1N1NWM3dzdUYTJoTVNfcmh1TDhXUEh0OURrZlNvMEFGaDU2eC1Hbm1aazBIdXVyWV9BQU5MZFR5eXlhS0k5ak9xWTZ5cmc?oc=5",
+      "published": "2026-11-28T10:31:00+00:00",
+      "source_id": "gnews_romano",
+      "source_name": "Insider-Radar Romano",
+      "tier": 1,
+      "credibility": 7,
+      "host": "news.google.com",
+      "lang": "de",
+      "kind": "rss"
+    },
+    {
+      "id": "7ae58f12db764ca6",
+      "title": "Bayer-Cheftrainer Carles Martínez vor dem Spiel gegen den BVB: \"Wenn der Schiedsrichter anpfeift, müssen wir sofort voll da sein\" - Tribuna.com",
+      "summary": "Bayer-Cheftrainer Carles Martínez vor dem Spiel gegen den BVB: \"Wenn der Schiedsrichter anpfeift, müssen wir sofort voll da sein\" &nbsp;&nbsp; Tribuna.com",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZHV2X3ZGUVZPRkpsZHp4ZXJiWm56UDAyYk1weElHMXh3S3RTZzdIajZRdlE2VVhTbG9wT0J5ZldveUwzVFpXZkR1SFJvMTlhX0NXbk5fZnlBSThqbzZ1R3o2UnpZakY3TWktT0dud2JHYTJmamF4XzRRTlRIOVNQWGZyTnNaTHN4dW5KX1VJa1pzQl92WUoxVmk2TmtqUVZ5QjJxejVuaFRpY0k2YXFNRm8xTFIwTmJJbDFtZ1kySmd6T3BDMExwNNIBzgFBVV95cUxQRE4yX1FwTUd4Y2Rsdm13NTNUSTMxTE9ucGJJejUzYmZwQjhRcjRWcVpzUHJxSzRkR3lyaWhETm9hcHMxRUktQVlMNXRPS3RLUl9qX3daaWdHVE9sbjItWmM2aV85ZGhYWnQtODVqUVlmWGp2cVRkMUplRDZxVExoeTYzSC1wMU90QzVtcFkteWVKWWQwaUsxY3psLThXQ1BnNURVT3FSN3UwdGhBRVJnMUR6MjRHWUhaaXRRSFkxUGpqWllINlhCYnBNcXZ2QQ?oc=5",
+      "published": "2026-11-27T20:36:00+00:00",
+      "source_id": "gnews_romano",
+      "source_name": "Insider-Radar Romano",
+      "tier": 1,
+      "credibility": 7,
+      "host": "news.google.com",
       "lang": "de",
       "kind": "rss"
     },
