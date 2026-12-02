@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-02T18:08:32.861048+00:00",
-  "duration_s": 58.72,
+  "fetched_at": "2026-12-02T19:20:42.772208+00:00",
+  "duration_s": 55.5,
   "sources_ok": 39,
   "sources_fail": 2,
   "stale_sources": [
@@ -13,16 +13,30 @@
       "id": "reddit_soccer_bvb",
       "newest_item": "2026-11-10T14:20:25+00:00",
       "days_silent": 22,
-      "fail_runs": 202
+      "fail_runs": 203
     },
     {
       "id": "reddit_bvb",
       "newest_item": "2026-11-17T10:27:46+00:00",
       "days_silent": 15,
-      "fail_runs": 154
+      "fail_runs": 155
     }
   ],
   "items": [
+    {
+      "id": "4b4345807a7f5ad7",
+      "title": "DFB-Pokal-Viertelfinale: Wann findet die Auslosung statt?",
+      "summary": "Am 13. Dezember werden die vier Paarungen im DFB-Pokal-Viertelfinale ausgelost. Gespielt wird jedoch erst im Februar. Die wichtigsten Fragen und Antworten.",
+      "url": "https://www.kicker.de/auslosung-dfb-pokal-achtelfinale-termin-modus-976435/artikel#omrss",
+      "published": "2026-12-02T19:01:43+00:00",
+      "source_id": "kicker_bvb",
+      "source_name": "kicker BVB",
+      "tier": 2,
+      "credibility": 8,
+      "host": "www.kicker.de",
+      "lang": "de",
+      "kind": "rss"
+    },
     {
       "id": "92d2fb40965b9b54",
       "title": "Ewige DFB-Pokal-Tabelle: Überholt der BVB heute die Eintracht?",
@@ -43,20 +57,6 @@
       "summary": "Im Achtelfinale des DFB-Pokals empfängt Eintracht Frankfurt Borussia Dortmund zum nächsten Duell zweier Bundesliga-Klubs. Wo ihr die Partie live verfolgen könnt, erfahrt ihr hier.",
       "url": "https://www.kicker.de/wer-uebertraegt-eintracht-frankfurt-gegen-borussia-dortmund-heute-live-im-free-tv-stream-1276917/artikel#omrss",
       "published": "2026-12-02T05:00:00+00:00",
-      "source_id": "kicker_bvb",
-      "source_name": "kicker BVB",
-      "tier": 2,
-      "credibility": 8,
-      "host": "www.kicker.de",
-      "lang": "de",
-      "kind": "rss"
-    },
-    {
-      "id": "4b4345807a7f5ad7",
-      "title": "DFB-Pokal-Viertelfinale: Wann findet die Auslosung statt?",
-      "summary": "Am 13. Dezember werden die vier Paarungen im DFB-Pokal-Viertelfinale ausgelost. Gespielt wird jedoch erst im Februar. Die wichtigsten Fragen und Antworten.",
-      "url": "https://www.kicker.de/auslosung-dfb-pokal-achtelfinale-termin-modus-976435/artikel#omrss",
-      "published": "2026-12-01T21:49:22+00:00",
       "source_id": "kicker_bvb",
       "source_name": "kicker BVB",
       "tier": 2,
@@ -290,6 +290,36 @@
       "kind": "rss"
     },
     {
+      "id": "2fafeed06d6a92e8",
+      "title": "BVB-Aufstellung gegen Eintracht Frankfurt: Silva und Guirassy starten",
+      "summary": "Die BVB-Aufstellung gegen Eintracht Frankfurt liegt vor. Niko Kovac baut in allen Mannschaftsteilen um. So sieht die Startelf für das Pokalspiel aus.",
+      "url": "https://www.ruhr24.de/bvb/bvb-aufstellung-eintracht-frankfurt-karetsas-bensebaini-silva-startelf-dfb-pokal-borussia-dortmund-94617925.html",
+      "published": "2026-12-02T18:47:25+00:00",
+      "source_id": "ruhr24_bvb",
+      "source_name": "RUHR24 BVB",
+      "tier": 2,
+      "credibility": 7,
+      "host": "www.ruhr24.de",
+      "lang": "de",
+      "kind": "rss",
+      "image": "https://www.ruhr24.de/assets/images/45/84/45084562-bvb-trainer-kovac-2InCOg1EXTef.jpg"
+    },
+    {
+      "id": "984765685f98cc0e",
+      "title": "Dortmunder Ärzte lassen 9-Jährigen wieder laufen: „Hatten wir alle noch nie gesehen“",
+      "summary": "Drei Jahre lang steckte Julios Hüftkopf im Beckenknochen fest. Dann schickte eine Hilfsorganisation seine Röntgenbilder nach Dortmund.",
+      "url": "https://www.ruhr24.de/dortmund/dortmund-aerzte-julio-angola-laufen-operation-huefte-friedensdorf-klinikum-kosten-hilfsorganisation-94619794.html",
+      "published": "2026-12-02T18:30:25+00:00",
+      "source_id": "ruhr24_bvb",
+      "source_name": "RUHR24 BVB",
+      "tier": 2,
+      "credibility": 7,
+      "host": "www.ruhr24.de",
+      "lang": "de",
+      "kind": "rss",
+      "image": "https://www.ruhr24.de/assets/images/45/77/45077414-julio-mit-aerzten-bei-seinen-ersten-schritten-Aef.jpg"
+    },
+    {
       "id": "61daac6ba140a0ef",
       "title": "BVB-Entscheidung steht bevor: Jetzt droht ein Winter-Abgang",
       "summary": "Wenig Einsatzzeit, kaum Wirkung: Bei Ethan Nwaneri läuft es für den BVB nicht rund. Der FC Arsenal könnte im Januar die Reißleine ziehen.",
@@ -348,21 +378,6 @@
       "lang": "de",
       "kind": "rss",
       "image": "https://www.ruhr24.de/assets/images/45/96/45096639-timo-becker-und-frank-baumann-23GtiagVeOef.jpg"
-    },
-    {
-      "id": "ec5d5383a2890588",
-      "title": "Verkaufsoffener Sonntag am 6. Dezember in Dortmund: Besucher sollten bis 17 Uhr bleiben",
-      "summary": "Am 2. Advent öffnen die Geschäfte in der Dortmunder Innenstadt bis 18 Uhr. Wer bis dahin bleibt, erlebt zusätzlich eine Show.",
-      "url": "https://www.ruhr24.de/dortmund/dortmund-verkaufsoffen-sonntag-innenstadt-6-dezember-nikolaustag-weihnachtsmarkt-stadt-einkaufen-94618358.html",
-      "published": "2026-12-02T10:26:00+00:00",
-      "source_id": "ruhr24_bvb",
-      "source_name": "RUHR24 BVB",
-      "tier": 2,
-      "credibility": 7,
-      "host": "www.ruhr24.de",
-      "lang": "de",
-      "kind": "rss",
-      "image": "https://www.ruhr24.de/assets/images/33/354/33354372-viele-menschen-laufen-auf-dem-westenhellweg-in-dortmund-2jUCakztcEef.jpg"
     },
     {
       "id": "691d9439ceda1071",
@@ -48269,6 +48284,51 @@
       "image": "https://images.sportschau.de/image/b36a446f-be75-45eb-a08b-8930a872d4da/AAABlbSHUgQ/AAABnSSvrFg/16x9-big/borussiadortmund-sp-108.jpg?width=1920"
     },
     {
+      "id": "7be76361a2482fb0",
+      "title": "Livestream - Achtelfinale im DFB-Pokal: Eintracht Frankfurt gegen Borussia Dortmund",
+      "summary": "Im Achtelfinale des DFB-Pokals empfängt Eintracht Frankfurt die Gäste von Borussia Dortmund. Das Spiel im Sportschau-Livestream.",
+      "url": "https://www.sportschau.de/fussball/dfbpokal/eintracht-frankfurt-gegen-borussia-dortmund,livestream-pokal-frankfurt-dortmund-100.html",
+      "published": "2026-11-04T13:00:10+00:00",
+      "source_id": "sportschau_pokal",
+      "source_name": "Sportschau DFB-Pokal",
+      "tier": 2,
+      "credibility": 8,
+      "host": "www.sportschau.de",
+      "lang": "de",
+      "kind": "rss",
+      "image": "https://images.sportschau.de/image/f00e7ad4-97e8-4b84-b2cb-6338c28ac067/AAABojC2FP0/AAABnSSvrFg/16x9-big/grafik-pokal-sge-bvb-100.jpg?width=1920"
+    },
+    {
+      "id": "a5b1cc53472889c3",
+      "title": "Ab 20.45 Uhr live - Frankfurt empfängt den BVB im Achtelfinale",
+      "summary": "Eintracht Frankfurt empfängt im Achtelfinale des DFB-Pokals den Bundesliga-Spitzenreiter aus Dortmund.",
+      "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-dfb-pokal/ma12102618/eintracht-frankfurt_borussia-dortmund/liveticker",
+      "published": "2026-12-02T14:23:06+00:00",
+      "source_id": "sportschau_pokal",
+      "source_name": "Sportschau DFB-Pokal",
+      "tier": 2,
+      "credibility": 8,
+      "host": "www.sportschau.de",
+      "lang": "de",
+      "kind": "rss",
+      "image": "https://images.sportschau.de/image/cab3ad90-e426-46d2-a9c5-eb385d108cbe/AAABojWuAWk/AAABnSSvrFg/16x9-big/bvb-sge-116.jpg?width=1920"
+    },
+    {
+      "id": "5cc93570eaea6280",
+      "title": "Live hören: Eintracht Frankfurt gegen Borussia Dortmund - DFB-Pokal",
+      "summary": "Achtelfinale: Anpfiff des Spiels ist am 02.12.2026 um 20:45 Uhr. Borussia Dortmund spielt in Frankfurt am Main.",
+      "url": "https://www.sportschau.de/fussball/dfbpokal/eintracht-frankfurt-gegen-borussia-dortmund,audiostream-eintracht-frankfurt-gegen-borussia-dortmund-110.html",
+      "published": "2026-12-02T19:30:00+00:00",
+      "source_id": "sportschau_pokal",
+      "source_name": "Sportschau DFB-Pokal",
+      "tier": 2,
+      "credibility": 8,
+      "host": "www.sportschau.de",
+      "lang": "de",
+      "kind": "rss",
+      "image": "https://images.sportschau.de/image/51194e47-75ee-468e-9101-dc39a9005b44/AAABohHjd54/AAABnSSvrFg/16x9-big/logo-eintracht-frankfurt-gegen-borussia-dortmund-100.jpg?width=1920"
+    },
+    {
       "id": "fd0e21426d0a6352",
       "title": "Frankfurts Chance zum Durchstarten",
       "summary": "Frankfurt trifft im Achtelfinale des DFB-Pokals auf Bundesliga-Spitzenreiter Borussia Dortmund. Was wie eine Herkulesaufgabe klingt, bietet die Möglichkeit, die nächste Stufe in dieser Saison zu zünden.",
@@ -48297,51 +48357,6 @@
       "lang": "de",
       "kind": "rss",
       "image": "https://images.sportschau.de/image/9b951605-e366-4d64-a992-ab5d95bfc7dc/AAABojDVZzI/AAABnSSvrFg/16x9-big/wdr-patrik-schick-jubelt-in-dortmund-100.jpg?width=1920"
-    },
-    {
-      "id": "a5b1cc53472889c3",
-      "title": "Ab 20.45 Uhr live - Frankfurt empfängt den BVB im Achtelfinale",
-      "summary": "Eintracht Frankfurt empfängt im Achtelfinale des DFB-Pokals den Bundesliga-Spitzenreiter aus Dortmund.",
-      "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-dfb-pokal/ma12102618/eintracht-frankfurt_borussia-dortmund/liveticker",
-      "published": "2026-12-02T14:23:06+00:00",
-      "source_id": "sportschau_pokal",
-      "source_name": "Sportschau DFB-Pokal",
-      "tier": 2,
-      "credibility": 8,
-      "host": "www.sportschau.de",
-      "lang": "de",
-      "kind": "rss",
-      "image": "https://images.sportschau.de/image/cab3ad90-e426-46d2-a9c5-eb385d108cbe/AAABojWuAWk/AAABnSSvrFg/16x9-big/bvb-sge-116.jpg?width=1920"
-    },
-    {
-      "id": "7be76361a2482fb0",
-      "title": "Livestream - Achtelfinale im DFB-Pokal: Eintracht Frankfurt gegen Borussia Dortmund",
-      "summary": "Im Achtelfinale des DFB-Pokals empfängt Eintracht Frankfurt die Gäste von Borussia Dortmund. Das Spiel im Sportschau-Livestream.",
-      "url": "https://www.sportschau.de/fussball/dfbpokal/eintracht-frankfurt-gegen-borussia-dortmund,livestream-pokal-frankfurt-dortmund-100.html",
-      "published": "2026-11-04T13:00:10+00:00",
-      "source_id": "sportschau_pokal",
-      "source_name": "Sportschau DFB-Pokal",
-      "tier": 2,
-      "credibility": 8,
-      "host": "www.sportschau.de",
-      "lang": "de",
-      "kind": "rss",
-      "image": "https://images.sportschau.de/image/f00e7ad4-97e8-4b84-b2cb-6338c28ac067/AAABojC2FP0/AAABnSSvrFg/16x9-big/grafik-pokal-sge-bvb-100.jpg?width=1920"
-    },
-    {
-      "id": "5cc93570eaea6280",
-      "title": "Live hören: Eintracht Frankfurt gegen Borussia Dortmund - DFB-Pokal",
-      "summary": "Achtelfinale: Anpfiff des Spiels ist am 02.12.2026 um 20:45 Uhr. Borussia Dortmund spielt in Frankfurt am Main.",
-      "url": "https://www.sportschau.de/fussball/dfbpokal/eintracht-frankfurt-gegen-borussia-dortmund,audiostream-eintracht-frankfurt-gegen-borussia-dortmund-110.html",
-      "published": "2026-12-02T19:30:00+00:00",
-      "source_id": "sportschau_pokal",
-      "source_name": "Sportschau DFB-Pokal",
-      "tier": 2,
-      "credibility": 8,
-      "host": "www.sportschau.de",
-      "lang": "de",
-      "kind": "rss",
-      "image": "https://images.sportschau.de/image/51194e47-75ee-468e-9101-dc39a9005b44/AAABohHjd54/AAABnSSvrFg/16x9-big/logo-eintracht-frankfurt-gegen-borussia-dortmund-100.jpg?width=1920"
     },
     {
       "id": "997a46a3f5fd4e9d",
@@ -48419,6 +48434,20 @@
       "image": "https://images.sportschau.de/image/16ad1841-edbf-4e33-a3c2-361617e9a930/AAABoaiLM_g/AAABnSSvrFg/16x9-big/dormund-betis-110.jpg?width=1920"
     },
     {
+      "id": "b371e8dd869635ab",
+      "title": "LIVE! BVB mit Chukwuemeka, Eintracht ohne Doan - Augsburg zu Gast in Bochum",
+      "summary": "Im Achtelfinale des DFB-Pokals gastiert der BVB bei der Frankfurter Eintracht. Wie reagiert die Borussia auf ihre erste Liga-Niederlage gegen Leverkusen? Der FCA reist nach dem 4:0-Erfolg in Hoffenheim derweil mit Selbstvertrauen ins Ruhrgebiet zum VfL Bochum, der sich in einer guten Verfassung befindet.",
+      "url": "https://www.kicker.de/live-bvb-mit-chukwuemeka-eintracht-ohne-doan-augsburg-zu-gast-in-bochum-1276472/artikel#omrss",
+      "published": "2026-12-02T18:44:17+00:00",
+      "source_id": "kicker_pokal",
+      "source_name": "kicker DFB-Pokal",
+      "tier": 2,
+      "credibility": 8,
+      "host": "www.kicker.de",
+      "lang": "de",
+      "kind": "rss"
+    },
+    {
       "id": "92d2fb40965b9b54",
       "title": "Ewige DFB-Pokal-Tabelle: Überholt der BVB heute die Eintracht?",
       "summary": "In den Top 10 der ewigen DFB-Pokal-Tabelle könnte es heute Abend in Frankfurt einen Wechsel geben. Auch der 1. FC Kaiserslautern kann seine starke Platzierung als bester Zweitligist untermauern.",
@@ -48431,6 +48460,21 @@
       "host": "www.kicker.de",
       "lang": "de",
       "kind": "rss"
+    },
+    {
+      "id": "b232a5e8d5117961",
+      "title": "Confirmed lineups: Eintracht Frankfurt vs. Borussia Dortmund",
+      "summary": "Here's the official starting lineups for Frankfurt and Dortmund in this evening's DFB Pokal last-16 clash.",
+      "url": "https://bulinews.com/confirmed-lineups-eintracht-frankfurt-borussia-dortmund-3",
+      "published": "2026-12-02T18:46:00+00:00",
+      "source_id": "bulinews_bvb",
+      "source_name": "Bulinews Dortmund",
+      "tier": 2,
+      "credibility": 7,
+      "host": "bulinews.com",
+      "lang": "en",
+      "kind": "rss",
+      "image": "https://bulinews.com/i/1280/22674.jpg"
     },
     {
       "id": "c8f888fd465e378c",
@@ -49166,21 +49210,6 @@
       "lang": "en",
       "kind": "rss",
       "image": "https://bulinews.com/i/1280/22317.jpg"
-    },
-    {
-      "id": "a7eeebb957ee28c5",
-      "title": "Dortmund transfer target Regula suffers injury while representing Poland",
-      "summary": "The 20-year-old, who has been heavily linked with a switch to BVB, could see his move fall through if the injury sustained is a serious one.",
-      "url": "https://bulinews.com/dortmund-transfer-target-regula-suffers-injury-representing-poland",
-      "published": "2026-11-18T17:09:00+00:00",
-      "source_id": "bulinews_bvb",
-      "source_name": "Bulinews Dortmund",
-      "tier": 2,
-      "credibility": 7,
-      "host": "bulinews.com",
-      "lang": "en",
-      "kind": "rss",
-      "image": "https://bulinews.com/i/1280/22300.jpg"
     },
     {
       "id": "0636035c640985de",
@@ -57424,6 +57453,21 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/70bd/live/d8fa0930-fc9f-11f0-b7e1-afb6d0884c18.jpg"
     },
     {
+      "id": "627a3c689b206f80",
+      "title": "DFB-Pokal heute live! Der BVB setzt in Frankfurt auf volle Offensivpower",
+      "summary": "Beim Achtelfinale heute bei Eintracht Frankfurt steht für Borussia Dortmund nicht nur die Titelchance im DFB-Pokal, sondern auch die Grundstimmung auf dem Spiel. Das Spiel im Liveticker.",
+      "url": "https://www.waz.de/sport/borussia-dortmund/article413839048/bvb-live-die-fallhoehe-ist-gross-pokalspiel-gegen-frankfurt-das-spiel-im-ticker.html",
+      "published": "2026-12-02T14:35:00+00:00",
+      "source_id": "waz_sport",
+      "source_name": "WAZ Sport",
+      "tier": 2,
+      "credibility": 7,
+      "host": "www.waz.de",
+      "lang": "de",
+      "kind": "rss",
+      "image": "https://img.sparknews.funkemedien.de/413842876/413842876_1796237396_v16_9_600.jpeg"
+    },
+    {
       "id": "06215fdbaef5c95e",
       "title": "Schalke vs. BVB – wann die Vormachtstellung im Ruhrpott gekippt ist",
       "summary": "Noch vor 15 Jahren war Schalke 04 in allen wichtigen Kennziffern stärker als Borussia Dortmund. Wann ist das gekippt? Eine Analyse.",
@@ -57437,21 +57481,6 @@
       "lang": "de",
       "kind": "rss",
       "image": "https://img.sparknews.funkemedien.de/413839331/413839331_1796232082_v16_9_600.jpeg"
-    },
-    {
-      "id": "34a64d0b43551277",
-      "title": "BVB live! Die Fallhöhe ist groß – Pokalspiel gegen Frankfurt: Das Spiel im Ticker",
-      "summary": "Beim Achtelfinale heute bei Eintracht Frankfurt steht für Borussia Dortmund nicht nur die Titelchance im DFB-Pokal, sondern auch die Grundstimmung auf dem Spiel. Das Spiel im Liveticker.",
-      "url": "https://www.waz.de/sport/borussia-dortmund/article413839048/bvb-live-die-fallhoehe-ist-gross-pokalspiel-gegen-frankfurt-das-spiel-im-ticker.html",
-      "published": "2026-12-02T14:35:00+00:00",
-      "source_id": "waz_sport",
-      "source_name": "WAZ Sport",
-      "tier": 2,
-      "credibility": 7,
-      "host": "www.waz.de",
-      "lang": "de",
-      "kind": "rss",
-      "image": "https://img.sparknews.funkemedien.de/413838993/413838993_1796216954_v16_9_600.jpeg"
     },
     {
       "id": "7a64a1051c516da6",
@@ -58113,11 +58142,11 @@
       "kind": "rss"
     },
     {
-      "id": "bbfa31a954ee56b6",
-      "title": "Fußball-Transfergerüchte heute: Barça-Deals mit Musiala & Adeyemi? Interesse BVB-Shootingstar wächst - 90min.de",
-      "summary": "Fußball-Transfergerüchte heute: Barça-Deals mit Musiala & Adeyemi? Interesse BVB-Shootingstar wächst &nbsp;&nbsp; 90min.de",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sRFdmVC10X09VVWRNQmx5U09OVXRaRlZyRU1WVXYzUnl2dml5MVNMd2tsNllUajVDbU9ZR0JieVlpZGpodmpOS3hwYWo0WmgwSFFjZVBiVkZoaWhBdXdQeThJUllYNUhYak1USUJtNks?oc=5",
-      "published": "2026-11-30T07:59:52+00:00",
+      "id": "a0df698fa6a886b5",
+      "title": "Fußball-Transfergerüchte heute: Olise-Tür für Real nun geöffnet? Zieht Barça per Klausel einen BVB-Star an Land? - 90min.de",
+      "summary": "Fußball-Transfergerüchte heute: Olise-Tür für Real nun geöffnet? Zieht Barça per Klausel einen BVB-Star an Land? &nbsp;&nbsp; 90min.de",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQWduZi1veC1lalhKZFJLazNiMUxPS0xjenptY0VYckJndVJzR1BDdjBPLW00bmJITndzWW0yLTJTQ05SN1NVSWlTcV9MeFBQS3NRYlY0R2Q5VGhwQVEteXBPTkVJTGFGMHoxRnU3NG9tRXBycFFqQ3c1dlhNejd6QVFxS2U2aWJXTzJrcENlSWgwRHA5SVlJV0R2aW5Nb3dMRE8zYTVQaVIzbDdxMUVWMmZ3QTBPQWotZXlfSEdFMS02bUlOR0RYckFzcWNBQm5jVUZmdW1vX2dPMHg2?oc=5",
+      "published": "2026-11-29T10:21:21+00:00",
       "source_id": "gnews_romano",
       "source_name": "Insider-Radar Romano",
       "tier": 1,
@@ -58127,11 +58156,11 @@
       "kind": "rss"
     },
     {
-      "id": "a0df698fa6a886b5",
-      "title": "Fußball-Transfergerüchte heute: Olise-Tür für Real nun geöffnet? Zieht Barça per Klausel einen BVB-Star an Land? - 90min.de",
-      "summary": "Fußball-Transfergerüchte heute: Olise-Tür für Real nun geöffnet? Zieht Barça per Klausel einen BVB-Star an Land? &nbsp;&nbsp; 90min.de",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQWduZi1veC1lalhKZFJLazNiMUxPS0xjenptY0VYckJndVJzR1BDdjBPLW00bmJITndzWW0yLTJTQ05SN1NVSWlTcV9MeFBQS3NRYlY0R2Q5VGhwQVEteXBPTkVJTGFGMHoxRnU3NG9tRXBycFFqQ3c1dlhNejd6QVFxS2U2aWJXTzJrcENlSWgwRHA5SVlJV0R2aW5Nb3dMRE8zYTVQaVIzbDdxMUVWMmZ3QTBPQWotZXlfSEdFMS02bUlOR0RYckFzcWNBQm5jVUZmdW1vX2dPMHg2?oc=5",
-      "published": "2026-11-29T10:21:21+00:00",
+      "id": "bbfa31a954ee56b6",
+      "title": "Fußball-Transfergerüchte heute: Barça-Deals mit Musiala & Adeyemi? Interesse BVB-Shootingstar wächst - 90min.de",
+      "summary": "Fußball-Transfergerüchte heute: Barça-Deals mit Musiala & Adeyemi? Interesse BVB-Shootingstar wächst &nbsp;&nbsp; 90min.de",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sRFdmVC10X09VVWRNQmx5U09OVXRaRlZyRU1WVXYzUnl2dml5MVNMd2tsNllUajVDbU9ZR0JieVlpZGpodmpOS3hwYWo0WmgwSFFjZVBiVkZoaWhBdXdQeThJUllYNUhYak1USUJtNks?oc=5",
+      "published": "2026-11-30T07:59:52+00:00",
       "source_id": "gnews_romano",
       "source_name": "Insider-Radar Romano",
       "tier": 1,
