@@ -1,28 +1,42 @@
 {
-  "fetched_at": "2026-12-04T03:33:36.360079+00:00",
-  "duration_s": 55.85,
+  "fetched_at": "2026-12-04T10:12:59.508012+00:00",
+  "duration_s": 65.57,
   "sources_ok": 39,
   "sources_fail": 2,
   "stale_sources": [
     {
       "id": "yt_bvb_nachrichten",
       "newest_item": "2026-08-20T08:00:11+00:00",
-      "days_silent": 105
+      "days_silent": 106
     },
     {
       "id": "reddit_soccer_bvb",
       "newest_item": "2026-11-10T14:20:25+00:00",
       "days_silent": 23,
-      "fail_runs": 211
+      "fail_runs": 212
     },
     {
       "id": "reddit_bvb",
       "newest_item": "2026-11-17T10:27:46+00:00",
       "days_silent": 16,
-      "fail_runs": 163
+      "fail_runs": 164
     }
   ],
   "items": [
+    {
+      "id": "a3d86561b01934d2",
+      "title": "Gewinne deine Fußballreise zu zwei CL-Krachern auf der Insel",
+      "summary": "Erlebe Fußball auf höchstem Niveau im Mutterland des Fußballs! kicker.at verlost gemeinsam mit fussballreisen.com eine exklusive Reise nach Birmingham und Manchester zu den Champions-League-Krachern Aston Villa vs. Dortmund und ManUnited vs. Bayern. Flüge, Hotel, Transfer, Tickets - alles inklusive.",
+      "url": "https://www.kicker.de/gewinne-deine-fussballreise-zu-zwei-cl-krachern-auf-der-insel-1275582/artikel#omrss",
+      "published": "2026-12-04T08:48:13+00:00",
+      "source_id": "kicker_bvb",
+      "source_name": "kicker BVB",
+      "tier": 2,
+      "credibility": 8,
+      "host": "www.kicker.de",
+      "lang": "de",
+      "kind": "rss"
+    },
     {
       "id": "a97cc59e51dabb7e",
       "title": "Mehr Druck geht nicht: Die große Derby-Vorschau zu Schalke gegen BVB",
@@ -276,20 +290,6 @@
       "kind": "rss"
     },
     {
-      "id": "5963af7f039ef5e4",
-      "title": "Erneuter Rückschlag: Karetsas fehlt dem BVB mindestens im Pokal",
-      "summary": "Die Leidensgeschichte von Konstantinos Karetsas will nicht aufhören. Nach zwei verletzungsbedingten Pausen zu Beginn der Saison muss Borussia Dortmund nun wieder auf den Griechen verzichten.",
-      "url": "https://www.kicker.de/erneuter-rueckschlag-karetsas-fehlt-dem-bvb-mindestens-im-pokal-1276474/artikel#omrss",
-      "published": "2026-12-01T10:01:36+00:00",
-      "source_id": "kicker_bvb",
-      "source_name": "kicker BVB",
-      "tier": 2,
-      "credibility": 8,
-      "host": "www.kicker.de",
-      "lang": "de",
-      "kind": "rss"
-    },
-    {
       "id": "b6817b3eb2b3510a",
       "title": "Fährmann über Revierderby: \"Kann die ganze Schalker Saison retten\"",
       "summary": "Ralf Fährmann freut sich auf das Revierderby zwischen Schalke 04 und Borussia Dortmund. Für den Ex-Keeper kann das Spiel die ganze Saison der Königsblauen retten.",
@@ -332,6 +332,66 @@
       "kind": "rss"
     },
     {
+      "id": "036956faf1e5c161",
+      "title": "Hundeweihnachtsmarkt in NRW: Besucher haben nur 2 Tage Zeit",
+      "summary": "Leckerlis statt gebrannter Mandeln, Halsbänder statt Weihnachtsdeko: Knapp 55 Kilometer von Dortmund entfernt, dreht sich fast alles um Hunde.",
+      "url": "https://www.ruhr24.de/nrw/freizeit-in-nrw/hundeweihnachtsmarkt-nrw-hund-bad-sassendorf-eintritt-dortmund-aussteller-anfahrt-tickets-94622309.html",
+      "published": "2026-12-04T09:43:00+00:00",
+      "source_id": "ruhr24_bvb",
+      "source_name": "RUHR24 BVB",
+      "tier": 2,
+      "credibility": 7,
+      "host": "www.ruhr24.de",
+      "lang": "de",
+      "kind": "rss",
+      "image": "https://www.ruhr24.de/assets/images/45/93/45093806-porzellan-hund-schaut-aus-sack-heraus-2oHKuyCv0Oef.jpg"
+    },
+    {
+      "id": "a1960cfe561d9d16",
+      "title": "Bundesliga-intern: Was über BVB-Star Joane Gadou getuschelt wurde",
+      "summary": "Im Sommer zweifelten andere Bundesligisten am BVB-Transfer von Joane Gadou. Inzwischen buhlen Europas Topklubs um den 19-Jährigen.",
+      "url": "https://www.ruhr24.de/bvb/bvb-joane-gadou-bundesliga-vertrag-ausstiegsklausel-ablose-transfer-news-wechsel-borussia-dortmund-94622231.html",
+      "published": "2026-12-04T09:04:00+00:00",
+      "source_id": "ruhr24_bvb",
+      "source_name": "RUHR24 BVB",
+      "tier": 2,
+      "credibility": 7,
+      "host": "www.ruhr24.de",
+      "lang": "de",
+      "kind": "rss",
+      "image": "https://www.ruhr24.de/assets/images/45/120/45120317-bvb-profi-joane-gadoz-2gVqJ5XQGtef.jpg"
+    },
+    {
+      "id": "11fef60183170f5a",
+      "title": "FC Barcelona ruft an: BVB-Star ist Top-3-Wunschspieler",
+      "summary": "Der FC Barcelona sondiert den Transfermarkt nach einem Innenverteidiger. Weit oben auf der Wunschliste: BVB-Star Nico Schlotterbeck.",
+      "url": "https://www.ruhr24.de/bvb/bvb-transfer-news-nico-schlotterbeck-vertrag-wechsel-fc-barcelona-deco-kontakt-borussia-dortmund-94622069.html",
+      "published": "2026-12-04T06:03:34+00:00",
+      "source_id": "ruhr24_bvb",
+      "source_name": "RUHR24 BVB",
+      "tier": 2,
+      "credibility": 7,
+      "host": "www.ruhr24.de",
+      "lang": "de",
+      "kind": "rss",
+      "image": "https://www.ruhr24.de/assets/images/45/115/45115351-barca-sportdirektor-deco-hat-einen-bvb-star-ins-auge-gefasst-2AhQPmZqLLef.jpg"
+    },
+    {
+      "id": "6e87f8ff30d9530e",
+      "title": "Schalke-PK vor Dortmund: Muslic reagiert auf den Krisengipfel mit den Kapitänen",
+      "summary": "Am Sonntag (6. Dezember, 15.30 Uhr) empfängt Schalke 04 Borussia Dortmund zum Revierderby. Heute findet die Pressekonferenz mit Miron Muslic statt.",
+      "url": "https://www.ruhr24.de/s04/fc-schalke-04-live-ticker-pressekonferenz-pk-heute-revierderby-bvb-dortmund-krisengipfel-muslic-s04-94621644.html",
+      "published": "2026-12-04T05:44:00+00:00",
+      "source_id": "ruhr24_bvb",
+      "source_name": "RUHR24 BVB",
+      "tier": 2,
+      "credibility": 7,
+      "host": "www.ruhr24.de",
+      "lang": "de",
+      "kind": "rss",
+      "image": "https://www.ruhr24.de/assets/images/45/109/45109884-schalke-trainer-miron-muslic-vereinslogo-borussia-dortmund-nordkurve-veltins-arena-2ol9urRl0Pef.jpg"
+    },
+    {
       "id": "bc8a2e36865787be",
       "title": "„Titel weggeschmissen“: BVB-Experte rechnet ab",
       "summary": "Der BVB fliegt mit 2:5 gegen Eintracht Frankfurt aus dem DFB-Pokal. Sky-Reporter Patrick Berger findet deutliche Worte.",
@@ -362,49 +422,19 @@
       "image": "https://www.ruhr24.de/assets/images/45/114/45114935-pierre-emerick-aubameyang-steigt-aus-einem-auto-aus-2gkLqrLfEpef.jpg"
     },
     {
-      "id": "f91b009938f80d50",
-      "title": "„Wunsch hinterlegt“: Ex-BVB-Stürmer vor dauerhafter Bundesliga-Rückkehr",
-      "summary": "Ein ehemaliger BVB-Stürmer ist nach einer schweren Zeit wieder in Top-Form. Nun träumen Verein und Spieler von einer längeren Zusammenarbeit.",
-      "url": "https://www.ruhr24.de/bvb/bvb-transfer-news-niclas-fuellkrug-werder-bremen-leihe-wechsel-west-ham-zukunft-borussia-dortmund-94621074.html",
-      "published": "2026-12-03T14:02:04+00:00",
-      "source_id": "ruhr24_bvb",
-      "source_name": "RUHR24 BVB",
+      "id": "1d5aee30390ee01a",
+      "title": "BVB-Auftritt in Frankfurt zeigt Risse im Beton: Welche Rolle die Dauerbelastung spielt",
+      "summary": "Borussia Dortmunds Defensive kassiert in zwei Partien sieben Gegentore. Die Spur führt zur hohen Belastung einzelner Spieler. Was die Daten verraten.",
+      "url": "https://www.ruhrnachrichten.de/bvb/bvb-defensive-zeigt-risse-belastung-daten-erklaeren-gegentore-frankfurt-w1282351-2002323120/",
+      "published": "2026-12-04T05:00:00+00:00",
+      "source_id": "rn_bvb",
+      "source_name": "Ruhr Nachrichten BVB",
       "tier": 2,
-      "credibility": 7,
-      "host": "www.ruhr24.de",
+      "credibility": 8,
+      "host": "www.ruhrnachrichten.de",
       "lang": "de",
       "kind": "rss",
-      "image": "https://www.ruhr24.de/assets/images/45/108/45108164-niclas-fuellkrug-und-julien-duranville-schauen-fokussiert-2uuxVPnpJGef.jpg"
-    },
-    {
-      "id": "ebac0a53ceb78497",
-      "title": "Schwerer Unfall in Dortmund: Auto überschlägt sich auf der B54",
-      "summary": "Eine Fahrerin verliert in Dortmund die Kontrolle über ihr Auto. Kurz darauf kommt es zum Überschlag.",
-      "url": "https://www.ruhr24.de/dortmund/dortmund-news-b54-unfall-sperrung-verkehr-verletzte-seniorin-polizei-aktuell-94620934.html",
-      "published": "2026-12-03T13:02:32+00:00",
-      "source_id": "ruhr24_bvb",
-      "source_name": "RUHR24 BVB",
-      "tier": 2,
-      "credibility": 7,
-      "host": "www.ruhr24.de",
-      "lang": "de",
-      "kind": "rss",
-      "image": "https://www.ruhr24.de/assets/images/45/114/45114043-ein-auto-liegt-auf-der-b54-auf-dem-dach-2tyGJP5Mudef.jpg"
-    },
-    {
-      "id": "0643fd8ef2b6dcd3",
-      "title": "Radikale Maßnahme: Ex-BVB-Trainer schickt Spieler in die Wildnis",
-      "summary": "Ex-BVB-Trainer Mike Tullberg kämpft in Dänemark um den Titel. Um die Teamchemie zu stärken, bringt er seine Spieler in außergewöhnliche Situationen.",
-      "url": "https://www.ruhr24.de/bvb/bvb-trainer-news-mike-tullberg-fc-midtjylland-daenemark-meisterschaft-interview-borussia-dortmund-94620684.html",
-      "published": "2026-12-03T11:14:53+00:00",
-      "source_id": "ruhr24_bvb",
-      "source_name": "RUHR24 BVB",
-      "tier": 2,
-      "credibility": 7,
-      "host": "www.ruhr24.de",
-      "lang": "de",
-      "kind": "rss",
-      "image": "https://www.ruhr24.de/assets/images/45/107/45107514-ex-bvb-trainer-mike-tullberg-schaut-zur-seite-2qhzrYFSLqef.jpg"
+      "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/12/03/17/630_0900_7239728_-320x160.jpg"
     },
     {
       "id": "7ef68a7cd9b25267",
@@ -572,19 +602,19 @@
       "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/12/02/21/630_0900_7234540_-320x160.jpg"
     },
     {
-      "id": "66fdd6b54f2b52e7",
-      "title": "BVB vor Pokal-Showdown in Frankfurt: Kovac verkündet Karetsas-Diagnose",
-      "summary": "Borussia Dortmund tritt zum Pokal-Showdown bei Eintracht Frankfurt an. BVB-Trainer Niko Kovac verkündet die Diagnose bei Konstantinos Karetsas.",
-      "url": "https://www.ruhrnachrichten.de/bvb/bvb-pokal-showdown-frankfurt-kovac-karetsas-diagnose-dfb-pokal-w1280905-2002320273/",
-      "published": "2026-12-02T15:44:00+00:00",
-      "source_id": "rn_bvb",
-      "source_name": "Ruhr Nachrichten BVB",
+      "id": "383a7498f7fd7620",
+      "title": "Wechselgerücht: Adeyemi-Entscheidung gefallen",
+      "summary": "Auf der Suche nach einem neuen Offensivspieler muss Paris St. Germain den Namen Karim Adeyemi (24) von der Liste streichen. Einem Bericht der katalanischen Zeitung ‚Sport‘ zufolge zeigt sich weder der (…)",
+      "url": "https://www.fussballtransfers.com/a8609123239697386071-wechselgeruecht-adeyemi-entscheidung-gefallen",
+      "published": "2026-12-04T07:22:00+00:00",
+      "source_id": "fussballtransfers",
+      "source_name": "fussballtransfers.com",
       "tier": 2,
-      "credibility": 8,
-      "host": "www.ruhrnachrichten.de",
+      "credibility": 7,
+      "host": "www.fussballtransfers.com",
       "lang": "de",
       "kind": "rss",
-      "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/12/01/09/630_0900_7223993_-320x160.jpg"
+      "image": "https://assets-de.imgfoot.com/media/cache/1200x675/karim-adeyemi-2627-6ad9ea416ea9b.jpg"
     },
     {
       "id": "58a197789d18a29c",
@@ -1442,6 +1472,21 @@
       "image": "https://i.ytimg.com/vi/RhB_mr5w0y0/hqdefault.jpg"
     },
     {
+      "id": "9923e3a41ecf7a3b",
+      "title": "Der große Derby-Talk vor BVB gegen Schalke: Vier Reporter, zwei Rivalen und viel Zündstoff",
+      "summary": "DORTMUND, 04.12.26: Drei Jahre und neun Monate mussten die Fans warten. Jetzt ist es endlich wieder so weit: Der FC Schalke 04 und Borussia Dortmund treffen im Revierderby aufeinander. Höchste Zeit also, um über die große Rivalität zwischen beiden Klubs zu sprechen. Im großen Derby-Talk treffen die BVB-Reporter Kevin Pinnow und Dirk Krampe auf die Schalke-Reporter Rene Preuß und Norbert Neubaum. Gemeinsam blicken sie auf ihre schönsten und emotionalsten Derby-Erlebnisse, diskutieren über die spo",
+      "url": "https://www.youtube.com/watch?v=iRRDDPcG-nM",
+      "published": "2026-12-04T09:51:46+00:00",
+      "source_id": "yt_rn_bvb",
+      "source_name": "YouTube Ruhr Nachr. BVB",
+      "tier": 2,
+      "credibility": 8,
+      "host": "www.youtube.com",
+      "lang": "de",
+      "kind": "youtube",
+      "image": "https://i.ytimg.com/vi/iRRDDPcG-nM/hqdefault.jpg"
+    },
+    {
       "id": "774ef408711cd35f",
       "title": "Frankfurt-Klatsche in der RN-Analyse: Pokal-Aus ist der erste dicke BVB-Kratzer der Saison",
       "summary": "FRANKFURT / DORTMUND, 03.12.26: Borussia Dortmund kassiert die zweite Pleite in Serie und fliegt gegen Frankfurt aus dem DFB-Pokal. Droht die BVB-Saison zu kippen? Unsere Video-Analyse. Wir sind das BVB-Team der Ruhr Nachrichten. Lasst gerne ein Abo da oder besucht uns auf unseren anderen Kanälen: Website: https://www.ruhrnachrichten.de/bvb/ Facebook: https://www.facebook.com/BVB.News/ Instagram: https://www.instagram.com/rnbvb/ Twitter: https://twitter.com/RNBVB #bvb #bundesliga #rnbvb #borussi",
@@ -1650,21 +1695,6 @@
       "lang": "de",
       "kind": "youtube",
       "image": "https://i.ytimg.com/vi/bkk_df4Z4RY/hqdefault.jpg"
-    },
-    {
-      "id": "a5e1de240a8198a9",
-      "title": "BVB-Vodcast 565: Nmecha trifft und spaltet – müde Borussia siegt sich in die Pause",
-      "summary": "DORTMUND, 09.11.2026 Borussia Dortmund bleibt auf Erfolgskurs! Gegen Betis Sevilla und die SV Elversberg feiert der BVB zwei weitere Siege und verabschiedet sich mit Rückenwind, aber auch reichlich müden Beinen in die Länderspielpause. Das intensive Programm hat Spuren hinterlassen. Dennoch gibt es reichlich Gesprächsstoff: Welche Fortschritte macht die Mannschaft von Niko Kovac? Was bringt die Umstellung auf die Viererkette? Und wo steckt noch Verbesserungspotenzial? Im Mittelpunkt steht zudem ",
-      "url": "https://www.youtube.com/watch?v=NAzGLJUdsbE",
-      "published": "2026-11-09T14:30:06+00:00",
-      "source_id": "yt_rn_bvb",
-      "source_name": "YouTube Ruhr Nachr. BVB",
-      "tier": 2,
-      "credibility": 8,
-      "host": "www.youtube.com",
-      "lang": "de",
-      "kind": "youtube",
-      "image": "https://i.ytimg.com/vi/NAzGLJUdsbE/hqdefault.jpg"
     },
     {
       "id": "dc415613ddf2b913",
@@ -48556,6 +48586,21 @@
       "kind": "rss"
     },
     {
+      "id": "d4e3514f9518df97",
+      "title": "Schalke 04 vs Borussia Dortmund: Exclusive Revierderby preview with legends Asamoah & Owomoyela",
+      "summary": "Bulinews.com sat down exclusively with former Schalke 04 forward Gerald Asamoah and ex-Borussia Dortmund defender Patrick Owomoyela to record a special podcast episode ahead of Sunday's Revierderby.",
+      "url": "https://bulinews.com/schalke-04-borussia-dortmund-exclusive-revierderby-preview-legends-asamoah-owomoyela?bn_feed_preview=1796374560.c6701fc3dbf3d37d8f1992a4135708c593ec189d9f9e186a72055049a23eb91f",
+      "published": "2026-12-04T08:56:00+00:00",
+      "source_id": "bulinews_bvb",
+      "source_name": "Bulinews Dortmund",
+      "tier": 2,
+      "credibility": 7,
+      "host": "bulinews.com",
+      "lang": "en",
+      "kind": "rss",
+      "image": "https://bulinews.com/i/1280/22716.jpg"
+    },
+    {
       "id": "1395ab74438cd12e",
       "title": "A majority share of 30 German clubs vote in favour of maintaining 50+1 rule",
       "summary": "An overwhelming majority of 30 clubs have chosen to support the 50+1 fan ownership model in Germany's professional game.",
@@ -49006,10 +49051,10 @@
       "image": "https://bulinews.com/i/1280/22324.jpg"
     },
     {
-      "id": "08fcebe786582252",
+      "id": "b926cca6b28f14e6",
       "title": "Leaders BVB host in-form Leverkusen, Wounded HSV and Bayern clash, Englischen Wochen planning: Five things to look out for on Bundesliga Matchday 11",
       "summary": "Four highly-anticipated games will take place on matchday 11 of the Bundesliga.",
-      "url": "https://bulinews.com/leaders-bvb-host-form-leverkusen-wounded-hsv-and-bayern-clash-englischen-wochen-planning-five-things-look-out-for-bundesliga-matchday-11?bn_feed_preview=1795765740.cffd5aaede83bff0f6b77c58d217e823d7c1770d058751478e83915dc38b285e",
+      "url": "https://bulinews.com/leaders-bvb-host-form-leverkusen-wounded-hsv-and-bayern-clash-englischen-wochen-planning-five-things-look-out-for-bundesliga-matchday-11",
       "published": "2026-11-27T07:49:00+00:00",
       "source_id": "bulinews_bvb",
       "source_name": "Bulinews Dortmund",
@@ -49021,10 +49066,10 @@
       "image": "https://bulinews.com/i/1280/22519.jpg"
     },
     {
-      "id": "1ae717a6a9dd3f18",
+      "id": "65d0b03dba4b4565",
       "title": "Ebnoutalib expected to stay at Frankfurt despite rumours of a winter exit",
       "summary": "The 23-year-old is expected to see out the 2026/27 season at the Hessen club despite rumours of a swift departure in January.",
-      "url": "https://bulinews.com/ebnoutalib-expected-stay-frankfurt-despite-rumours-winter-exit?bn_feed_preview=1795763760.0922271aab19153fb5b2f804fc550c4fc61d5572174821fe9769fdcf744bc7e2",
+      "url": "https://bulinews.com/ebnoutalib-expected-stay-frankfurt-despite-rumours-winter-exit",
       "published": "2026-11-27T07:16:00+00:00",
       "source_id": "bulinews_bvb",
       "source_name": "Bulinews Dortmund",
@@ -49291,21 +49336,6 @@
       "image": "https://bulinews.com/i/1280/22389.jpg"
     },
     {
-      "id": "9efef48a08ff7b8b",
-      "title": "Confirmed lineups: Borussia Mönchengladbach vs. Borussia Dortmund",
-      "summary": "Here's how Gladbach and Dortmund take to the field on Matchday 10 of the Bundesliga.",
-      "url": "https://bulinews.com/confirmed-lineups-borussia-monchengladbach-borussia-dortmund-1",
-      "published": "2026-11-21T13:27:00+00:00",
-      "source_id": "bulinews_bvb",
-      "source_name": "Bulinews Dortmund",
-      "tier": 2,
-      "credibility": 7,
-      "host": "bulinews.com",
-      "lang": "en",
-      "kind": "rss",
-      "image": "https://bulinews.com/i/1280/22381.jpg"
-    },
-    {
       "id": "5ed1eabc24c10d0d",
       "title": "DFB Pokal last 16 results: Eintracht Frankfurt thrash Borussia Dortmund as holders Bayern Munich advance",
       "summary": "The DFB Pokal last 16 certainly didn&#8217;t disappoint. With goals galore and cup upsets, recap the round&#8217;s action and find out who&#8217;s in the hat for the quarter-final draw below&#8230;&#8230;",
@@ -49445,6 +49475,36 @@
       "host": "www.getfootballnewsgermany.com",
       "lang": "en",
       "kind": "rss"
+    },
+    {
+      "id": "ede630e9ab648922",
+      "title": "Niko Kovac laments missed opportunities from DFB-Pokal loss to Frankfurt",
+      "summary": "The BVB were beaten 5-2 in the last-16 of the cup!",
+      "url": "https://bvbbuzz.com/niko-kovac-laments-missed-opportunities-from-dfb-pokal-loss-to-frankfurt-01m8zwgk9fs6?utm_source=RSS",
+      "published": "2026-12-04T07:23:51+00:00",
+      "source_id": "bvbbuzz",
+      "source_name": "BVB Buzz",
+      "tier": 4,
+      "credibility": 5,
+      "host": "bvbbuzz.com",
+      "lang": "en",
+      "kind": "rss",
+      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_1729,h_972,x_0,y_51/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/395/01m8zyy1gbfks254fey8.jpg"
+    },
+    {
+      "id": "e38f5e5d36cd235c",
+      "title": "5 talking points from Borussia Dortmund's 5-2 loss to Eintracht Frankfurt",
+      "summary": "The BVB's German Cup ends prematurely yet again...",
+      "url": "https://bvbbuzz.com/5-talking-points-from-borussia-dortmund-s-5-2-loss-to-eintracht-frankfurt-01m8ztgd2y1a?utm_source=RSS",
+      "published": "2026-12-04T06:37:06+00:00",
+      "source_id": "bvbbuzz",
+      "source_name": "BVB Buzz",
+      "tier": 4,
+      "credibility": 5,
+      "host": "bvbbuzz.com",
+      "lang": "en",
+      "kind": "rss",
+      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_7830,h_4404,x_0,y_255/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/395/01m8ztpgkvve4ssq931m.jpg"
     },
     {
       "id": "3915b3cbc09e056f",
@@ -50765,36 +50825,6 @@
       "lang": "en",
       "kind": "rss",
       "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_6631,h_3729,x_0,y_305/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/395/01m5gzzz151jcx5ytfsv.jpg"
-    },
-    {
-      "id": "0273bae6ff1e03f4",
-      "title": "\"It feels good\" - BVB chief hails Dortmund after Champions League win over Sabah",
-      "summary": "Dortmund rode on a Serhou Guirassy double to win 2-1 in Azerbaijan.",
-      "url": "https://bvbbuzz.com/it-feels-good-bvb-chief-hails-dortmund-after-champions-league-win-over-sabah-01m5gxwsc6zv?utm_source=RSS",
-      "published": "2026-10-22T05:15:00+00:00",
-      "source_id": "bvbbuzz",
-      "source_name": "BVB Buzz",
-      "tier": 4,
-      "credibility": 5,
-      "host": "bvbbuzz.com",
-      "lang": "en",
-      "kind": "rss",
-      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4683,h_2634,x_0,y_291/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/395/01m5gxya94mgf7d86r6x.jpg"
-    },
-    {
-      "id": "77f0307b79c88d9c",
-      "title": "Carney Chukwuemeka makes a case for more playing time",
-      "summary": "The Austrian was bright spot for the BVB on his first start of the season this Tuesday against Sabah.",
-      "url": "https://bvbbuzz.com/carney-chukwuemeka-makes-a-case-for-more-playing-time-01m5gtqfp7br?utm_source=RSS",
-      "published": "2026-10-22T04:27:55+00:00",
-      "source_id": "bvbbuzz",
-      "source_name": "BVB Buzz",
-      "tier": 4,
-      "credibility": 5,
-      "host": "bvbbuzz.com",
-      "lang": "en",
-      "kind": "rss",
-      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5772,h_3246,x_0,y_385/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/395/01m5gv4nv6s0jc628bg2.jpg"
     },
     {
       "id": "0cfc20b77660bbec",
@@ -57562,11 +57592,11 @@
       "image": "https://img.sparknews.funkemedien.de/413852931/413852931_1796330007_v16_9_600.jpeg"
     },
     {
-      "id": "2ce66dd5b44aac97",
-      "title": "Ernüchterung und Frust nach Pokal-Aus: Muss der BVB jetzt alles in Frage stellen?",
-      "summary": "Borussia Dortmund scheidet mit 2:5 im DFB-Pokal bei Eintracht Frankfurt aus. Ist der Spitzenreiter der Bundesliga einfach nicht titelreif?",
-      "url": "https://www.waz.de/sport/borussia-dortmund/article413843404/borussia-dortmund-ernuechterung-und-frust-nach-pokal-aus-muss-der-bvb-jetzt-alles-in-frage-stellen.html",
-      "published": "2026-12-03T14:26:55+00:00",
+      "id": "383074527df82669",
+      "title": "Aufreger bei Schalke gegen BVB: Diese zehn Derbys sorgten für Gesprächsstoff",
+      "summary": "100 Revierderbys in der Bundesliga haben sich Schalke 04 und Borussia Dortmund bereits geliefert. Wir blicken zurück auf die größten Aufreger.",
+      "url": "https://www.waz.de/sport/borussia-dortmund/article413839503/aufreger-bei-schalke-gegen-bvb-diese-zehn-derbys-sorgten-fuer-gespraechsstoff.html",
+      "published": "2026-12-04T04:54:00+00:00",
       "source_id": "waz_sport",
       "source_name": "WAZ Sport",
       "tier": 2,
@@ -57574,7 +57604,22 @@
       "host": "www.waz.de",
       "lang": "de",
       "kind": "rss",
-      "image": "https://img.sparknews.funkemedien.de/413849953/413849953_1796309635_v16_9_600.jpeg"
+      "image": "https://img.sparknews.funkemedien.de/413842197/413842197_1796299783_v16_9_600.jpeg"
+    },
+    {
+      "id": "0332f77e4b379219",
+      "title": "Welchen Bundesliga-Rekord Schalkes Edin Dzeko im Derby knacken könnte",
+      "summary": "Vor dem Revierderby blicken wir auf spannende Fakten und Statistiken rund um Schalke 04 und Borussia Dortmund.",
+      "url": "https://www.waz.de/sport/fc-schalke-04/article413846364/welchen-bundesligarekord-schalkes-edin-dzeko-im-derby-knacken-koennte.html",
+      "published": "2026-12-04T05:05:00+00:00",
+      "source_id": "waz_sport",
+      "source_name": "WAZ Sport",
+      "tier": 2,
+      "credibility": 7,
+      "host": "www.waz.de",
+      "lang": "de",
+      "kind": "rss",
+      "image": "https://img.sparknews.funkemedien.de/413846429/413846429_1796294993_v16_9_600.jpeg"
     },
     {
       "id": "29fd6a112b55b600",
@@ -57592,11 +57637,11 @@
       "image": "https://img.sparknews.funkemedien.de/413851571/413851571_1796319813_v16_9_600.jpeg"
     },
     {
-      "id": "c8bdb0a2c804e112",
-      "title": "Beim Abschlusstraining: Schalke-Ultras rufen zu Derby-Einstimmung auf",
-      "summary": "Einen Tag vor dem Revierderby gegen den BVB ist das Ende des Abschlusstrainings des FC Schalke 04 öffentlich.",
-      "url": "https://www.waz.de/sport/fc-schalke-04/article413844279/beim-abschlusstraining-schalke-ultras-rufen-zu-derby-einstimmung-auf.html",
-      "published": "2026-12-03T11:17:00+00:00",
+      "id": "54ef83ec1a14b3ae",
+      "title": "BVB-PK heute live! Was Kovac zu Derby, Personal und Lehren aus Frankfurt sagt",
+      "summary": "Borussia Dortmund will das Ruder mit einem erfolgreichen Revierderby auf Schalke herumreißen. Niko Kovac sagt, wie das gelingen soll. Der Ticker.",
+      "url": "https://www.waz.de/sport/borussia-dortmund/article413854991/bvb-pk-heute-live-was-kovac-zu-derby-personal-und-lehren-aus-frankfurt-sagt.html",
+      "published": "2026-12-04T09:37:00+00:00",
       "source_id": "waz_sport",
       "source_name": "WAZ Sport",
       "tier": 2,
@@ -57604,7 +57649,22 @@
       "host": "www.waz.de",
       "lang": "de",
       "kind": "rss",
-      "image": "https://img.sparknews.funkemedien.de/413844387/413844387_1796286674_v16_9_600.jpeg"
+      "image": "https://img.sparknews.funkemedien.de/413855450/413855450_1796376810_v16_9_600.jpeg"
+    },
+    {
+      "id": "676c985b4fa63ec4",
+      "title": "Schalke-PK heute live! Muslic spricht über Krisensitzung – sein Derby-Plan",
+      "summary": "Endlich wieder Revierderby! Vor dem Duell mit dem BVB äußert sich Schalkes Trainer Miron Muslic heute in der Pressekonferenz zu allen wichtigen Themen.",
+      "url": "https://www.waz.de/sport/fc-schalke-04/article413854198/schalke-pk-heute-live-muslic-spricht-ueber-krisensitzung-sein-derby-plan.html",
+      "published": "2026-12-04T09:04:00+00:00",
+      "source_id": "waz_sport",
+      "source_name": "WAZ Sport",
+      "tier": 2,
+      "credibility": 7,
+      "host": "www.waz.de",
+      "lang": "de",
+      "kind": "rss",
+      "image": "https://img.sparknews.funkemedien.de/413854586/413854586_1796372893_v16_9_600.jpeg"
     },
     {
       "id": "951339876ca0a37d",
@@ -57652,6 +57712,21 @@
       "image": "https://img.sparknews.funkemedien.de/413847823/413847823_1796301564_v16_9_600.jpeg"
     },
     {
+      "id": "2ce66dd5b44aac97",
+      "title": "Ernüchterung und Frust nach Pokal-Aus: Muss der BVB jetzt alles in Frage stellen?",
+      "summary": "Borussia Dortmund scheidet mit 2:5 im DFB-Pokal bei Eintracht Frankfurt aus. Ist der Spitzenreiter der Bundesliga einfach nicht titelreif?",
+      "url": "https://www.waz.de/sport/borussia-dortmund/article413843404/borussia-dortmund-ernuechterung-und-frust-nach-pokal-aus-muss-der-bvb-jetzt-alles-in-frage-stellen.html",
+      "published": "2026-12-03T14:26:55+00:00",
+      "source_id": "waz_sport",
+      "source_name": "WAZ Sport",
+      "tier": 2,
+      "credibility": 7,
+      "host": "www.waz.de",
+      "lang": "de",
+      "kind": "rss",
+      "image": "https://img.sparknews.funkemedien.de/413849953/413849953_1796309635_v16_9_600.jpeg"
+    },
+    {
       "id": "b070fdd9030094d9",
       "title": "Schalke gegen BVB: Ärger um Derby-Schiedsrichter Sven Jablonski",
       "summary": "Sven Jablonski pfeift das Revierderby Schalke gegen Dortmund. Der VfL Bochum regt sich gerade über ihn auf.",
@@ -57682,6 +57757,21 @@
       "image": "https://img.sparknews.funkemedien.de/413848350/413848350_1796303280_v16_9_600.jpeg"
     },
     {
+      "id": "fea6c0af8e831817",
+      "title": "Schiedsrichter darf für den BVB keine Ausrede für Pleite gegen Leverkusen sein",
+      "summary": "BVB-Trainer Niko Kovac kritisierte nach der Niederlage gegen Leverkusen Schiedsrichter Daniel Schlager. Damit aber machte er es sich viel zu einfach.",
+      "url": "https://www.waz.de/sport/borussia-dortmund/article413820002/schiedsrichter-darf-fuer-den-bvb-keine-ausrede-fuer-pleite-gegen-leverkusen-sein.html",
+      "published": "2026-11-30T16:30:00+00:00",
+      "source_id": "waz_sport",
+      "source_name": "WAZ Sport",
+      "tier": 2,
+      "credibility": 7,
+      "host": "www.waz.de",
+      "lang": "de",
+      "kind": "rss",
+      "image": "https://img.sparknews.funkemedien.de/413820826/413820826_1796052098_v16_9_600.jpeg"
+    },
+    {
       "id": "55679adc7664598b",
       "title": "Zu behäbig, zu unpräzise, zu unentschlossen: Der bittere BVB-Abend in der Einzelkritik",
       "summary": "Erst die Pleite in der Bundesliga gegen Bayer Leverkusen, nun das Aus im DFB-Pokal gegen Eintracht Frankfurt: Die Noten zum nächsten Rückschlag für Borussia Dortmund.",
@@ -57697,6 +57787,21 @@
       "image": "https://img.sparknews.funkemedien.de/413847149/413847149_1796297343_v16_9_600.jpeg"
     },
     {
+      "id": "c8bdb0a2c804e112",
+      "title": "Beim Abschlusstraining: Schalke-Ultras rufen zu Derby-Einstimmung auf",
+      "summary": "Einen Tag vor dem Revierderby gegen den BVB ist das Ende des Abschlusstrainings des FC Schalke 04 öffentlich.",
+      "url": "https://www.waz.de/sport/fc-schalke-04/article413844279/beim-abschlusstraining-schalke-ultras-rufen-zu-derby-einstimmung-auf.html",
+      "published": "2026-12-03T11:17:00+00:00",
+      "source_id": "waz_sport",
+      "source_name": "WAZ Sport",
+      "tier": 2,
+      "credibility": 7,
+      "host": "www.waz.de",
+      "lang": "de",
+      "kind": "rss",
+      "image": "https://img.sparknews.funkemedien.de/413844387/413844387_1796286674_v16_9_600.jpeg"
+    },
+    {
       "id": "a1d732a71c2314ea",
       "title": "„Schalke soll absteigen“: Was sich ein Derby-Paar für den Rivalen wünscht",
       "summary": "Nadine und Darius Schmidt fiebern dem Revierderby zwischen Schalke und dem BVB am Nikolaustag entgegen – mit ziemlich unterschiedlichen Hoffnungen.",
@@ -57710,21 +57815,6 @@
       "lang": "de",
       "kind": "rss",
       "image": "https://img.sparknews.funkemedien.de/413827882/413827882_1796290458_v16_9_600.jpeg"
-    },
-    {
-      "id": "fea6c0af8e831817",
-      "title": "Schiedsrichter darf für den BVB keine Ausrede für Pleite gegen Leverkusen sein",
-      "summary": "BVB-Trainer Niko Kovac kritisierte nach der Niederlage gegen Leverkusen Schiedsrichter Daniel Schlager. Damit aber machte er es sich viel zu einfach.",
-      "url": "https://www.waz.de/sport/borussia-dortmund/article413820002/schiedsrichter-darf-fuer-den-bvb-keine-ausrede-fuer-pleite-gegen-leverkusen-sein.html",
-      "published": "2026-11-30T16:30:00+00:00",
-      "source_id": "waz_sport",
-      "source_name": "WAZ Sport",
-      "tier": 2,
-      "credibility": 7,
-      "host": "www.waz.de",
-      "lang": "de",
-      "kind": "rss",
-      "image": "https://img.sparknews.funkemedien.de/413820826/413820826_1796052098_v16_9_600.jpeg"
     },
     {
       "id": "cf7a3e237d15582f",
@@ -57860,36 +57950,6 @@
       "lang": "de",
       "kind": "rss",
       "image": "https://img.sparknews.funkemedien.de/413830711/413830711_1796136637_v16_9_600.jpeg"
-    },
-    {
-      "id": "b22228059ddb55f9",
-      "title": "Nach Einsatz bei BVB-Spiel: Notärztlich versorgter Fan gestorben – Klub reagiert",
-      "summary": "Die Nachricht vom Tod eines Fans, der bei der Partie des BVB gegen Leverkusen im Stadion durch einen Notarzt versorgt wurde, berührt auch den Verein.",
-      "url": "https://www.waz.de/sport/borussia-dortmund/article413827578/nach-einsatz-bei-bvb-spiel-notaerztlich-versorgter-fan-gestorben-klub-reagiert.html",
-      "published": "2026-12-01T11:52:00+00:00",
-      "source_id": "waz_sport",
-      "source_name": "WAZ Sport",
-      "tier": 2,
-      "credibility": 7,
-      "host": "www.waz.de",
-      "lang": "de",
-      "kind": "rss",
-      "image": "https://img.sparknews.funkemedien.de/413827694/413827694_1796126145_v16_9_600.jpeg"
-    },
-    {
-      "id": "a0ab7f469189289f",
-      "title": "Rückblick auf den ersten Themed Broadcast der Bundesliga",
-      "summary": "Die gesamte Begegnung zwischen dem FC Bayern München und Borussia Dortmund wurde anhand der offiziellen Spieldaten live in einer Playmobil-Welt abgebildet. The post Rückblick auf den ersten Themed Broadcast der Bundesliga appeared first on Bundesliga-Gruppe .",
-      "url": "https://www.bundesliga-gruppe.de/innovation/rueckblick-auf-den-ersten-themed-broadcast-der-bundesliga/",
-      "published": "2026-11-17T13:23:39+00:00",
-      "source_id": "dfl_presse",
-      "source_name": "DFL Presse",
-      "tier": 3,
-      "credibility": 9,
-      "host": "www.bundesliga-gruppe.de",
-      "lang": "de",
-      "kind": "rss",
-      "image": "https://www.bundesliga-gruppe.de/wp-content/plugins/dfl-embed-blocker/assets/img/icons/youtube.svg"
     },
     {
       "id": "ab71d64609dbc220",
@@ -58424,53 +58484,11 @@
       "kind": "rss"
     },
     {
-      "id": "585797e335860033",
-      "title": "Ole Book erklärt die 2:5-Niederlage von Borussia Dortmund gegen Frankfurt: \"Zu viele defensive Fehler\" - Tribuna.com",
-      "summary": "Ole Book erklärt die 2:5-Niederlage von Borussia Dortmund gegen Frankfurt: \"Zu viele defensive Fehler\" &nbsp;&nbsp; Tribuna.com",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbVh4LWE3WVh2OTFFMUtJZUhNTkV3dUxFZjNfT0lENWtQdnpFWVVKeTZKeXJHU2FDUEhielFuYUczQUJ1ME83UGJ4dVhmSUprSl9CV2V4Zkl6VVJ0aEFwRjU5eW1UU2IxUE9nNU9lelBSODRJN2NJbWpreDB6eUlicXJOcE1fallkLW9aa2V1VzNjaHFBQzllampXc240S3MxRzZkTElDQ2d3V2FpSnYtc2d1MXRLVjZLMHVxYnRPVU5Fa21ZSGY4NdIBzgFBVV95cUxPSUxrMC1nblJYdWpaU21DLVloZU5QU3duYkRuMzVTYVMtR0lIZlVUdF9lenhfaHhGYlRlWDdwcnBiaXpzWnhMTV81dmpRQTctcldKN1pXbVdNcC1wWDFjRV8zT011WVdZRFh4dWxVT1NDdHhBekJCMWRUejZVYlhTdWF1TVp6Vjk0bnZaTXhBN01Ed2dJdmhVX0w1UVhYREUxcEY1azFWZTF5ejVBZ3k0cUlla3VhVUVkZHNZTHFMUzhkV2FuVXE2U29naFc3Zw?oc=5",
-      "published": "2026-12-03T06:43:00+00:00",
-      "source_id": "gnews_romano",
-      "source_name": "Insider-Radar Romano",
-      "tier": 1,
-      "credibility": 7,
-      "host": "news.google.com",
-      "lang": "de",
-      "kind": "rss"
-    },
-    {
-      "id": "3201d41b4bc9a34a",
-      "title": "Nach 2:5 gegen Eintracht Frankfurt: Felix Nmecha spricht von einem enttäuschenden Auftritt des BVB - Tribuna.com",
-      "summary": "Nach 2:5 gegen Eintracht Frankfurt: Felix Nmecha spricht von einem enttäuschenden Auftritt des BVB &nbsp;&nbsp; Tribuna.com",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVUh1ZTBXWHduSmpqa09iRmIzZzktVm1kbE9KRFlnVHlkZWZFaGFORzBlWHZSWXFMZjhURnRnN180aVVKNFpQZTJ3UG5PVUtfR1NpS3JQYzVyUGhWSzRqcHBzMzVOOGZCWlZKVTFsTmVVUVA3ZDlQUjgxUkhhNTVQZ3l6eUtMbTB2XzBTc1dZRFZFcVRKOG12ZFcwRDZYTGJWcmZwdVZSNWtSc3YzRm84anF4NzdZellDTnJqcXRld1l1cjRSM2Nr0gHMAUFVX3lxTFBtYjlwcFBSeGxGQnk0SjZNZ0hvOEx0R2FkMkJURGZQUUR6Q2ZxYVZxazlUZWxoR2tFM3diamxCU2ttVk5DX3pqeHVReU50WE8ta3ZMNGUzWV9vWl9QQ0lKME5BT3RzQ1NxdHFFU0xKZ1NvYkozWl94YmJYQ2h4R0tBOVFKMEVuYTB4MkR4b1pUTmhYeHFWTDIxWUloOUphOHVqRzlLRGF1R2FLMGVmbFdLTXVaZHQ3RXBMaFFDRDcxalJDNE00OWRWdmM4Zw?oc=5",
-      "published": "2026-12-03T10:11:00+00:00",
-      "source_id": "gnews_romano",
-      "source_name": "Insider-Radar Romano",
-      "tier": 1,
-      "credibility": 7,
-      "host": "news.google.com",
-      "lang": "de",
-      "kind": "rss"
-    },
-    {
       "id": "abaf717a97b74c87",
       "title": "BVB-Leihe vor dem Aus? Arsenal prüft Nwaneri-Zukunft im Winter - Sky.de",
       "summary": "BVB-Leihe vor dem Aus? Arsenal prüft Nwaneri-Zukunft im Winter &nbsp;&nbsp; Sky.de",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNXQwSVI4ajdQcHF0Z2FJak5PbmpWSldUZkI0Tm1ieTRZbjZTRTJISzBRWUtWNnlpRUg5ams0ZFIzZ3ZreWhISmhtTEFtLUFlSFp5QWxxQmdINlJReTlYY1pWQTFqZWlPaFBMNTR0VWhZLTFyVjlxUVAyalgwbm1aQlNvdTM4aG1ZYzR1UG55N3FkM1FIbVJpWmFEMWNoTG84X29SVEhNUzQxeFRQcGZkMWJUajRsUQ?oc=5",
       "published": "2026-11-30T14:25:00+00:00",
-      "source_id": "gnews_berger",
-      "source_name": "Insider-Radar Berger",
-      "tier": 1,
-      "credibility": 7,
-      "host": "news.google.com",
-      "lang": "de",
-      "kind": "rss"
-    },
-    {
-      "id": "559a0940415d3c74",
-      "title": "Ebnoutalib zum BVB? Dortmund hat womöglich ein Ass im Ärmel - Fussball Europa",
-      "summary": "Ebnoutalib zum BVB? Dortmund hat womöglich ein Ass im Ärmel &nbsp;&nbsp; Fussball Europa",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYnVQeWF1MDRUaUNZZnlscXdBVzFWUnplUEZ3bGpDZGhnVUsyX3BhNjhXdmNYUU84MEVKQm1YMXRPM0dkVFFxX25xOUZxcGwyRDE2TlNIdXZncTF6bWJMUU5wbmd0Q21aRHYzX3ZaR3ZpX2dIZnNwODdjS3pWOExJYlFBZF9RSHdRczBNeURYZjFwdmx5TS1N?oc=5",
-      "published": "2026-11-27T06:24:01+00:00",
       "source_id": "gnews_berger",
       "source_name": "Insider-Radar Berger",
       "tier": 1,
@@ -58656,20 +58674,6 @@
       "source_id": "x_plettenberg",
       "source_name": "Florian Plettenberg (Sky)",
       "tier": 1,
-      "credibility": 10,
-      "host": "x.com",
-      "lang": "de",
-      "kind": "x"
-    },
-    {
-      "id": "535c3db11bdb4998",
-      "title": "🏆 𝑷𝑶𝑲𝑨𝑳-𝑴𝑨𝑻𝑪𝑯𝑫𝑨𝒀 🏆 🆚 @Eintracht 🏆 Achtelfinale ⏰ 20:45 Uhr 🍿 @SkySportDE | @sportschau #️⃣ #SGEBVB | #DFBPokal",
-      "summary": "🏆 𝑷𝑶𝑲𝑨𝑳-𝑴𝑨𝑻𝑪𝑯𝑫𝑨𝒀 🏆 🆚 @Eintracht 🏆 Achtelfinale ⏰ 20:45 Uhr 🍿 @SkySportDE | @sportschau #️⃣ #SGEBVB | #DFBPokal https://t.co/OCxfvJBVtc",
-      "url": "https://x.com/BVB",
-      "published": "2026-12-02T08:11:08+00:00",
-      "source_id": "x_bvb",
-      "source_name": "BVB (offiziell)",
-      "tier": 3,
       "credibility": 10,
       "host": "x.com",
       "lang": "de",
