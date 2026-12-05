@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-04T21:52:19.942217+00:00",
-  "duration_s": 51.41,
+  "fetched_at": "2026-12-05T02:02:22.881885+00:00",
+  "duration_s": 82.49,
   "sources_ok": 39,
   "sources_fail": 2,
   "stale_sources": [
@@ -13,13 +13,13 @@
       "id": "reddit_soccer_bvb",
       "newest_item": "2026-11-10T14:20:25+00:00",
       "days_silent": 24,
-      "fail_runs": 218
+      "fail_runs": 219
     },
     {
       "id": "reddit_bvb",
       "newest_item": "2026-11-17T10:27:46+00:00",
       "days_silent": 17,
-      "fail_runs": 170
+      "fail_runs": 171
     }
   ],
   "items": [
@@ -127,6 +127,20 @@
       "summary": "Dortmund-Trainer Niko Kovac spricht vor dem Spiel gegen Schalke 04 über die vielen Fehler der Abwehr gegen Eintracht Frankfurt und verteidigt seine Spieler.",
       "url": "https://www.kicker.de/kovac-zur-bvb-abwehr-wir-haben-den-gegner-eingeladen-1277751/video#omrss",
       "published": "2026-12-04T12:35:46+00:00",
+      "source_id": "kicker_bvb",
+      "source_name": "kicker BVB",
+      "tier": 2,
+      "credibility": 8,
+      "host": "www.kicker.de",
+      "lang": "de",
+      "kind": "rss"
+    },
+    {
+      "id": "9d60b8201d80ce67",
+      "title": "Meiste Torschussvorlagen ohne Assist: Ein Schalker und ein Dortmunder führen",
+      "summary": "Wenn es am Sonntag zum Revierderby zwischen Schalke und dem BVB kommt, treffen auch die beiden Bundesligaspieler aufeinander, die bislang die meisten Torschussvorlagen in dieser Saison gaben, aber dennoch ohne Assist dastehen. Eine Übersicht.",
+      "url": "https://www.kicker.de/meiste-torschussvorlagen-ohne-assist-ein-schalker-und-ein-dortmunder-fuehren-1277679/slideshow#omrss",
+      "published": "2026-12-04T09:31:08+00:00",
       "source_id": "kicker_bvb",
       "source_name": "kicker BVB",
       "tier": 2,
@@ -276,20 +290,6 @@
       "kind": "rss"
     },
     {
-      "id": "c724864ba1079c3f",
-      "title": "\"Ein Auftritt wie heute darf dem BVB kein zweites Mal passieren\"",
-      "summary": "Der BVB geriet im Pokal in Frankfurt mit 2:5 unter die Räder. kicker-Reporter Christian Woop blickt voraus auf das Revierderby und erklärt, das den Dortmundern so ein Auftritt dort nicht passieren darf.",
-      "url": "https://www.kicker.de/ein-auftritt-wie-heute-darf-dem-bvb-kein-zweites-mal-passieren-1277352/video#omrss",
-      "published": "2026-12-02T23:11:08+00:00",
-      "source_id": "kicker_bvb",
-      "source_name": "kicker BVB",
-      "tier": 2,
-      "credibility": 8,
-      "host": "www.kicker.de",
-      "lang": "de",
-      "kind": "rss"
-    },
-    {
       "id": "6d362770ad26096e",
       "title": "Muslic zollt BVB Respekt und spricht über \"Vorbild\" Kovac",
       "summary": "Miron Muslic sprach vor dem Revierderby über den Respekt, den er dem BVB und dessen Trainer Niko Kovac entgegenbringt.",
@@ -309,48 +309,6 @@
       "summary": "Das 1:8 in Paderborn und die anschließende Wutrede von Schalke-Trainer Miron Muslic hallt weiterhin nach. Doch mittlerweile richten sich die Blicke wieder nach vorne, auf das Revierderby zuhause gegen Dortmund. Dementsprechend zeigte sich auch Muslic wieder deutlich ruhiger, wie kicker-Reporter Toni Lieto analysiert.",
       "url": "https://www.kicker.de/leidenschaft-statt-wutrede-wie-muslic-den-blick-aufs-derby-richtet-1277839/video#omrss",
       "published": "2026-12-04T16:02:10+00:00",
-      "source_id": "kicker_bundesliga",
-      "source_name": "kicker Bundesliga",
-      "tier": 2,
-      "credibility": 8,
-      "host": "www.kicker.de",
-      "lang": "de",
-      "kind": "rss"
-    },
-    {
-      "id": "777635031452aec0",
-      "title": "Hütter lobt Koch: \"Hat die Mannschaft absolut im Griff\"",
-      "summary": "Frankfurts Trainer Adi Hütter spricht auf der Pressekonferenz über seine Führungsspieler, und lobt große Teile seiner Mannschaft nach der Leistung gegen Borussia Dortmund im Pokal.",
-      "url": "https://www.kicker.de/huetter-lobt-koch-hat-die-mannschaft-absolut-im-griff-1277827/video#omrss",
-      "published": "2026-12-04T14:51:20+00:00",
-      "source_id": "kicker_bundesliga",
-      "source_name": "kicker Bundesliga",
-      "tier": 2,
-      "credibility": 8,
-      "host": "www.kicker.de",
-      "lang": "de",
-      "kind": "rss"
-    },
-    {
-      "id": "518eb6d5946ed30b",
-      "title": "Als Matriciani im Revierderby zu \"Goatriciani\" wurde",
-      "summary": "Die Saison 2022/23 fand für den FC Schalke 04 mit dem Abstieg ein bitteres Ende. Doch zumindest das Rückspiel gegen den Rivalen Borussia Dortmund dürften die Fans noch in guter Erinnerung behalten. Vor allem wegen eines Schalkers, der sich mit einer Aktion zur Legende machte.",
-      "url": "https://www.kicker.de/als-matriciani-im-revierderby-zu-goatriciani-wurde-1276584/video#omrss",
-      "published": "2026-12-04T14:40:23+00:00",
-      "source_id": "kicker_bundesliga",
-      "source_name": "kicker Bundesliga",
-      "tier": 2,
-      "credibility": 8,
-      "host": "www.kicker.de",
-      "lang": "de",
-      "kind": "rss"
-    },
-    {
-      "id": "70790408a7f55e0c",
-      "title": "Warum Guirassy trotz kleiner Ladehemmung unverzichtbar ist",
-      "summary": "Serhou Guirassy muss bei Borussia Dortmund gerade mehr Fußball arbeiten als spielen. Trainer Niko Kovac sieht darin aber auch eine Chance.",
-      "url": "https://www.kicker.de/warum-guirassy-trotz-kleiner-ladehemmung-unverzichtbar-ist-1277794/artikel#omrss",
-      "published": "2026-12-04T14:36:21+00:00",
       "source_id": "kicker_bundesliga",
       "source_name": "kicker Bundesliga",
       "tier": 2,
@@ -482,7 +440,7 @@
     {
       "id": "3fe322f7ea4a0d30",
       "title": "Weidenfeller sieht BVB gegen Schalke in der Pflicht: „Einiges an Kredit verspielt“",
-      "summary": "Roman Weidenfeller sieht Borussia Dortmund gegen Schalke in der Pflicht. Der Ex-Torhüter lobt die Arbeit von Niko Kovac - sieht aber ein großes BVB-Problem.",
+      "summary": "Roman Weidenfeller sieht Borussia Dortmund gegen Schalke in der Pflicht. Der Ex-Torhüter lobt die Arbeit von Niko Kovac - erkennt aber ein großes BVB-Problem.",
       "url": "https://www.ruhrnachrichten.de/bvb/borussia-dortmund-schalke-weidenfeller-revierderby-bvb-kritik-nach-pokalaus-w1282443-2002323209/",
       "published": "2026-12-04T21:30:00+00:00",
       "source_id": "rn_bvb",
@@ -58483,20 +58441,6 @@
       "summary": "Drei Jahre lang musste die Bundesliga auf das Revierderby warten - am Sonntag ist es wieder so weit. Dann ist Borussia Dortmund beim FC Schalke 04 zu Gast. Coach Niko Kovac gab zuvor ein Verletzungsupdate zu Marcel Sabitzer und Konstantinos Karetsas. https://www.kicker.de/sabitzer-ist-fit-fuer-das-derby-karetsas-muss-sich-noch-gedulden-1277738/artikel#omrss",
       "url": "https://bsky.app/profile/kicker.de/post/3n3tthuz7ik2n",
       "published": "2026-12-04T12:53:00+00:00",
-      "source_id": "bsky_kicker",
-      "source_name": "kicker (Bluesky)",
-      "tier": 2,
-      "credibility": 8,
-      "host": "bsky.app",
-      "lang": "de",
-      "kind": "rss"
-    },
-    {
-      "id": "b9c251be6a34fe4c",
-      "title": "Eintracht Frankfurt steht im Viertelfinale des DFB-Pokals. Im Heimspiel gegen den BVB profitierte die SGE auch von",
-      "summary": "Eintracht Frankfurt steht im Viertelfinale des DFB-Pokals. Im Heimspiel gegen den BVB profitierte die SGE auch von Fehlern der Dortmunder und hatte einen überragenden Ebnoutalib, der einen Dreierpack schnürte. https://www.kicker.de/frankfurt-gegen-dortmund-2026-dfb-pokal-5275748/spielbericht#omrss",
-      "url": "https://bsky.app/profile/kicker.de/post/3n3prjj53hh2g",
-      "published": "2026-12-02T22:07:00+00:00",
       "source_id": "bsky_kicker",
       "source_name": "kicker (Bluesky)",
       "tier": 2,
