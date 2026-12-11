@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-11T14:55:03.193564+00:00",
-  "duration_s": 58.39,
+  "fetched_at": "2026-12-11T17:58:23.085887+00:00",
+  "duration_s": 57.6,
   "sources_ok": 39,
   "sources_fail": 2,
   "stale_sources": [
@@ -13,16 +13,30 @@
       "id": "reddit_soccer_bvb",
       "newest_item": "2026-11-10T14:20:25+00:00",
       "days_silent": 31,
-      "fail_runs": 281
+      "fail_runs": 282
     },
     {
       "id": "reddit_bvb",
       "newest_item": "2026-11-17T10:27:46+00:00",
       "days_silent": 24,
-      "fail_runs": 233
+      "fail_runs": 234
     }
   ],
   "items": [
+    {
+      "id": "4b4345807a7f5ad7",
+      "title": "DFB-Pokal-Viertelfinale: Wann findet die Auslosung statt?",
+      "summary": "Am 13. Dezember werden die vier Paarungen im DFB-Pokal-Viertelfinale ausgelost. Gespielt wird jedoch erst im Februar. Die wichtigsten Fragen und Antworten.",
+      "url": "https://www.kicker.de/auslosung-dfb-pokal-achtelfinale-termin-modus-976435/artikel#omrss",
+      "published": "2026-12-11T15:32:31+00:00",
+      "source_id": "kicker_bvb",
+      "source_name": "kicker BVB",
+      "tier": 2,
+      "credibility": 8,
+      "host": "www.kicker.de",
+      "lang": "de",
+      "kind": "rss"
+    },
     {
       "id": "f92797d7daabb8cd",
       "title": "UEFA-Ranking: Bundesliga klettert trotz Bayern - England bricht ein",
@@ -276,20 +290,6 @@
       "kind": "rss"
     },
     {
-      "id": "abb538faa6566c5f",
-      "title": "Er hat die Ruhe weg: Kobel nimmt Schuss lässig mit der Brust an",
-      "summary": "Gregor Kobel ließ sich im Spiel gegen Inter nicht aus der Ruhe bringen und nahm einen Schuss von der Mittellinie lässig mit der Brust an. Die Szene gibt es hier im Video.",
-      "url": "https://www.kicker.de/er-hat-die-ruhe-weg-kobel-nimmt-schuss-laessig-mit-der-brust-an-1279684/video#omrss",
-      "published": "2026-12-09T21:58:13+00:00",
-      "source_id": "kicker_bvb",
-      "source_name": "kicker BVB",
-      "tier": 2,
-      "credibility": 8,
-      "host": "www.kicker.de",
-      "lang": "de",
-      "kind": "rss"
-    },
-    {
       "id": "da442131f3ccadd2",
       "title": "Kramaric auf der Pirsch: Wer am häufigsten gegen Bayern in der Bundesliga traf",
       "summary": "Lange war Marco Reus der gefährlichste aktive BL-Spieler gegen den FC Bayern. Inzwischen hat Hoffenheims Andrej Kramaric den Ex-Dortmunder abgelöst. Bis zum Allzeit-Rekord fehlt jedoch noch einiges - und ein Spieler hat sogar mehr Tore als Spiele.",
@@ -304,32 +304,19 @@
       "kind": "rss"
     },
     {
-      "id": "8ee3d6ecfa962780",
-      "title": "Wie der BVB die Infektionswelle stoppen will - und wo die Grenzen liegen",
-      "summary": "Borussia Dortmund kämpft im Jahresendspurt auch mit vielen Krankheitsfällen. Die Gründe - und was der BVB dagegen machen will.",
-      "url": "https://www.kicker.de/wie-der-bvb-die-infektionswelle-stoppen-will-und-wo-die-grenzen-liegen-1279840/artikel#omrss",
-      "published": "2026-12-10T16:15:48+00:00",
-      "source_id": "kicker_bundesliga",
-      "source_name": "kicker Bundesliga",
+      "id": "2acabf7c5671c1b6",
+      "title": "Niko Kovac enthüllt: BVB-Plan mit Alexander Meyer wurde gecancelt",
+      "summary": "Der BVB muss im Spiel gegen den FC Augsburg auf der Torwart-Position wechseln. Die Entscheidung steht schon länger fest, doch es läuft nicht wie geplant.",
+      "url": "https://www.ruhr24.de/bvb/bvb-fc-augsburg-alexander-meyer-gregor-kobel-torwart-ausfall-niko-kovac-news-borussia-dortmund-94635117.html",
+      "published": "2026-12-11T16:04:38+00:00",
+      "source_id": "ruhr24_bvb",
+      "source_name": "RUHR24 BVB",
       "tier": 2,
-      "credibility": 8,
-      "host": "www.kicker.de",
+      "credibility": 7,
+      "host": "www.ruhr24.de",
       "lang": "de",
-      "kind": "rss"
-    },
-    {
-      "id": "764db4265ac87378",
-      "title": "Baum erinnert an Alcacer-Tor: \"Gedacht, das Stadion bricht zusammen\"",
-      "summary": "Auf der Pressekonferenz vor dem Spiel bei Borussia Dortmund spricht FCA-Trainer Manuel Baum über die Stärken des BVB und erinnert an einen Siegtreffer aus dem Jahre 2018.",
-      "url": "https://www.kicker.de/baum-erinnert-an-alcacer-tor-gedacht-das-stadion-bricht-zusammen-1279882/video#omrss",
-      "published": "2026-12-10T14:17:54+00:00",
-      "source_id": "kicker_bundesliga",
-      "source_name": "kicker Bundesliga",
-      "tier": 2,
-      "credibility": 8,
-      "host": "www.kicker.de",
-      "lang": "de",
-      "kind": "rss"
+      "kind": "rss",
+      "image": "https://www.ruhr24.de/assets/images/45/222/45222599-alexander-meyer-und-niko-kovac-schauen-ernst-2ls8mw7HLZ89.jpg"
     },
     {
       "id": "ea2280a57ae1c823",
@@ -347,9 +334,9 @@
       "image": "https://www.ruhr24.de/assets/images/45/207/45207291-konstantinos-karetsas-in-einer-collage-mit-dem-fca-wappen-2uuRhZKyl589.jpg"
     },
     {
-      "id": "9a300722927b5db8",
-      "title": "BVB-Profi bekommt neuen Trainer – Dortmund-Zukunft offen",
-      "summary": "Ein BVB-Profi bekommt einen prominenten neuen Nationaltrainer. Eine Entscheidung über die Zukunft des Spielers zögert sich hingegen weiter hinaus.",
+      "id": "22d307d80bc8497c",
+      "title": "Verwirrung um möglichen neuen Trainer für BVB-Star – Dortmund-Zukunft offen",
+      "summary": "Ein BVB-Profi sollte einem Bericht zufolge einen prominenten neuen Nationaltrainer bekommen. Doch dieser hat nun ein anderes Angebot auf dem Tisch.",
       "url": "https://www.ruhr24.de/bvb/bvb-ramy-bensebaini-trainer-vertrag-wechsel-transfer-nationalmannschaft-algerien-borussia-dortmund-94633838.html",
       "published": "2026-12-11T10:00:00+00:00",
       "source_id": "ruhr24_bvb",
@@ -362,19 +349,34 @@
       "image": "https://www.ruhr24.de/assets/images/45/186/45186036-roberto-martinez-ramy-bensebaini-und-eine-fahne-von-borussia-dortmund-2mnyWi91xa89.jpg"
     },
     {
-      "id": "70d1546a5e1171ae",
-      "title": "BVB gegen Bergisch Gladbach: Plötzlich wackeln 5 Spieler",
-      "summary": "Der BVB II empfängt den SV Bergisch Gladbach. RUHR24 berichtet im Live-Ticker. Vorher trifft die U23 die Personalnot der Profis.",
-      "url": "https://www.ruhr24.de/bvb/bvb-bergisch-gladbach-live-ticker-u23-aufstellung-startelf-riedl-kovac-rios-heute-borussia-dortmund-94633652.html",
-      "published": "2026-12-11T07:01:19+00:00",
-      "source_id": "ruhr24_bvb",
-      "source_name": "RUHR24 BVB",
+      "id": "210f38d01cdecfce",
+      "title": "BVB-U23 will gegen Bergisch Gladbach mit Sieg in Winterpause gehen: Regionalliga im Liveticker",
+      "summary": "Die BVB-U23 will mit einem Sieg gegen den SV Bergisch Gladbach in die Winterpause gehen. Die Regionalliga West im Liveticker.",
+      "url": "https://www.ruhrnachrichten.de/bvb/bvb-u23-letztes-spiel-sieg-gegen-bergisch-gladbach-regionalliga-liveticker-w1285851-2002332898/",
+      "published": "2026-12-11T16:30:00+00:00",
+      "source_id": "rn_bvb",
+      "source_name": "Ruhr Nachrichten BVB",
       "tier": 2,
-      "credibility": 7,
-      "host": "www.ruhr24.de",
+      "credibility": 8,
+      "host": "www.ruhrnachrichten.de",
       "lang": "de",
       "kind": "rss",
-      "image": "https://www.ruhr24.de/assets/images/45/208/45208964-daniel-rios-in-einer-collage-mit-dem-wappen-des-sv-bergisch-gladbach-2n3FMRelPE89.jpg"
+      "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/12/11/10/630_0900_7276094_-315x160.jpg"
+    },
+    {
+      "id": "f899b605b224aeca",
+      "title": "Alexander Meyer nach 763 Tagen zurück im BVB-Tor: Gespräche über Zukunft laufen",
+      "summary": "BVB-Torhüter Alexander Meyer steht gegen Augsburg nach 763 Tagen vor seinem Bundesliga-Comeback. Auch in Sachen Zukunft gibt es Bewegung.",
+      "url": "https://www.ruhrnachrichten.de/bvb/bvb-alexander-meyer-comeback-nach-763-tagen-zukunftsgespraeche-laufen-w1285501-2002332964/",
+      "published": "2026-12-11T15:30:00+00:00",
+      "source_id": "rn_bvb",
+      "source_name": "Ruhr Nachrichten BVB",
+      "tier": 2,
+      "credibility": 8,
+      "host": "www.ruhrnachrichten.de",
+      "lang": "de",
+      "kind": "rss",
+      "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/12/11/11/630_0900_7273226_-320x160.jpg"
     },
     {
       "id": "d39429418b6d0d29",
@@ -527,34 +529,19 @@
       "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/12/10/03/630_0900_7269879_-320x160.jpg"
     },
     {
-      "id": "fae12924ecaa6d9e",
-      "title": "Elfmeter-Zoff bei BVB gegen Inter: Kovac verweist auf tragischen Vorfall in Spanien",
-      "summary": "Nach dem umstrittenen BVB-Elfmeter gibt es deutliche Inter-Kritik. Niko Kovac zeigt Verständnis – verweist aber auf einen tragischen Vorfall in Spanien.",
-      "url": "https://www.ruhrnachrichten.de/bvb/elfmeter-zoff-bei-bvb-gegen-inter-kovac-verweist-auf-tragischen-vorfall-in-spanien-w1285174-2002331495/",
-      "published": "2026-12-10T02:12:40+00:00",
-      "source_id": "rn_bvb",
-      "source_name": "Ruhr Nachrichten BVB",
+      "id": "6550cc10d70aa352",
+      "title": "BVB: Klare Tendenz bei Kobel-Ersatz Meyer",
+      "summary": "Alexander Meyer (35) wird seinen auslaufenden Vertrag bei Borussia Dortmund wohl noch einmal verlängern. Nach Informationen der ‚Ruhr Nachrichten‘ haben erste Gespräche zwischen Verein und (…)",
+      "url": "https://www.fussballtransfers.com/a213023571764846347-bvb-klare-tendenz-bei-kobel-ersatz-meyer",
+      "published": "2026-12-11T17:07:57+00:00",
+      "source_id": "fussballtransfers",
+      "source_name": "fussballtransfers.com",
       "tier": 2,
-      "credibility": 8,
-      "host": "www.ruhrnachrichten.de",
+      "credibility": 7,
+      "host": "www.fussballtransfers.com",
       "lang": "de",
       "kind": "rss",
-      "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/12/10/02/630_0900_7269851_-320x160.jpg"
-    },
-    {
-      "id": "46250a8ffa8dcfe0",
-      "title": "BVB-Matchwinner Maximilian Beier schießt nur die wichtigen Tore: „Ich brauchte ihn“",
-      "summary": "Maximilian Beier entwickelt sich zum BVB-Spieler für die wichtigen Tore. Beim 2:1 gegen Inter wollte Niko Kovac eigentlich auf ihn verzichten - es kam anders.",
-      "url": "https://www.ruhrnachrichten.de/bvb/bvb-matchwinner-maximilian-beier-schiesst-wichtige-tore-sieg-gegen-inter-w1285175-2002331491/",
-      "published": "2026-12-10T01:52:37+00:00",
-      "source_id": "rn_bvb",
-      "source_name": "Ruhr Nachrichten BVB",
-      "tier": 2,
-      "credibility": 8,
-      "host": "www.ruhrnachrichten.de",
-      "lang": "de",
-      "kind": "rss",
-      "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/12/10/01/630_0900_7269847_-320x160.jpg"
+      "image": "https://assets-de.imgfoot.com/media/cache/1200x675/alexander-meyer-2324.jpg"
     },
     {
       "id": "5d445073be13e8ea",
@@ -585,51 +572,6 @@
       "lang": "de",
       "kind": "rss",
       "image": "https://assets-de.imgfoot.com/media/cache/1200x675/donyell-malen-2627.jpg"
-    },
-    {
-      "id": "2c31368e2aa10802",
-      "title": "Knie-OP: BVB muss auf Kobel verzichten",
-      "summary": "Für Gregor Kobel ist das Kalenderjahr gelaufen. Der Torhüter von Borussia Dortmund wurde am Knie operiert.Beim 2:1-Sieg gegen Inter Mailand stand Gregor Kobel noch im Tor von Borussia Dortmund und (…)",
-      "url": "https://www.fussballtransfers.com/a3647593711246497290-knie-op-bvb-muss-auf-kobel-verzichten",
-      "published": "2026-12-10T11:54:29+00:00",
-      "source_id": "fussballtransfers",
-      "source_name": "fussballtransfers.com",
-      "tier": 2,
-      "credibility": 7,
-      "host": "www.fussballtransfers.com",
-      "lang": "de",
-      "kind": "rss",
-      "image": "https://assets-de.imgfoot.com/media/cache/1200x675/gregor-kobel-2627-6.jpg"
-    },
-    {
-      "id": "ef60616eec4159d9",
-      "title": "Vier Erkenntnisse nach der BVB-Ekstase",
-      "summary": "Am gestrigen Mittwoch erlebte der Signal Iduna Park einmal mehr eine magische Champions League-Nacht. Borussia Dortmund ist auf dem besten Weg zur direkten Achtelfinal-Qualifikation. Vier Erkenntnisse (…)",
-      "url": "https://www.fussballtransfers.com/a7691544447374556866-vier-erkenntnisse-nach-der-bvb-ekstase",
-      "published": "2026-12-10T11:30:06+00:00",
-      "source_id": "fussballtransfers",
-      "source_name": "fussballtransfers.com",
-      "tier": 2,
-      "credibility": 7,
-      "host": "www.fussballtransfers.com",
-      "lang": "de",
-      "kind": "rss",
-      "image": "https://assets-de.imgfoot.com/media/cache/1200x675/dpaphotosten252440-1920x1080.jpg"
-    },
-    {
-      "id": "7d90c46f5d7fe7cd",
-      "title": "„Skandalöser“ BVB-Sieg | United vor 12-Milliarden-Deal?",
-      "summary": "Während die italienische Presse nach dem Sieg von Borussia Dortmund gegen Inter Mailand vor Wut schäumt, träumen die Eigentümer von Krisenklub Manchester United einem gigantischen Haufen Kohle. Die (…)",
-      "url": "https://www.fussballtransfers.com/a8759639605073621593-skandaloeser-bvb-sieg-united-vor-12-milliarden-deal",
-      "published": "2026-12-10T10:22:24+00:00",
-      "source_id": "fussballtransfers",
-      "source_name": "fussballtransfers.com",
-      "tier": 2,
-      "credibility": 7,
-      "host": "www.fussballtransfers.com",
-      "lang": "de",
-      "kind": "rss",
-      "image": "https://assets-de.imgfoot.com/media/cache/1200x675/presseschau-beierkovacratcliffe.jpg"
     },
     {
       "id": "994985b7001443d2",
@@ -1084,7 +1026,7 @@
     {
       "id": "4e60a146d372bb86",
       "title": "GREGOR KOBEL IS TOO COLD 🥶",
-      "summary": "",
+      "summary": "Don't even dare to try something like that against him #shorts #bvb",
       "url": "https://www.youtube.com/shorts/BH_Vz-vzsTk",
       "published": "2026-12-11T09:22:35+00:00",
       "source_id": "yt_bvb_official",
@@ -48723,20 +48665,6 @@
       "kind": "rss"
     },
     {
-      "id": "9f3b54ecbe505100",
-      "title": "Koch voll des Lobes: Ebnoutalib und Knauff \"überragend\"",
-      "summary": "SGE-Kapitän Robin Koch verteilte nach dem 5:2-Sieg gegen den BVB ein Sonderlob an Younes Ebnoutalib und an Ansgar Knauff.",
-      "url": "https://www.kicker.de/koch-voll-des-lobes-ebnoutalib-und-knauff-ueberragend-1277360/video#omrss",
-      "published": "2026-12-02T23:28:27+00:00",
-      "source_id": "kicker_pokal",
-      "source_name": "kicker DFB-Pokal",
-      "tier": 2,
-      "credibility": 8,
-      "host": "www.kicker.de",
-      "lang": "de",
-      "kind": "rss"
-    },
-    {
       "id": "d6be0540c0e9016b",
       "title": "Jürgen Klopp set for emotional return to Dortmund",
       "summary": "Jürgen Klopp will be going back to Dortmund with the German national team in March.",
@@ -49382,10 +49310,10 @@
       "image": "https://bulinews.com/i/1280/22730.jpg"
     },
     {
-      "id": "9d10e60d0d7e5e27",
+      "id": "5fd4f01b4050c90d",
       "title": "Dortmund-linked Ebnoutalib increasingly likely to leave Frankfurt in summer",
       "summary": "According to the popular German tabloid, the 23-year-old is expected to depart the Hessen giants at the end of the current season.",
-      "url": "https://bulinews.com/dortmund-linked-ebnoutalib-increasingly-likely-leave-frankfurt-summer?bn_feed_preview=1796403300.3d0fd74111411c4b40428de177e3fb5299c5c4bd024647611a1ce2fdd61f6c18",
+      "url": "https://bulinews.com/dortmund-linked-ebnoutalib-increasingly-likely-leave-frankfurt-summer",
       "published": "2026-12-04T16:55:00+00:00",
       "source_id": "bulinews_bvb",
       "source_name": "Bulinews Dortmund",
@@ -49625,6 +49553,21 @@
       "host": "www.getfootballnewsgermany.com",
       "lang": "en",
       "kind": "rss"
+    },
+    {
+      "id": "7d9cc3551f9059dd",
+      "title": "Borussia Dortmund vs Augsburg: Last 5 meetings, reviewed",
+      "summary": "The BVB play their last game of 2026 at the Westfalonstadion!",
+      "url": "https://bvbbuzz.com/borussia-dortmund-vs-augsburg-last-5-meetings-reviewed-01m9jr6dc3r6?utm_source=RSS",
+      "published": "2026-12-11T15:00:33+00:00",
+      "source_id": "bvbbuzz",
+      "source_name": "BVB Buzz",
+      "tier": 4,
+      "credibility": 5,
+      "host": "bvbbuzz.com",
+      "lang": "en",
+      "kind": "rss",
+      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4227,h_2377,x_0,y_313/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/395/01m9jr7yqyqwhn578x6k.jpg"
     },
     {
       "id": "7b3b6733da1aa82e",
@@ -50960,21 +50903,6 @@
       "lang": "en",
       "kind": "rss",
       "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4438,h_2496,x_0,y_329/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/395/01m5vfeydc9kpjgnfb5n.jpg"
-    },
-    {
-      "id": "8005cff5a5c18916",
-      "title": "\"I practice those shots\" - BVB hero Beier reveals the secret behind winning goal",
-      "summary": "The 24-year-old came off the bench to score a golazo and beat Frankfurt.",
-      "url": "https://bvbbuzz.com/i-practice-those-shots-bvb-hero-beier-reveals-the-secret-behind-winning-goal-01m5vbx7znyj?utm_source=RSS",
-      "published": "2026-10-26T07:15:00+00:00",
-      "source_id": "bvbbuzz",
-      "source_name": "BVB Buzz",
-      "tier": 4,
-      "credibility": 5,
-      "host": "bvbbuzz.com",
-      "lang": "en",
-      "kind": "rss",
-      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3543,h_1992,x_0,y_205/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/395/01m5vc1a1y6gn8c6p40a.jpg"
     },
     {
       "id": "eee769db9f819fcf",
@@ -57772,11 +57700,11 @@
       "image": "https://img.sparknews.funkemedien.de/413922742/413922742_1796997699_v16_9_600.jpeg"
     },
     {
-      "id": "c1ac199c47adcd3b",
-      "title": "Klopp-Rückkehr nach Dortmund: DFB-Team spielt im BVB‑Stadion – die Details",
-      "summary": "Die deutsche Fußball-Nationalmannschaft wird im Rahmen der Nations League in Dortmund auflaufen. Der BVB freut sich über das Gastspiel.",
-      "url": "https://www.waz.de/sport/borussia-dortmund/article413918490/klopp-rueckkehr-nach-dortmund-dfb-team-spielt-im-bvbE28091stadion-die-details.html",
-      "published": "2026-12-11T09:21:46+00:00",
+      "id": "e1876670ee820333",
+      "title": "Fan-Kritik an Kovac trotz Erfolgen, Winter-Transferpläne – alles dazu im BVB-Talk",
+      "summary": "Trotz Erfolg ebbt die Kritik an BVB-Trainer Niko Kovac von den eigenen Fans nicht ab. Wieso? In einer neuen Folge „Echte Tiefe“ gehen wir in die Analyse.",
+      "url": "https://www.waz.de/sport/borussia-dortmund/article413914496/borussia-dortmund-fan-kritik-an-kovac-trotz-erfolgen-winter-transferplaene-alles-dazu-im-bvb-talk.html",
+      "published": "2026-12-11T17:25:00+00:00",
       "source_id": "waz_sport",
       "source_name": "WAZ Sport",
       "tier": 2,
@@ -57784,7 +57712,7 @@
       "host": "www.waz.de",
       "lang": "de",
       "kind": "rss",
-      "image": "https://img.sparknews.funkemedien.de/413918538/413918538_1796986523_v16_9_600.jpeg"
+      "image": "https://img.sparknews.funkemedien.de/413926104/413926104_1797009967_v16_9_600.jpeg"
     },
     {
       "id": "18359d518303b864",
@@ -57802,11 +57730,11 @@
       "image": "https://img.sparknews.funkemedien.de/413855766/413855766_1796380386_v16_9_600.jpeg"
     },
     {
-      "id": "4b35d5941da5782d",
-      "title": "Beiers Schuss beschert dem BVB Millionen – und ihm ein Date mit Klopp?",
-      "summary": "Maximilian Beier schießt Dortmund spät zum 2:1-Sieg gegen Inter Mailand. Dem BVB dürfte das Millionen bringen – und ihm vielleicht einen wichtigen Anruf.",
-      "url": "https://www.waz.de/sport/borussia-dortmund/article413908800/beiers-schuss-beschert-dem-bvb-millionen-und-ihm-ein-date-mit-klopp.html",
-      "published": "2026-12-10T18:09:00+00:00",
+      "id": "c1ac199c47adcd3b",
+      "title": "Klopp-Rückkehr nach Dortmund: DFB-Team spielt im BVB‑Stadion – die Details",
+      "summary": "Die deutsche Fußball-Nationalmannschaft wird im Rahmen der Nations League in Dortmund auflaufen. Der BVB freut sich über das Gastspiel.",
+      "url": "https://www.waz.de/sport/borussia-dortmund/article413918490/klopp-rueckkehr-nach-dortmund-dfb-team-spielt-im-bvbE28091stadion-die-details.html",
+      "published": "2026-12-11T09:21:46+00:00",
       "source_id": "waz_sport",
       "source_name": "WAZ Sport",
       "tier": 2,
@@ -57814,7 +57742,7 @@
       "host": "www.waz.de",
       "lang": "de",
       "kind": "rss",
-      "image": "https://img.sparknews.funkemedien.de/413914170/413914170_1796915352_v16_9_600.jpeg"
+      "image": "https://img.sparknews.funkemedien.de/413918538/413918538_1796986523_v16_9_600.jpeg"
     },
     {
       "id": "8103ab7b0d77e58e",
@@ -57877,11 +57805,11 @@
       "image": "https://img.sparknews.funkemedien.de/413847823/413847823_1796301564_v16_9_600.jpeg"
     },
     {
-      "id": "733722c235363f24",
-      "title": "Kann Niko Kovac es den Fans je recht machen? Der BVB gewinnt, die Kritik bleibt",
-      "summary": "Trotz Erfolg ebbt die Kritik an BVB-Trainer Niko Kovac von den eigenen Fans nicht ab. Wieso? In einer neuen Folge „Echte Tiefe“ gehen wir in die Analyse.",
-      "url": "https://www.waz.de/sport/borussia-dortmund/article413914496/kann-niko-kovac-es-den-fans-je-recht-machen-der-bvb-gewinnt-die-kritik-bleibt.html",
-      "published": "2026-12-10T15:07:52+00:00",
+      "id": "4b35d5941da5782d",
+      "title": "Beiers Schuss beschert dem BVB Millionen – und ihm ein Date mit Klopp?",
+      "summary": "Maximilian Beier schießt Dortmund spät zum 2:1-Sieg gegen Inter Mailand. Dem BVB dürfte das Millionen bringen – und ihm vielleicht einen wichtigen Anruf.",
+      "url": "https://www.waz.de/sport/borussia-dortmund/article413908800/beiers-schuss-beschert-dem-bvb-millionen-und-ihm-ein-date-mit-klopp.html",
+      "published": "2026-12-10T18:09:00+00:00",
       "source_id": "waz_sport",
       "source_name": "WAZ Sport",
       "tier": 2,
@@ -57889,7 +57817,7 @@
       "host": "www.waz.de",
       "lang": "de",
       "kind": "rss",
-      "image": "https://img.sparknews.funkemedien.de/413914524/413914524_1796923817_v16_9_600.jpeg"
+      "image": "https://img.sparknews.funkemedien.de/413914170/413914170_1796915352_v16_9_600.jpeg"
     },
     {
       "id": "ae7ad6c2fe07bad2",
@@ -58085,21 +58013,6 @@
       "lang": "de",
       "kind": "rss",
       "image": "https://img.sparknews.funkemedien.de/413892985/413892985_1796739009_v16_9_600.jpeg"
-    },
-    {
-      "id": "6012eb150f5315a1",
-      "title": "3:1 gegen Leverkusen: Erstes Heim-Gegentor für den BVB ein Treffer mit Mehrwert",
-      "summary": "Die BVB-Frauen kassieren gegen Leverkusen ihr erstes Heim-Gegentor der Saison, können dem bei allem Ärger aber auch etwas Positives abgewinnen.",
-      "url": "https://www.waz.de/sport/borussia-dortmund/article413887634/31-gegen-leverkusen-erstes-heim-gegentor-fuer-den-bvb-ein-treffer-mit-mehrwert.html",
-      "published": "2026-12-08T19:20:34+00:00",
-      "source_id": "waz_sport",
-      "source_name": "WAZ Sport",
-      "tier": 2,
-      "credibility": 7,
-      "host": "www.waz.de",
-      "lang": "de",
-      "kind": "rss",
-      "image": "https://img.sparknews.funkemedien.de/413896644/413896644_1796758845_v16_9_600.jpeg"
     },
     {
       "id": "a20beb89c6f3b9ed",
