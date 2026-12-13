@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-13T12:24:06.483073+00:00",
-  "duration_s": 67.85,
+  "fetched_at": "2026-12-13T12:56:16.923044+00:00",
+  "duration_s": 53.14,
   "sources_ok": 39,
   "sources_fail": 2,
   "stale_sources": [
@@ -13,16 +13,30 @@
       "id": "reddit_soccer_bvb",
       "newest_item": "2026-11-10T14:20:25+00:00",
       "days_silent": 32,
-      "fail_runs": 299
+      "fail_runs": 300
     },
     {
       "id": "reddit_bvb",
       "newest_item": "2026-11-17T10:27:46+00:00",
       "days_silent": 26,
-      "fail_runs": 251
+      "fail_runs": 252
     }
   ],
   "items": [
+    {
+      "id": "a0ea003bf7f43d1f",
+      "title": "BVB trauert um Theodor Redder",
+      "summary": "Theodor Redder feierte mit Borussia Dortmund in den Sechzigerjahren die Meisterschaft, den Gewinn des DFB-Pokals und 1966 den ersten deutschen Europapokalsieg. Nun ist der Bäckermeister im Alter von 85 Jahren verstorben.",
+      "url": "https://www.kicker.de/bvb-trauert-um-theodor-redder-1280684/artikel#omrss",
+      "published": "2026-12-13T12:49:37+00:00",
+      "source_id": "kicker_bvb",
+      "source_name": "kicker BVB",
+      "tier": 2,
+      "credibility": 8,
+      "host": "www.kicker.de",
+      "lang": "de",
+      "kind": "rss"
+    },
     {
       "id": "bd4bf05760808570",
       "title": "Matthäus: \"Der BVB darf das Wort 'Meisterschaft' in den Mund nehmen\"",
@@ -290,13 +304,13 @@
       "kind": "rss"
     },
     {
-      "id": "39cc896676c88fbd",
-      "title": "Elfmeter-Diskussion beim BVB: \"Das ist lebensgefährlich\"",
-      "summary": "Maximilian Beier kam rein - und veränderte das Spiel. Dass er aber überhaupt den Siegtreffer erzielen konnte, war nach einem harten Einsteigen von Inters Keeper Josep Martinez nicht selbstverständlich. Während zwei Mailänder auf ihrer Meinung beharrten, hatten die Dortmunder Verantwortlichen ebenfalls klare Sichtweisen.",
-      "url": "https://www.kicker.de/elfmeter-diskussion-beim-bvb-das-ist-lebensgefaehrlich-1279695/artikel#omrss",
-      "published": "2026-12-09T23:33:26+00:00",
-      "source_id": "kicker_bvb",
-      "source_name": "kicker BVB",
+      "id": "a0ea003bf7f43d1f",
+      "title": "BVB trauert um Theodor Redder",
+      "summary": "Theodor Redder feierte mit Borussia Dortmund in den Sechzigerjahren die Meisterschaft, den Gewinn des DFB-Pokals und 1966 den ersten deutschen Europapokalsieg. Nun ist der Bäckermeister im Alter von 85 Jahren verstorben.",
+      "url": "https://www.kicker.de/bvb-trauert-um-theodor-redder-1280684/artikel#omrss",
+      "published": "2026-12-13T12:49:37+00:00",
+      "source_id": "kicker_bundesliga",
+      "source_name": "kicker Bundesliga",
       "tier": 2,
       "credibility": 8,
       "host": "www.kicker.de",
@@ -323,20 +337,6 @@
       "summary": "Borussia Dortmund grüßt nach dem 4:2 gegen den FC Augsburg weiter von der Tabellenführung. Lothar Matthäus ermutigt den BVB dazu, vom Titel zu träumen.",
       "url": "https://www.kicker.de/matthaeus-der-bvb-darf-das-wort-meisterschaft-in-den-mund-nehmen-1280553/video#omrss",
       "published": "2026-12-12T21:40:41+00:00",
-      "source_id": "kicker_bundesliga",
-      "source_name": "kicker Bundesliga",
-      "tier": 2,
-      "credibility": 8,
-      "host": "www.kicker.de",
-      "lang": "de",
-      "kind": "rss"
-    },
-    {
-      "id": "ec7940cca589b547",
-      "title": "Dortmunds 3:0 ist für Baum regelwidrig: \"Nmecha schubst Fellhauer weg\"",
-      "summary": "Manuel Baum unterlag mit dem FC Augsburg bei Borussia Dortmund 2:4. Dabei fühlte sich die erste Hälfte für ihn \"ein bisschen komisch an\", weil sein Team alle vier Gegentore nach Standards kassierte. Das dritte war aus seiner Sicht sogar regelwidrig.",
-      "url": "https://www.kicker.de/dortmunds-3-0-ist-fuer-baum-regelwidrig-nmecha-schubst-fellhauer-weg-1280508/video#omrss",
-      "published": "2026-12-12T18:57:52+00:00",
       "source_id": "kicker_bundesliga",
       "source_name": "kicker Bundesliga",
       "tier": 2,
@@ -691,6 +691,21 @@
       "image": "https://assets-de.imgfoot.com/media/cache/1200x675/alexander-meyer-2324.jpg"
     },
     {
+      "id": "e585a509edb26a12",
+      "title": "BVB gewinnt gegen Augsburg: Ein ungefährdeter Sieg wäre ja auch zu langweilig",
+      "summary": "Wie so oft zeigt der BVB auch gegen den FC Augsburg zwei völlig unterschiedliche Halbzeiten: Auf eine entfesselte erste folgt eine nachlässige zweite. Was sonst noch auf den Rängen und dem Rasen los war, lest ihr in unserem Spielbericht.",
+      "url": "https://schwatzgelb.de/artikel/2026/maenner/wer-braucht-schon-ungefaehrdete-siege",
+      "published": "2026-12-13T12:23:00+00:00",
+      "source_id": "schwatzgelb",
+      "source_name": "Schwatzgelb",
+      "tier": 4,
+      "credibility": 6,
+      "host": "schwatzgelb.de",
+      "lang": "de",
+      "kind": "rss",
+      "image": "https://www.schwatzgelb.de/imager/assets/1210210/939649890_1872629924903792_7480681714671676827_n_a12e44e3210bc53d16e237a7c4555e81.jpg"
+    },
+    {
       "id": "9d6ce7a50d57e392",
       "title": "Eine Ode an den Neuen beim BVB: Mentalitäsmonster, Ausreißer und Scharfschütze - Wer ist Jan-Luca Riedl?",
       "summary": "Einst sah ich Jan-Luca Riedl in seinem ersten U19-Jahr in Leverkusen keinen Zweikampf verlieren. Auf einmal ist er Derbysieger und leitet Tore in der Championsleague ein. Eine Mischung aus Scouting-Report und Huldigung für den Spieler, dessen Stern gerade am aufgehen ist.",
@@ -974,21 +989,6 @@
       "lang": "de",
       "kind": "rss",
       "image": "https://www.schwatzgelb.de/imager/bvb-fotos_de/storage/library/2011-2012-europa-london-bvb/960x960/TOM_3843_a12e44e3210bc53d16e237a7c4555e81.jpg"
-    },
-    {
-      "id": "6d9ae4328b7633e9",
-      "title": "Westtalenhalle Dortmund - 23. November 2026: Aktionärsversammlung 2026: Das Leben nach dem Rheinmetall-Deal",
-      "summary": "Einen Tag nach der relativ entspannten Mitgliederversammlung kommt es heute nun zur Aktionärsversammlung, erneut in der Westfalenhalle. Auch hier gibt es mehrere Satzungsänderungen inklusive eines Gegenantrags, der eigentlich schon erledigt ist. Ihr kriegt hier wieder die Informationen…",
-      "url": "https://schwatzgelb.de/ticker/av-2026",
-      "published": "2026-11-23T15:32:17+00:00",
-      "source_id": "schwatzgelb",
-      "source_name": "Schwatzgelb",
-      "tier": 4,
-      "credibility": 6,
-      "host": "schwatzgelb.de",
-      "lang": "de",
-      "kind": "rss",
-      "image": "https://www.schwatzgelb.de/imager/assets/1209362/20261123_105932-kopie_a12e44e3210bc53d16e237a7c4555e81.jpg"
     },
     {
       "id": "1b424c4d1f5a78c3",
@@ -57907,6 +57907,21 @@
       "image": "https://img.sparknews.funkemedien.de/413930091/413930091_1797106668_v16_9_600.jpeg"
     },
     {
+      "id": "847cdee0cd25f480",
+      "title": "Derby-Prügelei auf Schalke: Was BVB-Ultras kritisieren – es geht um Sturmhauben",
+      "summary": "Nach der Schlägerei beim Derby zwischen Schalke und dem BVB am Nikolaustag hat sich die Dortmunder Ultragruppe The Unity geäußert.",
+      "url": "https://www.waz.de/sport/fc-schalke-04/article413934127/derby-pruegelei-auf-schalke-was-bvb-ultras-kritisieren-es-geht-um-sturmhauben.html",
+      "published": "2026-12-13T12:47:56+00:00",
+      "source_id": "waz_sport",
+      "source_name": "WAZ Sport",
+      "tier": 2,
+      "credibility": 7,
+      "host": "www.waz.de",
+      "lang": "de",
+      "kind": "rss",
+      "image": "https://img.sparknews.funkemedien.de/413874060/413874060_1796581801_v16_9_600.jpeg"
+    },
+    {
       "id": "266118b13c799f04",
       "title": "Vier Standardtore: Joey Veerman liefert BVB gegen Augsburg neue Titel-Argumente",
       "summary": "Beim 4:2-Sieg gegen Augsburg untermauert Standardschütze Joey Veerman seinen Ruf als BVB-Transfercoup – der auch dank eines Ex-Trainers zustande kam.",
@@ -57922,21 +57937,6 @@
       "image": "https://img.sparknews.funkemedien.de/413931472/413931472_1797149273_v16_9_600.jpeg"
     },
     {
-      "id": "56ee97ab3c5e618f",
-      "title": "„Fall Dramé: eine Schande!“ Das steckt hinter Plakaten der BVB-Fans auf Südtribüne",
-      "summary": "Beim Spiel gegen den FC Augsburg verkünden die BVB-Fans ihre Solidarität mit den Brüdern Dramé – und erinnern an einen Fall, der die Stadt Dortmund erschütterte.",
-      "url": "https://www.waz.de/sport/borussia-dortmund/article413930107/fall-dramC3A9-eine-schande-das-steckte-hinter-plakaten-der-bvb-fans-auf-suedtribuene.html",
-      "published": "2026-12-12T19:12:00+00:00",
-      "source_id": "waz_sport",
-      "source_name": "WAZ Sport",
-      "tier": 2,
-      "credibility": 7,
-      "host": "www.waz.de",
-      "lang": "de",
-      "kind": "rss",
-      "image": "https://img.sparknews.funkemedien.de/413930112/413930112_1797102556_v16_9_600.jpeg"
-    },
-    {
       "id": "18359d518303b864",
       "title": "„Revierderby? Wir sehen uns als Westfalen“ – Ricken und Baumann im Interview",
       "summary": "Schalke gegen den BVB, mehr an Fußball geht nicht im Ruhrgebiet. S04-Sportboss Frank Baumann und BVB-Gegenüber Lars Ricken sprechen über das Derby im exklusiven Doppel-Interview.",
@@ -57950,6 +57950,21 @@
       "lang": "de",
       "kind": "rss",
       "image": "https://img.sparknews.funkemedien.de/413855766/413855766_1796380386_v16_9_600.jpeg"
+    },
+    {
+      "id": "56ee97ab3c5e618f",
+      "title": "„Fall Dramé: eine Schande!“ Das steckt hinter Plakaten der BVB-Fans auf Südtribüne",
+      "summary": "Beim Spiel gegen den FC Augsburg verkünden die BVB-Fans ihre Solidarität mit den Brüdern Dramé – und erinnern an einen Fall, der die Stadt Dortmund erschütterte.",
+      "url": "https://www.waz.de/sport/borussia-dortmund/article413930107/fall-dramC3A9-eine-schande-das-steckte-hinter-plakaten-der-bvb-fans-auf-suedtribuene.html",
+      "published": "2026-12-12T19:12:00+00:00",
+      "source_id": "waz_sport",
+      "source_name": "WAZ Sport",
+      "tier": 2,
+      "credibility": 7,
+      "host": "www.waz.de",
+      "lang": "de",
+      "kind": "rss",
+      "image": "https://img.sparknews.funkemedien.de/413930112/413930112_1797102556_v16_9_600.jpeg"
     },
     {
       "id": "4713f80ed952ba85",
@@ -57995,21 +58010,6 @@
       "lang": "de",
       "kind": "rss",
       "image": "https://img.sparknews.funkemedien.de/413929577/413929577_1797093657_v16_9_600.jpeg"
-    },
-    {
-      "id": "5a94a20b8d030c08",
-      "title": "4:0-Führung und dann zittern – BVB zeigt auch gegen Augsburg zwei Gesichter",
-      "summary": "Trotz einer 4:0-Führung gelingt es dem BVB nicht, das Spiel gegen Augsburg ohne Aufregung zu gewinnen. Warum es beim 4:2-Sieg noch knapp wurde.",
-      "url": "https://www.waz.de/sport/borussia-dortmund/article413928783/40-fuehrung-und-dann-zittern-bvb-zeigt-auch-gegen-augsburg-zwei-gesichter.html",
-      "published": "2026-12-12T16:27:00+00:00",
-      "source_id": "waz_sport",
-      "source_name": "WAZ Sport",
-      "tier": 2,
-      "credibility": 7,
-      "host": "www.waz.de",
-      "lang": "de",
-      "kind": "rss",
-      "image": "https://img.sparknews.funkemedien.de/413929328/413929328_1797092701_v16_9_600.jpeg"
     },
     {
       "id": "93b7a0dcfceb576f",
@@ -58072,6 +58072,21 @@
       "image": "https://img.sparknews.funkemedien.de/413874656/413874656_1796586110_v16_9_600.jpeg"
     },
     {
+      "id": "5a94a20b8d030c08",
+      "title": "4:0-Führung und dann zittern – BVB zeigt auch gegen Augsburg zwei Gesichter",
+      "summary": "Trotz einer 4:0-Führung gelingt es dem BVB nicht, das Spiel gegen Augsburg ohne Aufregung zu gewinnen. Warum es beim 4:2-Sieg noch knapp wurde.",
+      "url": "https://www.waz.de/sport/borussia-dortmund/article413928783/40-fuehrung-und-dann-zittern-bvb-zeigt-auch-gegen-augsburg-zwei-gesichter.html",
+      "published": "2026-12-12T16:27:00+00:00",
+      "source_id": "waz_sport",
+      "source_name": "WAZ Sport",
+      "tier": 2,
+      "credibility": 7,
+      "host": "www.waz.de",
+      "lang": "de",
+      "kind": "rss",
+      "image": "https://img.sparknews.funkemedien.de/413929328/413929328_1797092701_v16_9_600.jpeg"
+    },
+    {
       "id": "e1876670ee820333",
       "title": "Fan-Kritik an Kovac trotz Erfolgen, Winter-Transferpläne – alles dazu im BVB-Talk",
       "summary": "Trotz Erfolg ebbt die Kritik an BVB-Trainer Niko Kovac von den eigenen Fans nicht ab. Wieso? In einer neuen Folge „Echte Tiefe“ gehen wir in die Analyse.",
@@ -58130,6 +58145,20 @@
       "lang": "de",
       "kind": "rss",
       "image": "https://img.sparknews.funkemedien.de/413914170/413914170_1796915352_v16_9_600.jpeg"
+    },
+    {
+      "id": "4c636a08aab36a3a",
+      "title": "Wie so oft zeigt der BVB auch gegen den FC Augsburg zwei völlig unterschiedliche Halbzeiten: Auf eine entfesselte erste",
+      "summary": "Wie so oft zeigt der BVB auch gegen den FC Augsburg zwei völlig unterschiedliche Halbzeiten: Auf eine entfesselte erste folgt eine nachlässige zweite. Was sonst noch auf den Rängen und dem Rasen los war, lest ihr in unserem Spielbericht. https://schwatzgelb.de/artikel/2026/maenner/wer-braucht-schon-ungefaehrdete-siege",
+      "url": "https://bsky.app/profile/schwatzgelb.de/post/3n4kg3we2ec2d",
+      "published": "2026-12-13T12:25:00+00:00",
+      "source_id": "bsky_schwatzgelb",
+      "source_name": "Schwatzgelb (Bluesky)",
+      "tier": 4,
+      "credibility": 6,
+      "host": "bsky.app",
+      "lang": "de",
+      "kind": "rss"
     },
     {
       "id": "0821a4b706f5cccf",
@@ -58538,6 +58567,20 @@
       "kind": "rss"
     },
     {
+      "id": "3d960a9b22a567d2",
+      "title": "Theodor Redder feierte mit Borussia Dortmund in den Sechzigerjahren die Meisterschaft, den Gewinn des DFB-Pokals und",
+      "summary": "Theodor Redder feierte mit Borussia Dortmund in den Sechzigerjahren die Meisterschaft, den Gewinn des DFB-Pokals und 1966 den ersten deutschen Europapokalsieg. Nun ist der Bäckermeister im Alter von 85 Jahren verstorben. https://www.kicker.de/bvb-trauert-um-theodor-redder-1280684/artikel#omrss",
+      "url": "https://bsky.app/profile/kicker.de/post/3n4khmkka6n26",
+      "published": "2026-12-13T12:52:00+00:00",
+      "source_id": "bsky_kicker",
+      "source_name": "kicker (Bluesky)",
+      "tier": 2,
+      "credibility": 8,
+      "host": "bsky.app",
+      "lang": "de",
+      "kind": "rss"
+    },
+    {
       "id": "7cf3277af99ee190",
       "title": "Der FC Barcelona hat die Pflichtaufgabe beim abgeschlagenen und noch sieglosen Schlusslicht FC Malaga mit Bravour",
       "summary": "Der FC Barcelona hat die Pflichtaufgabe beim abgeschlagenen und noch sieglosen Schlusslicht FC Malaga mit Bravour gemeistert und es beim 6:0 sogar deutlich gemacht. Während Fermin und Gabriel Jesus doppelt trafen, war Karim Adeyemi sogar an drei Treffern direkt beteiligt. https://www.kicker.de/malaga-gegen-barcelona-2026-la-liga-5223949/spielbericht#omrss",
@@ -58580,20 +58623,6 @@
       "kind": "rss"
     },
     {
-      "id": "a618fb890929094a",
-      "title": "Wunschspieler für die Brandt-Nachfolge: BVB will Genk-Supertalent verpflichten - Sky Sport Austria",
-      "summary": "Wunschspieler für die Brandt-Nachfolge: BVB will Genk-Supertalent verpflichten &nbsp;&nbsp; Sky Sport Austria",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQmppZ3d2MnVLMjRWeUN5eE0tcXpVQWtrRlBFRERsOW9OeFJVbVd0QXVSRGJ4MExVQ2NCVnFNUDFjM1dNWmlsYUpuQkw5R3dLZVc3TlZiVlZ0ZzVwbG85TEJLcm1HS19nSTkwdXhLV21KbV8ya3RzZ1hKbnRSTEo1b3FwMlo0Wk1HQjhxQm1DcXhTb2RLa0RrUTNWUklIa1l6TnB3aUh6VXBJWHlQRHd3?oc=5",
-      "published": "2026-12-07T10:31:00+00:00",
-      "source_id": "gnews_plettenberg",
-      "source_name": "Insider-Radar Plettenberg",
-      "tier": 1,
-      "credibility": 7,
-      "host": "news.google.com",
-      "lang": "de",
-      "kind": "rss"
-    },
-    {
       "id": "7ea6340f64d69215",
       "title": "Konkurrenz für Chukwuemeka? BVB plant wohl Rekordtransfer - LAOLA1",
       "summary": "Konkurrenz für Chukwuemeka? BVB plant wohl Rekordtransfer &nbsp;&nbsp; LAOLA1",
@@ -58622,11 +58651,11 @@
       "kind": "rss"
     },
     {
-      "id": "08aa7ea292158033",
-      "title": "Augsburg traf zuletzt in 12 BuLi-Spielen in Folge - mit BVB wartet aber nun die beste Defensive der Liga - Tribuna.com",
-      "summary": "Augsburg traf zuletzt in 12 BuLi-Spielen in Folge - mit BVB wartet aber nun die beste Defensive der Liga &nbsp;&nbsp; Tribuna.com",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNY08yMUoweUU2Y3RGOE9NanVOSGUzQlN5RG5xUXpISlVyVm53c1FlMkI4OVNEY1k2YVFYN1luWldrSjZ3OHl3cTFvRTQtM3UybHF5ZmhlVFByQXU0UDJxRExGWWpvdHdPaGJFM1lVZ2J5dVRUR3hObjRXaWRsUFZBcUpnWXB2YkZrMXV2UXpLQjE3LWJ2OU02UlRpZGZLaGt4RjJkWlhJQ09XSGNWMnQ4ZGdJTENBYzVQeWo1UmpDODdBajM3TU5QMtIBzgFBVV95cUxOQzhDeG9uSHVwcE5GTmZ3MUFMUWRJSURqMm16cWZ2Y1M4bkJ3ejhicl9QU1lzZUFhOGg0bnB5MkZVUTFWUnVJTHpseTk2X0pTak9oYmZfZzMtNm1CSE5YdzVVdVdPaDMycW44YVdaQ2VzWGQ3WkliNm9nbF8xcWJzeGsyTHFnekQxZ0UzSkVpaDZsRnhtNlNwUWtlWEMzOUxoRUtjTkp1QlZGWm9fVkZ2Qi1FSXVNNzNKQ0s2U2t1dV8zT2ttQ0R5Y0g4ek9tUQ?oc=5",
-      "published": "2026-12-12T11:43:00+00:00",
+      "id": "857a9af70753bae2",
+      "title": "Matthäus lobt den BVB unter Niko Kovac: \"Deswegen sind sie auch ein ernstzunehmender Titelkandidat\" - Tribuna.com",
+      "summary": "Matthäus lobt den BVB unter Niko Kovac: \"Deswegen sind sie auch ein ernstzunehmender Titelkandidat\" &nbsp;&nbsp; Tribuna.com",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYkxqOExfdnBZUUxQaXdwREM2dVRoZDBqb1F5YUJPQ3ozMXZVLUZ2RkdTcVM3ZnF0TnoyOUxSMGFSS0V5NlR2endyekJ2X2FuZHVMWUliT3gxSjJEU2hHTW1nSnBHNjdSV21BY3ktOUV2QjFsNXNFSzJZb1gwX3NZYzg5US1ZLU11VzZ4T2FEVUpmY3BuNmJKSlN3NEpJeGZLVUdLVk9kaGxkZTFaYjNrbko2R25YRjVwUzJlU0Vfc1VMYW0xbS1ZRdIBzgFBVV95cUxNa3h2OWdvTXZPYmlfRXB2OW4tNnV2VmNMdlN0UC01X3ZqVzhKOHlaQU5DbXc0RldNVUhaa3FmNnRlb1RhTVRXSS1FWGVNRXJIWUppOFVtMUZneVJpLUZWX2dfTGRjUnBBZl9FUWxnc3RKUWVIRzRaczcxMG1LM0JtN0E1Z3FaS0tKQWdGa1BWX3JBc29tQkU1ckw5NVprLXhFd2ZzSEpybUV1LWliUnlycktXYnBZWUJqYV9aTzBtV0REam5DNFNJWkpmblg4QQ?oc=5",
+      "published": "2026-12-07T16:57:00+00:00",
       "source_id": "gnews_romano",
       "source_name": "Insider-Radar Romano",
       "tier": 1,
@@ -58636,11 +58665,11 @@
       "kind": "rss"
     },
     {
-      "id": "857a9af70753bae2",
-      "title": "Matthäus lobt den BVB unter Niko Kovac: \"Deswegen sind sie auch ein ernstzunehmender Titelkandidat\" - Tribuna.com",
-      "summary": "Matthäus lobt den BVB unter Niko Kovac: \"Deswegen sind sie auch ein ernstzunehmender Titelkandidat\" &nbsp;&nbsp; Tribuna.com",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYkxqOExfdnBZUUxQaXdwREM2dVRoZDBqb1F5YUJPQ3ozMXZVLUZ2RkdTcVM3ZnF0TnoyOUxSMGFSS0V5NlR2endyekJ2X2FuZHVMWUliT3gxSjJEU2hHTW1nSnBHNjdSV21BY3ktOUV2QjFsNXNFSzJZb1gwX3NZYzg5US1ZLU11VzZ4T2FEVUpmY3BuNmJKSlN3NEpJeGZLVUdLVk9kaGxkZTFaYjNrbko2R25YRjVwUzJlU0Vfc1VMYW0xbS1ZRdIBzgFBVV95cUxNa3h2OWdvTXZPYmlfRXB2OW4tNnV2VmNMdlN0UC01X3ZqVzhKOHlaQU5DbXc0RldNVUhaa3FmNnRlb1RhTVRXSS1FWGVNRXJIWUppOFVtMUZneVJpLUZWX2dfTGRjUnBBZl9FUWxnc3RKUWVIRzRaczcxMG1LM0JtN0E1Z3FaS0tKQWdGa1BWX3JBc29tQkU1ckw5NVprLXhFd2ZzSEpybUV1LWliUnlycktXYnBZWUJqYV9aTzBtV0REam5DNFNJWkpmblg4QQ?oc=5",
-      "published": "2026-12-07T16:57:00+00:00",
+      "id": "08aa7ea292158033",
+      "title": "Augsburg traf zuletzt in 12 BuLi-Spielen in Folge - mit BVB wartet aber nun die beste Defensive der Liga - Tribuna.com",
+      "summary": "Augsburg traf zuletzt in 12 BuLi-Spielen in Folge - mit BVB wartet aber nun die beste Defensive der Liga &nbsp;&nbsp; Tribuna.com",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNY08yMUoweUU2Y3RGOE9NanVOSGUzQlN5RG5xUXpISlVyVm53c1FlMkI4OVNEY1k2YVFYN1luWldrSjZ3OHl3cTFvRTQtM3UybHF5ZmhlVFByQXU0UDJxRExGWWpvdHdPaGJFM1lVZ2J5dVRUR3hObjRXaWRsUFZBcUpnWXB2YkZrMXV2UXpLQjE3LWJ2OU02UlRpZGZLaGt4RjJkWlhJQ09XSGNWMnQ4ZGdJTENBYzVQeWo1UmpDODdBajM3TU5QMtIBzgFBVV95cUxOQzhDeG9uSHVwcE5GTmZ3MUFMUWRJSURqMm16cWZ2Y1M4bkJ3ejhicl9QU1lzZUFhOGg0bnB5MkZVUTFWUnVJTHpseTk2X0pTak9oYmZfZzMtNm1CSE5YdzVVdVdPaDMycW44YVdaQ2VzWGQ3WkliNm9nbF8xcWJzeGsyTHFnekQxZ0UzSkVpaDZsRnhtNlNwUWtlWEMzOUxoRUtjTkp1QlZGWm9fVkZ2Qi1FSXVNNzNKQ0s2U2t1dV8zT2ttQ0R5Y0g4ek9tUQ?oc=5",
+      "published": "2026-12-12T11:43:00+00:00",
       "source_id": "gnews_romano",
       "source_name": "Insider-Radar Romano",
       "tier": 1,
@@ -58683,20 +58712,6 @@
       "summary": "Wunschspieler für die Brandt-Nachfolge: BVB will Karetsas verpflichten &nbsp;&nbsp; Sky.de",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONVdCekFQak9LeG9sTklqSHpZdjZod1RtUWZ0aksxM2ZVd1ZpaEZHUjFqQW5IaVdrXzRDT1R4Z2JqTXNmUzVZRWd0alBIMFJIRHJySWtKMkJSZU1Ga0VwNXJtdmFNXy14Mk1tU0VZS3dHSklSUnlXMDdEOEp2X3RxVmw2U3FDT2ZHQzNoa054MFRzRUdoOEZrZlZaTU9YQjFMeHBHSHpLR0FJUlcxbHBPRmZyN2ZtS1ZubURuOUFmTVM?oc=5",
       "published": "2026-12-07T13:26:00+00:00",
-      "source_id": "gnews_berger",
-      "source_name": "Insider-Radar Berger",
-      "tier": 1,
-      "credibility": 7,
-      "host": "news.google.com",
-      "lang": "de",
-      "kind": "rss"
-    },
-    {
-      "id": "a618fb890929094a",
-      "title": "Wunschspieler für die Brandt-Nachfolge: BVB will Genk-Supertalent verpflichten - Sky Sport Austria",
-      "summary": "Wunschspieler für die Brandt-Nachfolge: BVB will Genk-Supertalent verpflichten &nbsp;&nbsp; Sky Sport Austria",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQmppZ3d2MnVLMjRWeUN5eE0tcXpVQWtrRlBFRERsOW9OeFJVbVd0QXVSRGJ4MExVQ2NCVnFNUDFjM1dNWmlsYUpuQkw5R3dLZVc3TlZiVlZ0ZzVwbG85TEJLcm1HS19nSTkwdXhLV21KbV8ya3RzZ1hKbnRSTEo1b3FwMlo0Wk1HQjhxQm1DcXhTb2RLa0RrUTNWUklIa1l6TnB3aUh6VXBJWHlQRHd3?oc=5",
-      "published": "2026-12-07T10:31:00+00:00",
       "source_id": "gnews_berger",
       "source_name": "Insider-Radar Berger",
       "tier": 1,
