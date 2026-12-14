@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T19:58:56.169517+00:00",
+  "updated_at": "2026-12-14T20:30:37.568100+00:00",
   "items": [
     {
       "id": "c85d4748355f9e28",
@@ -11,7 +11,7 @@
       "source_id": "bulinews_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 6.33,
+      "score": 6.29,
       "category": "other",
       "confirmations": [
         {
@@ -24,7 +24,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.928,
+        "recency": 0.91,
         "specificity": 0.4,
         "relevance": 1.0
       },
@@ -40,7 +40,7 @@
       "source_id": "yt_rn_bvb",
       "tier": 2,
       "kind": "youtube",
-      "score": 6.3,
+      "score": 6.27,
       "category": "other",
       "confirmations": [
         {
@@ -53,7 +53,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.735,
+        "recency": 0.721,
         "specificity": 0.4,
         "relevance": 1.0
       },
@@ -69,7 +69,7 @@
       "source_id": "bulinews_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 6.17,
+      "score": 6.13,
       "category": "other",
       "confirmations": [
         {
@@ -82,40 +82,11 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.949,
+        "recency": 0.93,
         "specificity": 0.2,
         "relevance": 1.0
       },
       "image": "https://bulinews.com/i/1280/23026.jpg"
-    },
-    {
-      "id": "b797ae3e249f4697",
-      "title": "BVB: Neuer Stürmer schon vor Ort",
-      "summary": "BVB-Sportdirektor Ole Book hat mehrere junge Stürmer auf dem Zettel. Einer von ihnen war jetzt bereits im Westfalenstadion zu Gast.Als Borussia Dortmund am Samstag mit 4:2 gegen den FC Augsburg (…)",
-      "url": "https://www.fussballtransfers.com/a6691599897045053120-bvb-neuer-stuermer-schon-vor-ort",
-      "published": "2026-12-14T18:10:17+00:00",
-      "source": "fussballtransfers.com",
-      "source_id": "fussballtransfers",
-      "tier": 2,
-      "kind": "rss",
-      "score": 6.14,
-      "category": "other",
-      "confirmations": [
-        {
-          "source": "fussballtransfers.com",
-          "url": "https://www.fussballtransfers.com/a6691599897045053120-bvb-neuer-stuermer-schon-vor-ort",
-          "tier": 2
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.7,
-        "confirmation": 0.25,
-        "recency": 0.933,
-        "specificity": 0.2,
-        "relevance": 1.0
-      },
-      "image": "https://assets-de.imgfoot.com/media/cache/1200x675/ole-book-2627-v.jpg"
     },
     {
       "id": "18a0e07c587cde0c",
@@ -127,7 +98,7 @@
       "source_id": "sportschau_bl",
       "tier": 2,
       "kind": "rss",
-      "score": 6.14,
+      "score": 6.12,
       "category": "other",
       "confirmations": [
         {
@@ -145,11 +116,40 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.5,
-        "recency": 0.446,
+        "recency": 0.437,
         "specificity": 0.2,
         "relevance": 1.0
       },
       "image": "https://images.sportschau.de/image/b9d9eb1a-1a59-4573-ba84-8a521ed66e1a/AAABomr4ci0/AAABnSSvrFg/16x9-big/bvb-fca-110.jpg?width=1920"
+    },
+    {
+      "id": "b797ae3e249f4697",
+      "title": "BVB: Neuer Stürmer schon vor Ort",
+      "summary": "BVB-Sportdirektor Ole Book hat mehrere junge Stürmer auf dem Zettel. Einer von ihnen war jetzt bereits im Westfalenstadion zu Gast.Als Borussia Dortmund am Samstag mit 4:2 gegen den FC Augsburg (…)",
+      "url": "https://www.fussballtransfers.com/a6691599897045053120-bvb-neuer-stuermer-schon-vor-ort",
+      "published": "2026-12-14T18:10:17+00:00",
+      "source": "fussballtransfers.com",
+      "source_id": "fussballtransfers",
+      "tier": 2,
+      "kind": "rss",
+      "score": 6.1,
+      "category": "other",
+      "confirmations": [
+        {
+          "source": "fussballtransfers.com",
+          "url": "https://www.fussballtransfers.com/a6691599897045053120-bvb-neuer-stuermer-schon-vor-ort",
+          "tier": 2
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.7,
+        "confirmation": 0.25,
+        "recency": 0.914,
+        "specificity": 0.2,
+        "relevance": 1.0
+      },
+      "image": "https://assets-de.imgfoot.com/media/cache/1200x675/ole-book-2627-v.jpg"
     },
     {
       "id": "ed0a87007cf19138",
@@ -161,7 +161,7 @@
       "source_id": "fussballtransfers",
       "tier": 2,
       "kind": "rss",
-      "score": 6.1,
+      "score": 6.06,
       "category": "other",
       "confirmations": [
         {
@@ -174,7 +174,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.911,
+        "recency": 0.892,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -190,7 +190,7 @@
       "source_id": "pod_rn_bvb",
       "tier": 2,
       "kind": "podcast",
-      "score": 6.08,
+      "score": 6.05,
       "category": "matchday",
       "confirmations": [
         {
@@ -203,7 +203,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.728,
+        "recency": 0.714,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -219,7 +219,7 @@
       "source_id": "fussballtransfers",
       "tier": 2,
       "kind": "rss",
-      "score": 6.01,
+      "score": 5.98,
       "category": "transfers",
       "confirmations": [
         {
@@ -232,7 +232,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.869,
+        "recency": 0.851,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -248,7 +248,7 @@
       "source_id": "ruhr24_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 5.98,
+      "score": 5.95,
       "category": "transfers",
       "confirmations": [
         {
@@ -261,7 +261,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.854,
+        "recency": 0.837,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -277,7 +277,7 @@
       "source_id": "x_bvb",
       "tier": 3,
       "kind": "x",
-      "score": 5.92,
+      "score": 5.91,
       "category": "official",
       "confirmations": [
         {
@@ -290,10 +290,39 @@
       "components": {
         "credibility": 1.0,
         "confirmation": 0.25,
-        "recency": 0.297,
+        "recency": 0.291,
         "specificity": 0.2,
         "relevance": 1.0
       }
+    },
+    {
+      "id": "d816122b3d1c6f8a",
+      "title": "Ex-BVB-Star Pascal Groß: Um 15.21 Uhr schafft er Historisches",
+      "summary": "Mit 35 Jahren überholt Ex-BVB-Profi Pascal Groß jetzt sogar Mesut Özil. Sein jüngster Treffer für Brighton schreibt Premier-League-Geschichte.",
+      "url": "https://www.ruhr24.de/bvb/bvb-pascal-gross-rekord-premier-league-scorer-brighton-mesut-oezil-kai-havertz-borussia-dortmund-94639223.html",
+      "published": "2026-12-14T20:00:00+00:00",
+      "source": "RUHR24 BVB",
+      "source_id": "ruhr24_bvb",
+      "tier": 2,
+      "kind": "rss",
+      "score": 5.9,
+      "category": "other",
+      "confirmations": [
+        {
+          "source": "RUHR24 BVB",
+          "url": "https://www.ruhr24.de/bvb/bvb-pascal-gross-rekord-premier-league-scorer-brighton-mesut-oezil-kai-havertz-borussia-dortmund-94639223.html",
+          "tier": 2
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.7,
+        "confirmation": 0.25,
+        "recency": 0.981,
+        "specificity": 0.2,
+        "relevance": 0.667
+      },
+      "image": "https://www.ruhr24.de/assets/images/45/251/45251195-pascal-gross-ist-nach-seinem-bvb-wieder-in-bestform-2DspBHzpWA89.jpg"
     },
     {
       "id": "a446df79f08653d3",
@@ -305,7 +334,7 @@
       "source_id": "fussballtransfers",
       "tier": 2,
       "kind": "rss",
-      "score": 5.82,
+      "score": 5.79,
       "category": "other",
       "confirmations": [
         {
@@ -318,40 +347,11 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.772,
+        "recency": 0.757,
         "specificity": 0.2,
         "relevance": 1.0
       },
       "image": "https://assets-de.imgfoot.com/media/cache/1200x675/miron-muslic-frank-baumann-2526.jpg"
-    },
-    {
-      "id": "2728325835644eec",
-      "title": "Raser baut schweren Unfall in Dortmund – und lässt Verletzte zurück",
-      "summary": "Mitten in der Nacht kracht es an einer Kreuzung im Dortmunder Osten. Ein Mann kommt schwer verletzt in die Klinik. Die Polizei appelliert an Zeugen.",
-      "url": "https://www.ruhr24.de/dortmund/brackel-unfall-flughafenstrasse-polizei-flucht-fahndung-news-kreuzung-audi-vw-aktuell-94639158.html",
-      "published": "2026-12-14T18:00:57+00:00",
-      "source": "RUHR24 BVB",
-      "source_id": "ruhr24_bvb",
-      "tier": 2,
-      "kind": "rss",
-      "score": 5.8,
-      "category": "injury",
-      "confirmations": [
-        {
-          "source": "RUHR24 BVB",
-          "url": "https://www.ruhr24.de/dortmund/brackel-unfall-flughafenstrasse-polizei-flucht-fahndung-news-kreuzung-audi-vw-aktuell-94639158.html",
-          "tier": 2
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.7,
-        "confirmation": 0.25,
-        "recency": 0.927,
-        "specificity": 0.2,
-        "relevance": 0.667
-      },
-      "image": "https://www.ruhr24.de/assets/images/41/716/41716547-blaulicht-ruhr24-regen-2pH1pomsJ089.jpg"
     },
     {
       "id": "28a8032dd8976fde",
@@ -363,7 +363,7 @@
       "source_id": "yt_bvb_official",
       "tier": 3,
       "kind": "youtube",
-      "score": 5.8,
+      "score": 5.79,
       "category": "other",
       "confirmations": [
         {
@@ -376,11 +376,40 @@
       "components": {
         "credibility": 0.9,
         "confirmation": 0.25,
-        "recency": 0.314,
+        "recency": 0.308,
         "specificity": 0.4,
         "relevance": 1.0
       },
       "image": "https://i.ytimg.com/vi/aHsfLQX3g6s/hqdefault.jpg"
+    },
+    {
+      "id": "2728325835644eec",
+      "title": "Raser baut schweren Unfall in Dortmund – und lässt Verletzte zurück",
+      "summary": "Mitten in der Nacht kracht es an einer Kreuzung im Dortmunder Osten. Ein Mann kommt schwer verletzt in die Klinik. Die Polizei appelliert an Zeugen.",
+      "url": "https://www.ruhr24.de/dortmund/brackel-unfall-flughafenstrasse-polizei-flucht-fahndung-news-kreuzung-audi-vw-aktuell-94639158.html",
+      "published": "2026-12-14T18:00:57+00:00",
+      "source": "RUHR24 BVB",
+      "source_id": "ruhr24_bvb",
+      "tier": 2,
+      "kind": "rss",
+      "score": 5.76,
+      "category": "injury",
+      "confirmations": [
+        {
+          "source": "RUHR24 BVB",
+          "url": "https://www.ruhr24.de/dortmund/brackel-unfall-flughafenstrasse-polizei-flucht-fahndung-news-kreuzung-audi-vw-aktuell-94639158.html",
+          "tier": 2
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.7,
+        "confirmation": 0.25,
+        "recency": 0.908,
+        "specificity": 0.2,
+        "relevance": 0.667
+      },
+      "image": "https://www.ruhr24.de/assets/images/41/716/41716547-blaulicht-ruhr24-regen-2pH1pomsJ089.jpg"
     },
     {
       "id": "5ef771ce31752e77",
@@ -392,7 +421,7 @@
       "source_id": "gnews_romano",
       "tier": 1,
       "kind": "rss",
-      "score": 5.78,
+      "score": 5.75,
       "category": "other",
       "confirmations": [
         {
@@ -405,35 +434,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.921,
-        "specificity": 0.2,
-        "relevance": 0.667
-      }
-    },
-    {
-      "id": "179783030718610b",
-      "title": "Nur noch eine Frage des Zeitpunkts: Waldemar Anton vor Verlängerung beim BVB - BVBWLD.de - Aktuelle BVB News",
-      "summary": "Nur noch eine Frage des Zeitpunkts: Waldemar Anton vor Verlängerung beim BVB &nbsp;&nbsp; BVBWLD.de - Aktuelle BVB News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX0lpamdLX0pWWFNmaGRrN0dlVEtFYUlZUjlLV19RVF9MeWwwcjlGc3RMSjhfTUlmMS1laXZGSlFoaDZUWjJQQ3U5THViU2t3cDk1SU1jUVF6dFp6d3d5d0twMEo3Vzd3VlY0NXRraHVvRHRkVF92RGVFNmxCelZGODVYem9mY0ZodmpKNnRnMll0M3p4bktDMXBRZ2pyLUJCMEw1ZzBtcE5hUQ?oc=5",
-      "published": "2026-12-14T17:36:56+00:00",
-      "source": "Insider-Radar Berger",
-      "source_id": "gnews_berger",
-      "tier": 1,
-      "kind": "rss",
-      "score": 5.77,
-      "category": "transfers",
-      "confirmations": [
-        {
-          "source": "Insider-Radar Berger",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX0lpamdLX0pWWFNmaGRrN0dlVEtFYUlZUjlLV19RVF9MeWwwcjlGc3RMSjhfTUlmMS1laXZGSlFoaDZUWjJQQ3U5THViU2t3cDk1SU1jUVF6dFp6d3d5d0twMEo3Vzd3VlY0NXRraHVvRHRkVF92RGVFNmxCelZGODVYem9mY0ZodmpKNnRnMll0M3p4bktDMXBRZ2pyLUJCMEw1ZzBtcE5hUQ?oc=5",
-          "tier": 1
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.7,
-        "confirmation": 0.25,
-        "recency": 0.913,
+        "recency": 0.902,
         "specificity": 0.2,
         "relevance": 0.667
       }
@@ -448,7 +449,7 @@
       "source_id": "rn_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 5.76,
+      "score": 5.73,
       "category": "other",
       "confirmations": [
         {
@@ -461,11 +462,39 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.902,
+        "recency": 0.884,
         "specificity": 0.2,
         "relevance": 0.333
       },
       "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/12/14/17/630_0900_7293834_-320x160.jpg"
+    },
+    {
+      "id": "179783030718610b",
+      "title": "Nur noch eine Frage des Zeitpunkts: Waldemar Anton vor Verlängerung beim BVB - BVBWLD.de - Aktuelle BVB News",
+      "summary": "Nur noch eine Frage des Zeitpunkts: Waldemar Anton vor Verlängerung beim BVB &nbsp;&nbsp; BVBWLD.de - Aktuelle BVB News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX0lpamdLX0pWWFNmaGRrN0dlVEtFYUlZUjlLV19RVF9MeWwwcjlGc3RMSjhfTUlmMS1laXZGSlFoaDZUWjJQQ3U5THViU2t3cDk1SU1jUVF6dFp6d3d5d0twMEo3Vzd3VlY0NXRraHVvRHRkVF92RGVFNmxCelZGODVYem9mY0ZodmpKNnRnMll0M3p4bktDMXBRZ2pyLUJCMEw1ZzBtcE5hUQ?oc=5",
+      "published": "2026-12-14T17:36:56+00:00",
+      "source": "Insider-Radar Berger",
+      "source_id": "gnews_berger",
+      "tier": 1,
+      "kind": "rss",
+      "score": 5.73,
+      "category": "transfers",
+      "confirmations": [
+        {
+          "source": "Insider-Radar Berger",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX0lpamdLX0pWWFNmaGRrN0dlVEtFYUlZUjlLV19RVF9MeWwwcjlGc3RMSjhfTUlmMS1laXZGSlFoaDZUWjJQQ3U5THViU2t3cDk1SU1jUVF6dFp6d3d5d0twMEo3Vzd3VlY0NXRraHVvRHRkVF92RGVFNmxCelZGODVYem9mY0ZodmpKNnRnMll0M3p4bktDMXBRZ2pyLUJCMEw1ZzBtcE5hUQ?oc=5",
+          "tier": 1
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.7,
+        "confirmation": 0.25,
+        "recency": 0.895,
+        "specificity": 0.2,
+        "relevance": 0.667
+      }
     },
     {
       "id": "0641ca939e3a8b17",
@@ -477,7 +506,7 @@
       "source_id": "gnews_berger",
       "tier": 1,
       "kind": "rss",
-      "score": 5.75,
+      "score": 5.71,
       "category": "transfers",
       "confirmations": [
         {
@@ -490,39 +519,10 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.905,
+        "recency": 0.887,
         "specificity": 0.2,
         "relevance": 0.667
       }
-    },
-    {
-      "id": "62c396743a5e472b",
-      "title": "Dortmund and Arsenal vying for AC Milan prodigy Yanis Messaoudi",
-      "summary": "The 17-year-old Algerian is already training with AC Milan's first team amid interest from BVB and Arsenal.",
-      "url": "https://bulinews.com/dortmund-and-arsenal-vying-for-milan-prodigy-yanis-messaoudi?bn_feed_preview=1797267300.3ba3d5d7e4a286b616d862387eb1e60a1d4a92a5eabe657720344d983a1b0ced",
-      "published": "2026-12-14T16:55:00+00:00",
-      "source": "Bulinews Dortmund",
-      "source_id": "bulinews_bvb",
-      "tier": 2,
-      "kind": "rss",
-      "score": 5.72,
-      "category": "other",
-      "confirmations": [
-        {
-          "source": "Bulinews Dortmund",
-          "url": "https://bulinews.com/dortmund-and-arsenal-vying-for-milan-prodigy-yanis-messaoudi?bn_feed_preview=1797267300.3ba3d5d7e4a286b616d862387eb1e60a1d4a92a5eabe657720344d983a1b0ced",
-          "tier": 2
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.7,
-        "confirmation": 0.25,
-        "recency": 0.889,
-        "specificity": 0.2,
-        "relevance": 0.667
-      },
-      "image": "https://bulinews.com/i/1280/23021.jpg"
     },
     {
       "id": "9b8d24aa2efbdb66",
@@ -534,7 +534,7 @@
       "source_id": "rn_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 5.71,
+      "score": 5.68,
       "category": "other",
       "confirmations": [
         {
@@ -547,7 +547,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.708,
+        "recency": 0.693,
         "specificity": 0.2,
         "relevance": 0.667
       },
@@ -563,7 +563,7 @@
       "source_id": "rn_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 5.71,
+      "score": 5.68,
       "category": "other",
       "confirmations": [
         {
@@ -576,40 +576,40 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.54,
+        "recency": 0.53,
         "specificity": 0.2,
         "relevance": 1.0
       },
       "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/01/14/00/630_0900_5284800_-320x160.jpg"
     },
     {
-      "id": "635641f29d6d1503",
-      "title": "Pascal Groß, Bodø/Glimt, Miroslav Klose bei Lazio Rom: Das habt ihr verpasst",
-      "summary": "Norwegen hat einen neuen Meister, ein Pascal schafft große Dinge und die Niederlande geht uns auf die Nerven. Das war am Wochenende auf den anderen Plätzen los.",
-      "url": "https://www.11freunde.de/welt-des-fussballs/pascal-gross-bodo-glimt-miroslav-klose-bei-lazio-rom-das-habt-ihr-verpasst-a-c0f0c756-04c8-486c-8481-b935849786f1#ref=rss",
-      "published": "2026-12-14T16:13:00+00:00",
-      "source": "11Freunde",
-      "source_id": "11freunde",
+      "id": "62c396743a5e472b",
+      "title": "Dortmund and Arsenal vying for AC Milan prodigy Yanis Messaoudi",
+      "summary": "The 17-year-old Algerian is already training with AC Milan's first team amid interest from BVB and Arsenal.",
+      "url": "https://bulinews.com/dortmund-and-arsenal-vying-for-milan-prodigy-yanis-messaoudi?bn_feed_preview=1797267300.3ba3d5d7e4a286b616d862387eb1e60a1d4a92a5eabe657720344d983a1b0ced",
+      "published": "2026-12-14T16:55:00+00:00",
+      "source": "Bulinews Dortmund",
+      "source_id": "bulinews_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 5.69,
+      "score": 5.68,
       "category": "other",
       "confirmations": [
         {
-          "source": "11Freunde",
-          "url": "https://www.11freunde.de/welt-des-fussballs/pascal-gross-bodo-glimt-miroslav-klose-bei-lazio-rom-das-habt-ihr-verpasst-a-c0f0c756-04c8-486c-8481-b935849786f1#ref=rss",
+          "source": "Bulinews Dortmund",
+          "url": "https://bulinews.com/dortmund-and-arsenal-vying-for-milan-prodigy-yanis-messaoudi?bn_feed_preview=1797267300.3ba3d5d7e4a286b616d862387eb1e60a1d4a92a5eabe657720344d983a1b0ced",
           "tier": 2
         }
       ],
       "confirmation_count": 1,
       "components": {
-        "credibility": 0.8,
+        "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.865,
+        "recency": 0.871,
         "specificity": 0.2,
-        "relevance": 0.333
+        "relevance": 0.667
       },
-      "image": "https://cdn.prod.www.11freunde.de/images/612aa369-ff74-45c2-8f41-c65f5f566e57_w1920_r1.778_fpx52.69_fpy54.98.jpg"
+      "image": "https://bulinews.com/i/1280/23021.jpg"
     },
     {
       "id": "fd318e8854f8a6fe",
@@ -621,7 +621,7 @@
       "source_id": "pod_auffesuerd",
       "tier": 1,
       "kind": "podcast",
-      "score": 5.68,
+      "score": 5.66,
       "category": "other",
       "confirmations": [
         {
@@ -634,11 +634,40 @@
       "components": {
         "credibility": 0.9,
         "confirmation": 0.25,
-        "recency": 0.351,
+        "recency": 0.344,
         "specificity": 0.2,
         "relevance": 1.0
       },
       "image": "https://cdn.audiorella.com/podcasts/1498-auffe-sud-der-bvb-podcast-von-sky-sport/1498_cover.jpg?v=1"
+    },
+    {
+      "id": "635641f29d6d1503",
+      "title": "Pascal Groß, Bodø/Glimt, Miroslav Klose bei Lazio Rom: Das habt ihr verpasst",
+      "summary": "Norwegen hat einen neuen Meister, ein Pascal schafft große Dinge und die Niederlande geht uns auf die Nerven. Das war am Wochenende auf den anderen Plätzen los.",
+      "url": "https://www.11freunde.de/welt-des-fussballs/pascal-gross-bodo-glimt-miroslav-klose-bei-lazio-rom-das-habt-ihr-verpasst-a-c0f0c756-04c8-486c-8481-b935849786f1#ref=rss",
+      "published": "2026-12-14T16:13:00+00:00",
+      "source": "11Freunde",
+      "source_id": "11freunde",
+      "tier": 2,
+      "kind": "rss",
+      "score": 5.65,
+      "category": "other",
+      "confirmations": [
+        {
+          "source": "11Freunde",
+          "url": "https://www.11freunde.de/welt-des-fussballs/pascal-gross-bodo-glimt-miroslav-klose-bei-lazio-rom-das-habt-ihr-verpasst-a-c0f0c756-04c8-486c-8481-b935849786f1#ref=rss",
+          "tier": 2
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.8,
+        "confirmation": 0.25,
+        "recency": 0.848,
+        "specificity": 0.2,
+        "relevance": 0.333
+      },
+      "image": "https://cdn.prod.www.11freunde.de/images/612aa369-ff74-45c2-8f41-c65f5f566e57_w1920_r1.778_fpx52.69_fpy54.98.jpg"
     },
     {
       "id": "177ed35c6d0bdccc",
@@ -650,7 +679,7 @@
       "source_id": "bulinews_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 5.62,
+      "score": 5.58,
       "category": "injury",
       "confirmations": [
         {
@@ -663,7 +692,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.939,
+        "recency": 0.92,
         "specificity": 0.0,
         "relevance": 0.667
       },
@@ -679,7 +708,7 @@
       "source_id": "yt_bvb_official",
       "tier": 3,
       "kind": "youtube",
-      "score": 5.59,
+      "score": 5.57,
       "category": "other",
       "confirmations": [
         {
@@ -692,7 +721,7 @@
       "components": {
         "credibility": 0.9,
         "confirmation": 0.25,
-        "recency": 0.372,
+        "recency": 0.365,
         "specificity": 0.4,
         "relevance": 0.667
       },
@@ -708,7 +737,7 @@
       "source_id": "x_bvb",
       "tier": 3,
       "kind": "x",
-      "score": 5.59,
+      "score": 5.57,
       "category": "official",
       "confirmations": [
         {
@@ -721,7 +750,7 @@
       "components": {
         "credibility": 1.0,
         "confirmation": 0.25,
-        "recency": 0.297,
+        "recency": 0.291,
         "specificity": 0.2,
         "relevance": 0.667
       }
@@ -736,7 +765,7 @@
       "source_id": "bulinews_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 5.52,
+      "score": 5.49,
       "category": "other",
       "confirmations": [
         {
@@ -749,7 +778,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.958,
+        "recency": 0.939,
         "specificity": 0.2,
         "relevance": 0.333
       },
@@ -765,7 +794,7 @@
       "source_id": "yt_bvb_official",
       "tier": 3,
       "kind": "youtube",
-      "score": 5.5,
+      "score": 5.48,
       "category": "other",
       "confirmations": [
         {
@@ -778,7 +807,7 @@
       "components": {
         "credibility": 0.9,
         "confirmation": 0.25,
-        "recency": 0.446,
+        "recency": 0.437,
         "specificity": 0.5,
         "relevance": 0.333
       },
@@ -794,7 +823,7 @@
       "source_id": "yt_poehlerz",
       "tier": 4,
       "kind": "youtube",
-      "score": 5.5,
+      "score": 5.47,
       "category": "other",
       "confirmations": [
         {
@@ -807,7 +836,7 @@
       "components": {
         "credibility": 0.6,
         "confirmation": 0.25,
-        "recency": 0.787,
+        "recency": 0.771,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -823,7 +852,7 @@
       "source_id": "fussballtransfers",
       "tier": 2,
       "kind": "rss",
-      "score": 5.48,
+      "score": 5.45,
       "category": "transfers",
       "confirmations": [
         {
@@ -836,7 +865,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.602,
+        "recency": 0.59,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -852,7 +881,7 @@
       "source_id": "ruhr24_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 5.46,
+      "score": 5.42,
       "category": "other",
       "confirmations": [
         {
@@ -865,7 +894,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.924,
+        "recency": 0.905,
         "specificity": 0.2,
         "relevance": 0.333
       },
@@ -881,7 +910,7 @@
       "source_id": "gnews_berger",
       "tier": 1,
       "kind": "rss",
-      "score": 5.45,
+      "score": 5.41,
       "category": "other",
       "confirmations": [
         {
@@ -894,7 +923,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.92,
+        "recency": 0.901,
         "specificity": 0.2,
         "relevance": 0.333
       }
@@ -909,7 +938,7 @@
       "source_id": "kicker_bundesliga",
       "tier": 2,
       "kind": "rss",
-      "score": 5.42,
+      "score": 5.39,
       "category": "other",
       "confirmations": [
         {
@@ -922,7 +951,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.732,
+        "recency": 0.718,
         "specificity": 0.2,
         "relevance": 0.333
       }
@@ -937,7 +966,7 @@
       "source_id": "rn_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 5.41,
+      "score": 5.39,
       "category": "official",
       "confirmations": [
         {
@@ -950,7 +979,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.392,
+        "recency": 0.384,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -966,7 +995,7 @@
       "source_id": "rn_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 5.38,
+      "score": 5.37,
       "category": "other",
       "confirmations": [
         {
@@ -979,39 +1008,11 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.378,
+        "recency": 0.371,
         "specificity": 0.2,
         "relevance": 1.0
       },
       "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/12/13/18/630_0900_7286661_-320x160.jpg"
-    },
-    {
-      "id": "19bee167cbfbefbb",
-      "title": "Nach über drei Monaten Pause: Justin Lerma kehrt ins BVB-Training zurück - Tribuna.com",
-      "summary": "Nach über drei Monaten Pause: Justin Lerma kehrt ins BVB-Training zurück &nbsp;&nbsp; Tribuna.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNXJBX0Q1ZUlRcEo4cUc4Sk03ZHVIV3dhNVJpdDd5RXBfT1lYQnNlNkhZREVqOFpPSGgzTWw1cXA0NEdVRjVhLUlUeUZ6U09mSk5NdVJ5U0VmaUk4YVo3R2x6Skt3c1E0TzdOeEgwZzBMX3NweGlxYnJXMDY0akpucFRwQndMWHhnRHRXVmxIRkVFcDRPY2VtTUdJTmNQX1lNR19LYW9GTGEwYUlMWG1Z0gG0AUFVX3lxTE55MERobGRyZ0cyMmxsUEJremh4RndEZ3Vjc0otcVdjTGprS18zdjR1VF84WXZGeS03U2lRZWZ6ZWhuNFdkWHpxaXZUOFpWbXN5dm1WRFZ5R2NCTlVtSjdhR3ZRMkRFcDBtbkYwUEdkTHR5X29Ub1RwdFBKVHBhTkVLd21hdThiVGVEaHdFOEFOcjZ3dzJPaWRYSThCQmkwdzJOOE1jR3VoYk5xWmdvaVh0M0VoNw?oc=5",
-      "published": "2026-12-14T16:51:00+00:00",
-      "source": "Insider-Radar Romano",
-      "source_id": "gnews_romano",
-      "tier": 1,
-      "kind": "rss",
-      "score": 5.38,
-      "category": "other",
-      "confirmations": [
-        {
-          "source": "Insider-Radar Romano",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNXJBX0Q1ZUlRcEo4cUc4Sk03ZHVIV3dhNVJpdDd5RXBfT1lYQnNlNkhZREVqOFpPSGgzTWw1cXA0NEdVRjVhLUlUeUZ6U09mSk5NdVJ5U0VmaUk4YVo3R2x6Skt3c1E0TzdOeEgwZzBMX3NweGlxYnJXMDY0akpucFRwQndMWHhnRHRXVmxIRkVFcDRPY2VtTUdJTmNQX1lNR19LYW9GTGEwYUlMWG1Z0gG0AUFVX3lxTE55MERobGRyZ0cyMmxsUEJremh4RndEZ3Vjc0otcVdjTGprS18zdjR1VF84WXZGeS03U2lRZWZ6ZWhuNFdkWHpxaXZUOFpWbXN5dm1WRFZ5R2NCTlVtSjdhR3ZRMkRFcDBtbkYwUEdkTHR5X29Ub1RwdFBKVHBhTkVLd21hdThiVGVEaHdFOEFOcjZ3dzJPaWRYSThCQmkwdzJOOE1jR3VoYk5xWmdvaVh0M0VoNw?oc=5",
-          "tier": 1
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.7,
-        "confirmation": 0.25,
-        "recency": 0.886,
-        "specificity": 0.2,
-        "relevance": 0.333
-      }
     },
     {
       "id": "1ccef5dae8fc6e8b",
@@ -1023,7 +1024,7 @@
       "source_id": "pod_bvb_kompakt",
       "tier": 2,
       "kind": "podcast",
-      "score": 5.37,
+      "score": 5.35,
       "category": "other",
       "confirmations": [
         {
@@ -1036,40 +1037,39 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.54,
+        "recency": 0.53,
         "specificity": 0.2,
         "relevance": 0.667
       },
       "image": "https://images.podigee-cdn.net/0x,sZEDnkuNId3a_7pVEYRbyNdXyJIOj_bT-pI9vmfmYSpY=/https://main.podigee-cdn.net/uploads/u1977/58d2b60b-f616-4af6-bf7e-c395ccb3b647.jpeg"
     },
     {
-      "id": "942b6c9ce748f341",
-      "title": "Joey Veerman delighted to prove doubters wrong after age concerns ahead of Dortmund move",
-      "summary": "Joey Veerman has looked back on his summer move to Borussia Dortmund, indicating that other clubs had doubts about signing him because of his age.",
-      "url": "https://bulinews.com/joey-veerman-delighted-prove-doubters-wrong-after-age-concerns-ahead-dortmund-move?bn_feed_preview=1797245100.145ab3be79e85c393c3d277666a157420ac3106aaf479e6ed30da116b0eba665",
-      "published": "2026-12-14T10:45:00+00:00",
-      "source": "Bulinews Dortmund",
-      "source_id": "bulinews_bvb",
-      "tier": 2,
+      "id": "19bee167cbfbefbb",
+      "title": "Nach über drei Monaten Pause: Justin Lerma kehrt ins BVB-Training zurück - Tribuna.com",
+      "summary": "Nach über drei Monaten Pause: Justin Lerma kehrt ins BVB-Training zurück &nbsp;&nbsp; Tribuna.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNXJBX0Q1ZUlRcEo4cUc4Sk03ZHVIV3dhNVJpdDd5RXBfT1lYQnNlNkhZREVqOFpPSGgzTWw1cXA0NEdVRjVhLUlUeUZ6U09mSk5NdVJ5U0VmaUk4YVo3R2x6Skt3c1E0TzdOeEgwZzBMX3NweGlxYnJXMDY0akpucFRwQndMWHhnRHRXVmxIRkVFcDRPY2VtTUdJTmNQX1lNR19LYW9GTGEwYUlMWG1Z0gG0AUFVX3lxTE55MERobGRyZ0cyMmxsUEJremh4RndEZ3Vjc0otcVdjTGprS18zdjR1VF84WXZGeS03U2lRZWZ6ZWhuNFdkWHpxaXZUOFpWbXN5dm1WRFZ5R2NCTlVtSjdhR3ZRMkRFcDBtbkYwUEdkTHR5X29Ub1RwdFBKVHBhTkVLd21hdThiVGVEaHdFOEFOcjZ3dzJPaWRYSThCQmkwdzJOOE1jR3VoYk5xWmdvaVh0M0VoNw?oc=5",
+      "published": "2026-12-14T16:51:00+00:00",
+      "source": "Insider-Radar Romano",
+      "source_id": "gnews_romano",
+      "tier": 1,
       "kind": "rss",
-      "score": 5.34,
+      "score": 5.35,
       "category": "other",
       "confirmations": [
         {
-          "source": "Bulinews Dortmund",
-          "url": "https://bulinews.com/joey-veerman-delighted-prove-doubters-wrong-after-age-concerns-ahead-dortmund-move?bn_feed_preview=1797245100.145ab3be79e85c393c3d277666a157420ac3106aaf479e6ed30da116b0eba665",
-          "tier": 2
+          "source": "Insider-Radar Romano",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNXJBX0Q1ZUlRcEo4cUc4Sk03ZHVIV3dhNVJpdDd5RXBfT1lYQnNlNkhZREVqOFpPSGgzTWw1cXA0NEdVRjVhLUlUeUZ6U09mSk5NdVJ5U0VmaUk4YVo3R2x6Skt3c1E0TzdOeEgwZzBMX3NweGlxYnJXMDY0akpucFRwQndMWHhnRHRXVmxIRkVFcDRPY2VtTUdJTmNQX1lNR19LYW9GTGEwYUlMWG1Z0gG0AUFVX3lxTE55MERobGRyZ0cyMmxsUEJremh4RndEZ3Vjc0otcVdjTGprS18zdjR1VF84WXZGeS03U2lRZWZ6ZWhuNFdkWHpxaXZUOFpWbXN5dm1WRFZ5R2NCTlVtSjdhR3ZRMkRFcDBtbkYwUEdkTHR5X29Ub1RwdFBKVHBhTkVLd21hdThiVGVEaHdFOEFOcjZ3dzJPaWRYSThCQmkwdzJOOE1jR3VoYk5xWmdvaVh0M0VoNw?oc=5",
+          "tier": 1
         }
       ],
       "confirmation_count": 1,
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.701,
+        "recency": 0.869,
         "specificity": 0.2,
-        "relevance": 0.667
-      },
-      "image": "https://bulinews.com/i/1280/23010.jpg"
+        "relevance": 0.333
+      }
     },
     {
       "id": "c107e02ab456749a",
@@ -1101,21 +1101,21 @@
       "image": "https://i.ytimg.com/vi/pVDZw7NvXRQ/hqdefault.jpg"
     },
     {
-      "id": "b80e71c67e10696f",
-      "title": "Lkw geht in Dortmund in Flammen auf – riesige Rauchsäule",
-      "summary": "Ein Fahrer greift noch selbst zum Feuerlöscher. Doch gegen die Flammen hat er am Ende keine Chance.",
-      "url": "https://www.ruhr24.de/dortmund/lkw-brand-hafen-feuerwehr-fahrerkabine-news-mathieshafen-kipperstrasse-aktuell-94638761.html",
-      "published": "2026-12-14T15:15:02+00:00",
-      "source": "RUHR24 BVB",
-      "source_id": "ruhr24_bvb",
+      "id": "942b6c9ce748f341",
+      "title": "Joey Veerman delighted to prove doubters wrong after age concerns ahead of Dortmund move",
+      "summary": "Joey Veerman has looked back on his summer move to Borussia Dortmund, indicating that other clubs had doubts about signing him because of his age.",
+      "url": "https://bulinews.com/joey-veerman-delighted-prove-doubters-wrong-after-age-concerns-ahead-dortmund-move?bn_feed_preview=1797245100.145ab3be79e85c393c3d277666a157420ac3106aaf479e6ed30da116b0eba665",
+      "published": "2026-12-14T10:45:00+00:00",
+      "source": "Bulinews Dortmund",
+      "source_id": "bulinews_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 5.28,
+      "score": 5.32,
       "category": "other",
       "confirmations": [
         {
-          "source": "RUHR24 BVB",
-          "url": "https://www.ruhr24.de/dortmund/lkw-brand-hafen-feuerwehr-fahrerkabine-news-mathieshafen-kipperstrasse-aktuell-94638761.html",
+          "source": "Bulinews Dortmund",
+          "url": "https://bulinews.com/joey-veerman-delighted-prove-doubters-wrong-after-age-concerns-ahead-dortmund-move?bn_feed_preview=1797245100.145ab3be79e85c393c3d277666a157420ac3106aaf479e6ed30da116b0eba665",
           "tier": 2
         }
       ],
@@ -1123,40 +1123,11 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.833,
-        "specificity": 0.2,
-        "relevance": 0.333
-      },
-      "image": "https://www.ruhr24.de/assets/images/45/249/45249897-ein-lkw-brennt-29UqPZuU0a89.jpg"
-    },
-    {
-      "id": "02a29ee0f2951c96",
-      "title": "Viele Fotos: Über 70.000 Fans beim BVB-Weihnachtssingen",
-      "summary": "Traditionell trafen sich mehr als 70.000 BVB-Fans zum Weihnachtssingen im Stadion. Alexander Klaws und Sarah Engels traten auf. Es gab Besinnliches und viel Schwarzgelb.",
-      "url": "https://www.waz.de/sport/borussia-dortmund/article413937787/viele-fotos-ueber-70000-fans-beim-bvb-weihnachtssingen.html",
-      "published": "2026-12-14T09:38:16+00:00",
-      "source": "WAZ Sport",
-      "source_id": "waz_sport",
-      "tier": 2,
-      "kind": "rss",
-      "score": 5.28,
-      "category": "other",
-      "confirmations": [
-        {
-          "source": "WAZ Sport",
-          "url": "https://www.waz.de/sport/borussia-dortmund/article413937787/viele-fotos-ueber-70000-fans-beim-bvb-weihnachtssingen.html",
-          "tier": 2
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.7,
-        "confirmation": 0.25,
-        "recency": 0.671,
+        "recency": 0.687,
         "specificity": 0.2,
         "relevance": 0.667
       },
-      "image": "https://img.sparknews.funkemedien.de/413940779/413940779_1797241103_v16_9_600.jpeg"
+      "image": "https://bulinews.com/i/1280/23010.jpg"
     },
     {
       "id": "8230ae5c188b582d",
@@ -1193,6 +1164,92 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/848c/live/d81af3f0-f41d-11f1-a11e-7d1d67700488.jpg"
     },
     {
+      "id": "02a29ee0f2951c96",
+      "title": "Viele Fotos: Über 70.000 Fans beim BVB-Weihnachtssingen",
+      "summary": "Traditionell trafen sich mehr als 70.000 BVB-Fans zum Weihnachtssingen im Stadion. Alexander Klaws und Sarah Engels traten auf. Es gab Besinnliches und viel Schwarzgelb.",
+      "url": "https://www.waz.de/sport/borussia-dortmund/article413937787/viele-fotos-ueber-70000-fans-beim-bvb-weihnachtssingen.html",
+      "published": "2026-12-14T09:38:16+00:00",
+      "source": "WAZ Sport",
+      "source_id": "waz_sport",
+      "tier": 2,
+      "kind": "rss",
+      "score": 5.26,
+      "category": "other",
+      "confirmations": [
+        {
+          "source": "WAZ Sport",
+          "url": "https://www.waz.de/sport/borussia-dortmund/article413937787/viele-fotos-ueber-70000-fans-beim-bvb-weihnachtssingen.html",
+          "tier": 2
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.7,
+        "confirmation": 0.25,
+        "recency": 0.658,
+        "specificity": 0.2,
+        "relevance": 0.667
+      },
+      "image": "https://img.sparknews.funkemedien.de/413940779/413940779_1797241103_v16_9_600.jpeg"
+    },
+    {
+      "id": "b80e71c67e10696f",
+      "title": "Lkw geht in Dortmund in Flammen auf – riesige Rauchsäule",
+      "summary": "Ein Fahrer greift noch selbst zum Feuerlöscher. Doch gegen die Flammen hat er am Ende keine Chance.",
+      "url": "https://www.ruhr24.de/dortmund/lkw-brand-hafen-feuerwehr-fahrerkabine-news-mathieshafen-kipperstrasse-aktuell-94638761.html",
+      "published": "2026-12-14T15:15:02+00:00",
+      "source": "RUHR24 BVB",
+      "source_id": "ruhr24_bvb",
+      "tier": 2,
+      "kind": "rss",
+      "score": 5.24,
+      "category": "other",
+      "confirmations": [
+        {
+          "source": "RUHR24 BVB",
+          "url": "https://www.ruhr24.de/dortmund/lkw-brand-hafen-feuerwehr-fahrerkabine-news-mathieshafen-kipperstrasse-aktuell-94638761.html",
+          "tier": 2
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.7,
+        "confirmation": 0.25,
+        "recency": 0.817,
+        "specificity": 0.2,
+        "relevance": 0.333
+      },
+      "image": "https://www.ruhr24.de/assets/images/45/249/45249897-ein-lkw-brennt-29UqPZuU0a89.jpg"
+    },
+    {
+      "id": "7d44000fa55909e5",
+      "title": "Neue Pläne für den Januar: Man United plant keinen Transfer von BVB-Profi Jobe Bellingham mehr - Bericht - Tribuna.com",
+      "summary": "Neue Pläne für den Januar: Man United plant keinen Transfer von BVB-Profi Jobe Bellingham mehr - Bericht &nbsp;&nbsp; Tribuna.com",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRC0wYmpXbXIzODVBSHlmZzVjT2pzekotZlhadDZlbmZxWkVIUVFMTVY0aHdSSWFOcTVCb3hlSmVDTUlMV3JQRmlWeFNEMHg2Q2o0UkZPNXZ5T05oYkdpMXA3dno5SWhXOWk4TVEzYlVENTBKQ21WRWpyWTkwTkEyZ1FUSjc4akRqQU4ydjdsY3h2ZHYtRWtLOVVRUWhHd2FKUnpTaXBPbHFuLVZJODhTYmE0b3JhYklLYk1fYlFZMkdRcy02TDJkY9IBzgFBVV95cUxOOG5vVktSMWZkbmg3cHFGMjVXRUtaR3l3c2RmTWdlRFZFb2VRc1E1NzlJcmJmVDdsRDZYUzJxSWZZWjBPQURrRF9ocllQUjRsS0lzVzN5dmhGWktYcTFzTUpBWGZObi1hV2o1UE0wc1ROSFBlWDlNUDdsMHhHQkZUYlFNQ1JVOENKTHBSbVdPSk9fU3puTUYtY0JjWmJiZlhQWmlCcnlyRUdPME5SUEYzbEtZX0ZOQ1JZY2hJTjlROUVSZXpSMzZUYWdvdGRRZw?oc=5",
+      "published": "2026-12-14T15:04:00+00:00",
+      "source": "Insider-Radar Romano",
+      "source_id": "gnews_romano",
+      "tier": 1,
+      "kind": "rss",
+      "score": 5.23,
+      "category": "transfers",
+      "confirmations": [
+        {
+          "source": "Insider-Radar Romano",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRC0wYmpXbXIzODVBSHlmZzVjT2pzekotZlhadDZlbmZxWkVIUVFMTVY0aHdSSWFOcTVCb3hlSmVDTUlMV3JQRmlWeFNEMHg2Q2o0UkZPNXZ5T05oYkdpMXA3dno5SWhXOWk4TVEzYlVENTBKQ21WRWpyWTkwTkEyZ1FUSjc4akRqQU4ydjdsY3h2ZHYtRWtLOVVRUWhHd2FKUnpTaXBPbHFuLVZJODhTYmE0b3JhYklLYk1fYlFZMkdRcy02TDJkY9IBzgFBVV95cUxOOG5vVktSMWZkbmg3cHFGMjVXRUtaR3l3c2RmTWdlRFZFb2VRc1E1NzlJcmJmVDdsRDZYUzJxSWZZWjBPQURrRF9ocllQUjRsS0lzVzN5dmhGWktYcTFzTUpBWGZObi1hV2o1UE0wc1ROSFBlWDlNUDdsMHhHQkZUYlFNQ1JVOENKTHBSbVdPSk9fU3puTUYtY0JjWmJiZlhQWmlCcnlyRUdPME5SUEYzbEtZX0ZOQ1JZY2hJTjlROUVSZXpSMzZUYWdvdGRRZw?oc=5",
+          "tier": 1
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.7,
+        "confirmation": 0.25,
+        "recency": 0.811,
+        "specificity": 0.2,
+        "relevance": 0.333
+      }
+    },
+    {
       "id": "a0ea003bf7f43d1f",
       "title": "BVB trauert um Theodor Redder",
       "summary": "Theodor Redder feierte mit Borussia Dortmund in den Sechzigerjahren die Meisterschaft, den Gewinn des DFB-Pokals und 1966 den ersten deutschen Europapokalsieg. Nun ist der Bäckermeister im Alter von 85 Jahren verstorben.",
@@ -1202,7 +1259,7 @@
       "source_id": "kicker_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 5.23,
+      "score": 5.22,
       "category": "other",
       "confirmations": [
         {
@@ -1215,7 +1272,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.301,
+        "recency": 0.295,
         "specificity": 0.2,
         "relevance": 1.0
       }
@@ -1230,7 +1287,7 @@
       "source_id": "bsky_kicker",
       "tier": 2,
       "kind": "rss",
-      "score": 5.23,
+      "score": 5.22,
       "category": "other",
       "confirmations": [
         {
@@ -1243,7 +1300,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.302,
+        "recency": 0.296,
         "specificity": 0.2,
         "relevance": 1.0
       }
@@ -1258,7 +1315,7 @@
       "source_id": "11freunde",
       "tier": 2,
       "kind": "rss",
-      "score": 5.22,
+      "score": 5.19,
       "category": "other",
       "confirmations": [
         {
@@ -1271,7 +1328,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.63,
+        "recency": 0.617,
         "specificity": 0.2,
         "relevance": 0.333
       },
@@ -1287,7 +1344,7 @@
       "source_id": "sportschau_bl",
       "tier": 2,
       "kind": "rss",
-      "score": 5.18,
+      "score": 5.17,
       "category": "matchday",
       "confirmations": [
         {
@@ -1300,7 +1357,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.446,
+        "recency": 0.437,
         "specificity": 0.2,
         "relevance": 0.667
       },
@@ -1316,7 +1373,7 @@
       "source_id": "ruhr24_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 5.13,
+      "score": 5.1,
       "category": "injury",
       "confirmations": [
         {
@@ -1329,7 +1386,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.762,
+        "recency": 0.747,
         "specificity": 0.2,
         "relevance": 0.333
       },
@@ -1345,7 +1402,7 @@
       "source_id": "yt_bvb_official",
       "tier": 3,
       "kind": "youtube",
-      "score": 5.11,
+      "score": 5.1,
       "category": "injury",
       "confirmations": [
         {
@@ -1358,7 +1415,7 @@
       "components": {
         "credibility": 0.9,
         "confirmation": 0.25,
-        "recency": 0.25,
+        "recency": 0.245,
         "specificity": 0.5,
         "relevance": 0.333
       },
@@ -1374,7 +1431,7 @@
       "source_id": "x_skysportde",
       "tier": 2,
       "kind": "x",
-      "score": 5.1,
+      "score": 5.08,
       "category": "other",
       "confirmations": [
         {
@@ -1387,7 +1444,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.404,
+        "recency": 0.396,
         "specificity": 0.2,
         "relevance": 0.667
       }
@@ -1402,7 +1459,7 @@
       "source_id": "yt_bvb_official",
       "tier": 3,
       "kind": "youtube",
-      "score": 5.04,
+      "score": 5.02,
       "category": "other",
       "confirmations": [
         {
@@ -1415,40 +1472,11 @@
       "components": {
         "credibility": 0.9,
         "confirmation": 0.25,
-        "recency": 0.365,
+        "recency": 0.358,
         "specificity": 0.2,
         "relevance": 0.333
       },
       "image": "https://i.ytimg.com/vi/mA1qrMg3EJk/hqdefault.jpg"
-    },
-    {
-      "id": "c19717dedbc38bc3",
-      "title": "🤟 Sarah Engels is rocking the stage! 🎸",
-      "summary": "#shorts #bvb",
-      "url": "https://www.youtube.com/shorts/HHBUxBEkKxw",
-      "published": "2026-12-13T17:02:05+00:00",
-      "source": "YouTube BVB (offiziell)",
-      "source_id": "yt_bvb_official",
-      "tier": 3,
-      "kind": "youtube",
-      "score": 5.02,
-      "category": "other",
-      "confirmations": [
-        {
-          "source": "YouTube BVB (offiziell)",
-          "url": "https://www.youtube.com/shorts/HHBUxBEkKxw",
-          "tier": 3
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.9,
-        "confirmation": 0.25,
-        "recency": 0.354,
-        "specificity": 0.2,
-        "relevance": 0.333
-      },
-      "image": "https://i.ytimg.com/vi/HHBUxBEkKxw/hqdefault.jpg"
     },
     {
       "id": "0f88a5dea0d35d1b",
@@ -1480,11 +1508,11 @@
       "image": "https://i.ytimg.com/vi/68EE2TykSW4/hqdefault.jpg"
     },
     {
-      "id": "b4d6b0841b3de0f1",
-      "title": "JOEY VEERM𝐀𝐀𝐀N ASSIST COUNTER 🪄",
-      "summary": "The corner specialist 😎 #shorts #bvb",
-      "url": "https://www.youtube.com/shorts/-R2LvGwy__4",
-      "published": "2026-12-13T23:00:24+00:00",
+      "id": "c19717dedbc38bc3",
+      "title": "🤟 Sarah Engels is rocking the stage! 🎸",
+      "summary": "#shorts #bvb",
+      "url": "https://www.youtube.com/shorts/HHBUxBEkKxw",
+      "published": "2026-12-13T17:02:05+00:00",
       "source": "YouTube BVB (offiziell)",
       "source_id": "yt_bvb_official",
       "tier": 3,
@@ -1494,7 +1522,7 @@
       "confirmations": [
         {
           "source": "YouTube BVB (offiziell)",
-          "url": "https://www.youtube.com/shorts/-R2LvGwy__4",
+          "url": "https://www.youtube.com/shorts/HHBUxBEkKxw",
           "tier": 3
         }
       ],
@@ -1502,11 +1530,11 @@
       "components": {
         "credibility": 0.9,
         "confirmation": 0.25,
-        "recency": 0.446,
-        "specificity": 0.0,
+        "recency": 0.347,
+        "specificity": 0.2,
         "relevance": 0.333
       },
-      "image": "https://i.ytimg.com/vi/-R2LvGwy__4/hqdefault.jpg"
+      "image": "https://i.ytimg.com/vi/HHBUxBEkKxw/hqdefault.jpg"
     },
     {
       "id": "007657739365c0bb",
@@ -1518,7 +1546,7 @@
       "source_id": "yt_bvb_official",
       "tier": 3,
       "kind": "youtube",
-      "score": 5.0,
+      "score": 4.99,
       "category": "other",
       "confirmations": [
         {
@@ -1531,7 +1559,7 @@
       "components": {
         "credibility": 0.9,
         "confirmation": 0.25,
-        "recency": 0.348,
+        "recency": 0.341,
         "specificity": 0.2,
         "relevance": 0.333
       },
@@ -1547,7 +1575,7 @@
       "source_id": "waz_sport",
       "tier": 2,
       "kind": "rss",
-      "score": 5.0,
+      "score": 4.99,
       "category": "transfers",
       "confirmations": [
         {
@@ -1560,11 +1588,40 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.364,
+        "recency": 0.357,
         "specificity": 0.2,
         "relevance": 1.0
       },
       "image": "https://img.sparknews.funkemedien.de/413937790/413937790_1797185534_v16_9_600.jpeg"
+    },
+    {
+      "id": "b4d6b0841b3de0f1",
+      "title": "JOEY VEERM𝐀𝐀𝐀N ASSIST COUNTER 🪄",
+      "summary": "The corner specialist 😎 #shorts #bvb",
+      "url": "https://www.youtube.com/shorts/-R2LvGwy__4",
+      "published": "2026-12-13T23:00:24+00:00",
+      "source": "YouTube BVB (offiziell)",
+      "source_id": "yt_bvb_official",
+      "tier": 3,
+      "kind": "youtube",
+      "score": 4.98,
+      "category": "other",
+      "confirmations": [
+        {
+          "source": "YouTube BVB (offiziell)",
+          "url": "https://www.youtube.com/shorts/-R2LvGwy__4",
+          "tier": 3
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.9,
+        "confirmation": 0.25,
+        "recency": 0.437,
+        "specificity": 0.0,
+        "relevance": 0.333
+      },
+      "image": "https://i.ytimg.com/vi/-R2LvGwy__4/hqdefault.jpg"
     },
     {
       "id": "dc415613ddf2b913",
@@ -1647,7 +1704,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.175,
+        "recency": 0.171,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -1663,7 +1720,7 @@
       "source_id": "kicker_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 4.96,
+      "score": 4.95,
       "category": "other",
       "confirmations": [
         {
@@ -1676,39 +1733,10 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.168,
+        "recency": 0.165,
         "specificity": 0.2,
         "relevance": 1.0
       }
-    },
-    {
-      "id": "8bdba76c1b72dff7",
-      "title": "BVB trauert um Theo Redder: „Einer der ganz großen Borussen“",
-      "summary": "Borussia Dortmund trauert um einen Europapokalsieger von 1966: Theo Redder ist im Alter von 85 Jahren verstorben.",
-      "url": "https://www.waz.de/sport/borussia-dortmund/article413936924/bvb-trauert-um-theo-redder-einer-der-ganz-grossen-borussen.html",
-      "published": "2026-12-13T15:41:12+00:00",
-      "source": "WAZ Sport",
-      "source_id": "waz_sport",
-      "tier": 2,
-      "kind": "rss",
-      "score": 4.95,
-      "category": "other",
-      "confirmations": [
-        {
-          "source": "WAZ Sport",
-          "url": "https://www.waz.de/sport/borussia-dortmund/article413936924/bvb-trauert-um-theo-redder-einer-der-ganz-grossen-borussen.html",
-          "tier": 2
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.7,
-        "confirmation": 0.25,
-        "recency": 0.336,
-        "specificity": 0.2,
-        "relevance": 1.0
-      },
-      "image": "https://img.sparknews.funkemedien.de/413936956/413936956_1797176966_v16_9_600.jpeg"
     },
     {
       "id": "8e998363b0e4207a",
@@ -1720,7 +1748,7 @@
       "source_id": "yt_bvb_official",
       "tier": 3,
       "kind": "youtube",
-      "score": 4.94,
+      "score": 4.93,
       "category": "background",
       "confirmations": [
         {
@@ -1733,40 +1761,40 @@
       "components": {
         "credibility": 0.9,
         "confirmation": 0.25,
-        "recency": 0.147,
+        "recency": 0.144,
         "specificity": 0.2,
         "relevance": 0.667
       },
       "image": "https://i.ytimg.com/vi/sOuUyHa6VsY/hqdefault.jpg"
     },
     {
-      "id": "806c3e980c13544a",
-      "title": "„Kompliment an die Mannschaft!“ | PK mit Kovac & Baum | BVB – FC Augsburg 4:2",
-      "summary": "Niko Kovac zeigt sich nach der Belastung in den vergangenen Tagen und Wochen auf der Pressekonferenz nach dem 4:2-Heimsieg überrascht von den starken ersten 45 Minuten und der klaren 4:0-Pausenführung seiner Mannschaft. Warum es gerade bei den Standardsituationen heute gut geklappt hat und welche Rolle Joey Veerman dabei spielt, erläutert der Trainer im Gespräch mit den Journalisten. Alle Aussagen gibt es im Video. ▶ Abonnieren & die Glocke aktivieren: https://goo.gl/kujepC BVB-TV: https://www.b",
-      "url": "https://www.youtube.com/watch?v=abavZc15AlY",
-      "published": "2026-12-12T17:26:49+00:00",
-      "source": "YouTube BVB (offiziell)",
-      "source_id": "yt_bvb_official",
-      "tier": 3,
-      "kind": "youtube",
+      "id": "8bdba76c1b72dff7",
+      "title": "BVB trauert um Theo Redder: „Einer der ganz großen Borussen“",
+      "summary": "Borussia Dortmund trauert um einen Europapokalsieger von 1966: Theo Redder ist im Alter von 85 Jahren verstorben.",
+      "url": "https://www.waz.de/sport/borussia-dortmund/article413936924/bvb-trauert-um-theo-redder-einer-der-ganz-grossen-borussen.html",
+      "published": "2026-12-13T15:41:12+00:00",
+      "source": "WAZ Sport",
+      "source_id": "waz_sport",
+      "tier": 2,
+      "kind": "rss",
       "score": 4.93,
-      "category": "matchday",
+      "category": "other",
       "confirmations": [
         {
-          "source": "YouTube BVB (offiziell)",
-          "url": "https://www.youtube.com/watch?v=abavZc15AlY",
-          "tier": 3
+          "source": "WAZ Sport",
+          "url": "https://www.waz.de/sport/borussia-dortmund/article413936924/bvb-trauert-um-theo-redder-einer-der-ganz-grossen-borussen.html",
+          "tier": 2
         }
       ],
       "confirmation_count": 1,
       "components": {
-        "credibility": 0.9,
+        "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.143,
+        "recency": 0.33,
         "specificity": 0.2,
-        "relevance": 0.667
+        "relevance": 1.0
       },
-      "image": "https://i.ytimg.com/vi/abavZc15AlY/hqdefault.jpg"
+      "image": "https://img.sparknews.funkemedien.de/413936956/413936956_1797176966_v16_9_600.jpeg"
     },
     {
       "id": "b294627d3facff10",
@@ -1791,10 +1819,39 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.148,
+        "recency": 0.145,
         "specificity": 0.2,
         "relevance": 1.0
       }
+    },
+    {
+      "id": "806c3e980c13544a",
+      "title": "„Kompliment an die Mannschaft!“ | PK mit Kovac & Baum | BVB – FC Augsburg 4:2",
+      "summary": "Niko Kovac zeigt sich nach der Belastung in den vergangenen Tagen und Wochen auf der Pressekonferenz nach dem 4:2-Heimsieg überrascht von den starken ersten 45 Minuten und der klaren 4:0-Pausenführung seiner Mannschaft. Warum es gerade bei den Standardsituationen heute gut geklappt hat und welche Rolle Joey Veerman dabei spielt, erläutert der Trainer im Gespräch mit den Journalisten. Alle Aussagen gibt es im Video. ▶ Abonnieren & die Glocke aktivieren: https://goo.gl/kujepC BVB-TV: https://www.b",
+      "url": "https://www.youtube.com/watch?v=abavZc15AlY",
+      "published": "2026-12-12T17:26:49+00:00",
+      "source": "YouTube BVB (offiziell)",
+      "source_id": "yt_bvb_official",
+      "tier": 3,
+      "kind": "youtube",
+      "score": 4.92,
+      "category": "matchday",
+      "confirmations": [
+        {
+          "source": "YouTube BVB (offiziell)",
+          "url": "https://www.youtube.com/watch?v=abavZc15AlY",
+          "tier": 3
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.9,
+        "confirmation": 0.25,
+        "recency": 0.14,
+        "specificity": 0.2,
+        "relevance": 0.667
+      },
+      "image": "https://i.ytimg.com/vi/abavZc15AlY/hqdefault.jpg"
     },
     {
       "id": "ceacc234d30a056b",
@@ -1806,7 +1863,7 @@
       "source_id": "kicker_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 4.92,
+      "score": 4.91,
       "category": "matchday",
       "confirmations": [
         {
@@ -1819,7 +1876,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.146,
+        "recency": 0.143,
         "specificity": 0.2,
         "relevance": 1.0
       }
@@ -1834,7 +1891,7 @@
       "source_id": "waz_sport",
       "tier": 2,
       "kind": "rss",
-      "score": 4.92,
+      "score": 4.91,
       "category": "other",
       "confirmations": [
         {
@@ -1847,97 +1904,11 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.322,
+        "recency": 0.315,
         "specificity": 0.2,
         "relevance": 1.0
       },
       "image": "https://img.sparknews.funkemedien.de/413930093/413930093_1797099996_v16_9_600.jpeg"
-    },
-    {
-      "id": "9bd31bfe7e2ee4de",
-      "title": "Leverkusen nach Bremen-Sieg erster BVB-Verfolger",
-      "summary": "Bayer 04 Leverkusen hat Werder Bremen in der Bundesliga souverän besiegt. Für ihre Leistung wird die Werkself mit dem zweiten Tabellenplatz belohnt.",
-      "url": "https://www.sportschau.de/fussball/bundesliga/leverkusen-nach-bremen-sieg-erster-bvb-verfolger,video-bundesliga-sv-werder-bremen-bayer-leverkusen-zusammenfassung-100.html",
-      "published": "2026-12-13T23:00:19+00:00",
-      "source": "Sportschau Bundesliga",
-      "source_id": "sportschau_bl",
-      "tier": 2,
-      "kind": "rss",
-      "score": 4.85,
-      "category": "other",
-      "confirmations": [
-        {
-          "source": "Sportschau Bundesliga",
-          "url": "https://www.sportschau.de/fussball/bundesliga/leverkusen-nach-bremen-sieg-erster-bvb-verfolger,video-bundesliga-sv-werder-bremen-bayer-leverkusen-zusammenfassung-100.html",
-          "tier": 2
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.8,
-        "confirmation": 0.25,
-        "recency": 0.446,
-        "specificity": 0.2,
-        "relevance": 0.333
-      },
-      "image": "https://images.sportschau.de/image/339a4441-610e-4a0a-8956-122ea0868e00/AAABonEVZWw/AAABnSSvrFg/16x9-big/leverkusen-jubel-402.jpg?width=1920"
-    },
-    {
-      "id": "5daea173caccd482",
-      "title": "Freiburg bleibt dem BVB auf den Fersen",
-      "summary": "Der SC Freiburg behauptet sich in der Tabellenspitze der Fußball-Bundesliga und gewinnt deutlich und überzeugend in Mainz. Igor Matanovic war mit einem Doppelpack spielentscheidend.",
-      "url": "https://www.sportschau.de/fussball/bundesliga/freiburg-bleibt-dem-bvb-auf-fersen,video-bundesliga-1-fsv-mainz-05-sc-freiburg-zusammenfassung-102.html",
-      "published": "2026-12-13T23:00:15+00:00",
-      "source": "Sportschau Bundesliga",
-      "source_id": "sportschau_bl",
-      "tier": 2,
-      "kind": "rss",
-      "score": 4.85,
-      "category": "matchday",
-      "confirmations": [
-        {
-          "source": "Sportschau Bundesliga",
-          "url": "https://www.sportschau.de/fussball/bundesliga/freiburg-bleibt-dem-bvb-auf-fersen,video-bundesliga-1-fsv-mainz-05-sc-freiburg-zusammenfassung-102.html",
-          "tier": 2
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.8,
-        "confirmation": 0.25,
-        "recency": 0.446,
-        "specificity": 0.2,
-        "relevance": 0.333
-      },
-      "image": "https://images.sportschau.de/image/31870369-9dad-4eb5-925d-29df9f1e9ee9/AAABonE_RrI/AAABnSSvrFg/16x9-big/mainz-freiburg-150.jpg?width=1920"
-    },
-    {
-      "id": "52edae75404653e7",
-      "title": "Ein Schalker, drei Kölner und Matanovic: Die kicker-Elf des 13. Spieltags",
-      "summary": "Eine Woche vor der Winterpause hat vor allem der 1. FC Köln seine Chance genutzt und sich gleich mit drei Spielern in der Elf des Tages verewigt. Außerdem mit von der Partie: bekannte Gesichter aus Dortmund, Freiburg und Hoffenheim.",
-      "url": "https://www.kicker.de/ein-schalker-drei-koelner-und-matanovic-die-kicker-elf-des-13-spieltags-1280927/slideshow#omrss",
-      "published": "2026-12-13T22:43:43+00:00",
-      "source": "kicker BVB",
-      "source_id": "kicker_bvb",
-      "tier": 2,
-      "kind": "rss",
-      "score": 4.84,
-      "category": "matchday",
-      "confirmations": [
-        {
-          "source": "kicker BVB",
-          "url": "https://www.kicker.de/ein-schalker-drei-koelner-und-matanovic-die-kicker-elf-des-13-spieltags-1280927/slideshow#omrss",
-          "tier": 2
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.8,
-        "confirmation": 0.25,
-        "recency": 0.441,
-        "specificity": 0.2,
-        "relevance": 0.333
-      }
     },
     {
       "id": "24621ce192a8fa89",
@@ -1969,6 +1940,92 @@
       "image": "https://i.ytimg.com/vi/NVQvEKSuNeA/hqdefault.jpg"
     },
     {
+      "id": "9bd31bfe7e2ee4de",
+      "title": "Leverkusen nach Bremen-Sieg erster BVB-Verfolger",
+      "summary": "Bayer 04 Leverkusen hat Werder Bremen in der Bundesliga souverän besiegt. Für ihre Leistung wird die Werkself mit dem zweiten Tabellenplatz belohnt.",
+      "url": "https://www.sportschau.de/fussball/bundesliga/leverkusen-nach-bremen-sieg-erster-bvb-verfolger,video-bundesliga-sv-werder-bremen-bayer-leverkusen-zusammenfassung-100.html",
+      "published": "2026-12-13T23:00:19+00:00",
+      "source": "Sportschau Bundesliga",
+      "source_id": "sportschau_bl",
+      "tier": 2,
+      "kind": "rss",
+      "score": 4.83,
+      "category": "other",
+      "confirmations": [
+        {
+          "source": "Sportschau Bundesliga",
+          "url": "https://www.sportschau.de/fussball/bundesliga/leverkusen-nach-bremen-sieg-erster-bvb-verfolger,video-bundesliga-sv-werder-bremen-bayer-leverkusen-zusammenfassung-100.html",
+          "tier": 2
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.8,
+        "confirmation": 0.25,
+        "recency": 0.437,
+        "specificity": 0.2,
+        "relevance": 0.333
+      },
+      "image": "https://images.sportschau.de/image/339a4441-610e-4a0a-8956-122ea0868e00/AAABonEVZWw/AAABnSSvrFg/16x9-big/leverkusen-jubel-402.jpg?width=1920"
+    },
+    {
+      "id": "5daea173caccd482",
+      "title": "Freiburg bleibt dem BVB auf den Fersen",
+      "summary": "Der SC Freiburg behauptet sich in der Tabellenspitze der Fußball-Bundesliga und gewinnt deutlich und überzeugend in Mainz. Igor Matanovic war mit einem Doppelpack spielentscheidend.",
+      "url": "https://www.sportschau.de/fussball/bundesliga/freiburg-bleibt-dem-bvb-auf-fersen,video-bundesliga-1-fsv-mainz-05-sc-freiburg-zusammenfassung-102.html",
+      "published": "2026-12-13T23:00:15+00:00",
+      "source": "Sportschau Bundesliga",
+      "source_id": "sportschau_bl",
+      "tier": 2,
+      "kind": "rss",
+      "score": 4.83,
+      "category": "matchday",
+      "confirmations": [
+        {
+          "source": "Sportschau Bundesliga",
+          "url": "https://www.sportschau.de/fussball/bundesliga/freiburg-bleibt-dem-bvb-auf-fersen,video-bundesliga-1-fsv-mainz-05-sc-freiburg-zusammenfassung-102.html",
+          "tier": 2
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.8,
+        "confirmation": 0.25,
+        "recency": 0.437,
+        "specificity": 0.2,
+        "relevance": 0.333
+      },
+      "image": "https://images.sportschau.de/image/31870369-9dad-4eb5-925d-29df9f1e9ee9/AAABonE_RrI/AAABnSSvrFg/16x9-big/mainz-freiburg-150.jpg?width=1920"
+    },
+    {
+      "id": "52edae75404653e7",
+      "title": "Ein Schalker, drei Kölner und Matanovic: Die kicker-Elf des 13. Spieltags",
+      "summary": "Eine Woche vor der Winterpause hat vor allem der 1. FC Köln seine Chance genutzt und sich gleich mit drei Spielern in der Elf des Tages verewigt. Außerdem mit von der Partie: bekannte Gesichter aus Dortmund, Freiburg und Hoffenheim.",
+      "url": "https://www.kicker.de/ein-schalker-drei-koelner-und-matanovic-die-kicker-elf-des-13-spieltags-1280927/slideshow#omrss",
+      "published": "2026-12-13T22:43:43+00:00",
+      "source": "kicker BVB",
+      "source_id": "kicker_bvb",
+      "tier": 2,
+      "kind": "rss",
+      "score": 4.82,
+      "category": "matchday",
+      "confirmations": [
+        {
+          "source": "kicker BVB",
+          "url": "https://www.kicker.de/ein-schalker-drei-koelner-und-matanovic-die-kicker-elf-des-13-spieltags-1280927/slideshow#omrss",
+          "tier": 2
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.8,
+        "confirmation": 0.25,
+        "recency": 0.432,
+        "specificity": 0.2,
+        "relevance": 0.333
+      }
+    },
+    {
       "id": "e7da4af07e07ee9b",
       "title": "Bundesliga Team of the Week – Matchday 13",
       "summary": "Here's our Team of the Week for Matchday 13 of the 2026/27 Bundesliga season.",
@@ -1978,7 +2035,7 @@
       "source_id": "bulinews_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 4.83,
+      "score": 4.8,
       "category": "other",
       "confirmations": [
         {
@@ -1996,7 +2053,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.677,
+        "recency": 0.664,
         "specificity": 0.4,
         "relevance": 0.0
       },
@@ -2012,7 +2069,7 @@
       "source_id": "rn_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 4.81,
+      "score": 4.79,
       "category": "other",
       "confirmations": [
         {
@@ -2025,39 +2082,11 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.426,
+        "recency": 0.418,
         "specificity": 0.2,
         "relevance": 0.333
       },
       "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/12/13/14/630_0900_7284874_-320x160.jpg"
-    },
-    {
-      "id": "2549d89051ae2c3f",
-      "title": "\"Wieso nicht?\" Maza spricht offen über das Titelrennen",
-      "summary": "Bayer 04 Leverkusen hat am Sonntag erstmals in dieser Saison den FC Bayern überholt und sitzt Tabellenführer Dortmund dicht im Nacken. Das hört sich verdächtig nach einem Meisterschaftsrennen für die Werkself an, oder?",
-      "url": "https://www.kicker.de/wieso-nicht-maza-spricht-offen-ueber-das-titelrennen-1280897/artikel#omrss",
-      "published": "2026-12-13T21:29:33+00:00",
-      "source": "kicker Bundesliga",
-      "source_id": "kicker_bundesliga",
-      "tier": 2,
-      "kind": "rss",
-      "score": 4.8,
-      "category": "other",
-      "confirmations": [
-        {
-          "source": "kicker Bundesliga",
-          "url": "https://www.kicker.de/wieso-nicht-maza-spricht-offen-ueber-das-titelrennen-1280897/artikel#omrss",
-          "tier": 2
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.8,
-        "confirmation": 0.25,
-        "recency": 0.421,
-        "specificity": 0.2,
-        "relevance": 0.333
-      }
     },
     {
       "id": "207fb1e669e0d2fb",
@@ -2069,7 +2098,7 @@
       "source_id": "pod_bvb_kompakt",
       "tier": 2,
       "kind": "podcast",
-      "score": 4.8,
+      "score": 4.79,
       "category": "other",
       "confirmations": [
         {
@@ -2082,11 +2111,39 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.085,
+        "recency": 0.083,
         "specificity": 0.2,
         "relevance": 1.0
       },
       "image": "https://images.podigee-cdn.net/0x,sOCq_FxEcc4kbp-RxnlI6LvEjwRCWsUleQOdC8UFVbfM=/https://main.podigee-cdn.net/uploads/u1977/90e65c65-409f-4dc4-9af6-b4f1966253e0.jpeg"
+    },
+    {
+      "id": "2549d89051ae2c3f",
+      "title": "\"Wieso nicht?\" Maza spricht offen über das Titelrennen",
+      "summary": "Bayer 04 Leverkusen hat am Sonntag erstmals in dieser Saison den FC Bayern überholt und sitzt Tabellenführer Dortmund dicht im Nacken. Das hört sich verdächtig nach einem Meisterschaftsrennen für die Werkself an, oder?",
+      "url": "https://www.kicker.de/wieso-nicht-maza-spricht-offen-ueber-das-titelrennen-1280897/artikel#omrss",
+      "published": "2026-12-13T21:29:33+00:00",
+      "source": "kicker Bundesliga",
+      "source_id": "kicker_bundesliga",
+      "tier": 2,
+      "kind": "rss",
+      "score": 4.78,
+      "category": "other",
+      "confirmations": [
+        {
+          "source": "kicker Bundesliga",
+          "url": "https://www.kicker.de/wieso-nicht-maza-spricht-offen-ueber-das-titelrennen-1280897/artikel#omrss",
+          "tier": 2
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.8,
+        "confirmation": 0.25,
+        "recency": 0.412,
+        "specificity": 0.2,
+        "relevance": 0.333
+      }
     },
     {
       "id": "3ffc9081d995301a",
@@ -2098,7 +2155,7 @@
       "source_id": "x_skysportde",
       "tier": 2,
       "kind": "x",
-      "score": 4.8,
+      "score": 4.78,
       "category": "matchday",
       "confirmations": [
         {
@@ -2111,7 +2168,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.42,
+        "recency": 0.411,
         "specificity": 0.2,
         "relevance": 0.333
       }
@@ -2126,7 +2183,7 @@
       "source_id": "yt_rn_bvb",
       "tier": 2,
       "kind": "youtube",
-      "score": 4.74,
+      "score": 4.73,
       "category": "background",
       "confirmations": [
         {
@@ -2139,40 +2196,11 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.223,
+        "recency": 0.218,
         "specificity": 0.2,
         "relevance": 0.667
       },
       "image": "https://i.ytimg.com/vi/ZBdmoypvaTM/hqdefault.jpg"
-    },
-    {
-      "id": "688269aee1c15d0d",
-      "title": "BVB – Augsburg 4:2: Das gab es beim BVB noch nie! | Fazit",
-      "summary": "BVB – Augsburg 4:2: Das gab es beim BVB noch nie! | Fazit ⸻ Borussia Dortmund gewinnt gegen den FC Augsburg mit 4:2 und schreibt Vereinsgeschichte! Doch wie gut war der BVB wirklich? Meine Analyse, meine Meinung und mein Fazit zum letzten BVB-Heimspiel des Jahres 2026 in der Bundesliga. 🖤💛 Wie bewertet ihr die Leistung? ⸻ 💛 Über diesen Kanal – Die Pöhlerz Die Pöhlerz – euer authentischer Fußball-Kanal mit Leidenschaft, Meinung & Emotion.Hier gibt’s Livestreams, Analysen, Reaktionen & echte Fanku",
-      "url": "https://www.youtube.com/watch?v=yTqECcAbEj8",
-      "published": "2026-12-13T11:36:59+00:00",
-      "source": "Die Pöhlerz (YouTube)",
-      "source_id": "yt_poehlerz",
-      "tier": 4,
-      "kind": "youtube",
-      "score": 4.7,
-      "category": "background",
-      "confirmations": [
-        {
-          "source": "Die Pöhlerz (YouTube)",
-          "url": "https://www.youtube.com/watch?v=yTqECcAbEj8",
-          "tier": 4
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.6,
-        "confirmation": 0.25,
-        "recency": 0.288,
-        "specificity": 0.4,
-        "relevance": 1.0
-      },
-      "image": "https://i.ytimg.com/vi/yTqECcAbEj8/hqdefault.jpg"
     },
     {
       "id": "33d2e4a3c6f6dead",
@@ -2197,11 +2225,40 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.034,
+        "recency": 0.033,
         "specificity": 0.2,
         "relevance": 1.0
       },
       "image": "https://images.podigee-cdn.net/0x,svyXBHWqDpAIrggF93dPsnoJajAfyD4tCYMxNeyllWcc=/https://main.podigee-cdn.net/uploads/u1977/9f5745d6-fa9a-4e8a-902e-1affeb2dea55.jpeg"
+    },
+    {
+      "id": "688269aee1c15d0d",
+      "title": "BVB – Augsburg 4:2: Das gab es beim BVB noch nie! | Fazit",
+      "summary": "BVB – Augsburg 4:2: Das gab es beim BVB noch nie! | Fazit ⸻ Borussia Dortmund gewinnt gegen den FC Augsburg mit 4:2 und schreibt Vereinsgeschichte! Doch wie gut war der BVB wirklich? Meine Analyse, meine Meinung und mein Fazit zum letzten BVB-Heimspiel des Jahres 2026 in der Bundesliga. 🖤💛 Wie bewertet ihr die Leistung? ⸻ 💛 Über diesen Kanal – Die Pöhlerz Die Pöhlerz – euer authentischer Fußball-Kanal mit Leidenschaft, Meinung & Emotion.Hier gibt’s Livestreams, Analysen, Reaktionen & echte Fanku",
+      "url": "https://www.youtube.com/watch?v=yTqECcAbEj8",
+      "published": "2026-12-13T11:36:59+00:00",
+      "source": "Die Pöhlerz (YouTube)",
+      "source_id": "yt_poehlerz",
+      "tier": 4,
+      "kind": "youtube",
+      "score": 4.69,
+      "category": "background",
+      "confirmations": [
+        {
+          "source": "Die Pöhlerz (YouTube)",
+          "url": "https://www.youtube.com/watch?v=yTqECcAbEj8",
+          "tier": 4
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.6,
+        "confirmation": 0.25,
+        "recency": 0.282,
+        "specificity": 0.4,
+        "relevance": 1.0
+      },
+      "image": "https://i.ytimg.com/vi/yTqECcAbEj8/hqdefault.jpg"
     },
     {
       "id": "8ee3d6ecfa962780",
@@ -2344,35 +2401,6 @@
       }
     },
     {
-      "id": "a46d1bef72b8e543",
-      "title": "BVB entdeckt abhanden gekommene Stärke neu: Kovac erklärt Standard-Explosion gegen Augsburg",
-      "summary": "Der BVB entdeckt gegen Augsburg eine abhanden gekommene Stärke neu und erzielt vier Tore nach ruhenden Bällen. Niko Kovac erklärt den plötzlichen Wandel.",
-      "url": "https://www.ruhrnachrichten.de/bvb/bvb-standard-explosion-rekord-gegen-augsburg-kovac-erklaert-staerke-w1286335-2002335219/",
-      "published": "2026-12-13T00:00:42+00:00",
-      "source": "Ruhr Nachrichten BVB",
-      "source_id": "rn_bvb",
-      "tier": 2,
-      "kind": "rss",
-      "score": 4.66,
-      "category": "other",
-      "confirmations": [
-        {
-          "source": "Ruhr Nachrichten BVB",
-          "url": "https://www.ruhrnachrichten.de/bvb/bvb-standard-explosion-rekord-gegen-augsburg-kovac-erklaert-staerke-w1286335-2002335219/",
-          "tier": 2
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.8,
-        "confirmation": 0.25,
-        "recency": 0.184,
-        "specificity": 0.2,
-        "relevance": 0.667
-      },
-      "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/12/13/00/630_0900_7282553_-320x160.jpg"
-    },
-    {
       "id": "6c3f4128992e80a8",
       "title": "Champions League: BVB feiert Riedl, VfB verliert auch gegen Lille",
       "summary": "Borussia Dortmund gewinnt dramatisch gegen Inter und hat einen neuen Shootingstar, beim VfB ist weiterhin Tristesse angesagt. Bespricht den Champions-League-Mittwoch: das Themenfrühstück.",
@@ -2395,28 +2423,28 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.018,
+        "recency": 0.017,
         "specificity": 0.2,
         "relevance": 1.0
       },
       "image": "https://cdn.prod.www.11freunde.de/images/67bcad4c-0531-4800-9f65-fe8fa2d961aa_w1920_r1.778_fpx49_fpy45.jpg"
     },
     {
-      "id": "230e12bfa9be25f6",
-      "title": "Pokal-Viertelfinale: Bayern muss zum FCA - Heimspiele für Zweitligisten",
-      "summary": "Im Deutschen Fußballmuseum in Dortmund wurden am Sonntag die Viertelfinal-Partien ausgelost. Der FC Bayern muss nach Augsburg, Frankfurt empfängt Freiburg - und beide Zweitligisten spielen zu Hause.",
-      "url": "https://www.kicker.de/pokal-viertelfinale-bayern-muss-zum-fca-heimspiele-fuer-zweitligisten-1280076/artikel#omrss",
-      "published": "2026-12-13T16:53:41+00:00",
-      "source": "kicker DFB-Pokal",
-      "source_id": "kicker_pokal",
+      "id": "a46d1bef72b8e543",
+      "title": "BVB entdeckt abhanden gekommene Stärke neu: Kovac erklärt Standard-Explosion gegen Augsburg",
+      "summary": "Der BVB entdeckt gegen Augsburg eine abhanden gekommene Stärke neu und erzielt vier Tore nach ruhenden Bällen. Niko Kovac erklärt den plötzlichen Wandel.",
+      "url": "https://www.ruhrnachrichten.de/bvb/bvb-standard-explosion-rekord-gegen-augsburg-kovac-erklaert-staerke-w1286335-2002335219/",
+      "published": "2026-12-13T00:00:42+00:00",
+      "source": "Ruhr Nachrichten BVB",
+      "source_id": "rn_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 4.66,
+      "score": 4.65,
       "category": "other",
       "confirmations": [
         {
-          "source": "kicker DFB-Pokal",
-          "url": "https://www.kicker.de/pokal-viertelfinale-bayern-muss-zum-fca-heimspiele-fuer-zweitligisten-1280076/artikel#omrss",
+          "source": "Ruhr Nachrichten BVB",
+          "url": "https://www.ruhrnachrichten.de/bvb/bvb-standard-explosion-rekord-gegen-augsburg-kovac-erklaert-staerke-w1286335-2002335219/",
           "tier": 2
         }
       ],
@@ -2424,10 +2452,11 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.352,
+        "recency": 0.18,
         "specificity": 0.2,
-        "relevance": 0.333
-      }
+        "relevance": 0.667
+      },
+      "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/12/13/00/630_0900_7282553_-320x160.jpg"
     },
     {
       "id": "b18bc471a8097bba",
@@ -2457,6 +2486,34 @@
         "relevance": 1.0
       },
       "image": "https://i.ytimg.com/vi/EVwxHV_Y3Vk/hqdefault.jpg"
+    },
+    {
+      "id": "230e12bfa9be25f6",
+      "title": "Pokal-Viertelfinale: Bayern muss zum FCA - Heimspiele für Zweitligisten",
+      "summary": "Im Deutschen Fußballmuseum in Dortmund wurden am Sonntag die Viertelfinal-Partien ausgelost. Der FC Bayern muss nach Augsburg, Frankfurt empfängt Freiburg - und beide Zweitligisten spielen zu Hause.",
+      "url": "https://www.kicker.de/pokal-viertelfinale-bayern-muss-zum-fca-heimspiele-fuer-zweitligisten-1280076/artikel#omrss",
+      "published": "2026-12-13T16:53:41+00:00",
+      "source": "kicker DFB-Pokal",
+      "source_id": "kicker_pokal",
+      "tier": 2,
+      "kind": "rss",
+      "score": 4.65,
+      "category": "other",
+      "confirmations": [
+        {
+          "source": "kicker DFB-Pokal",
+          "url": "https://www.kicker.de/pokal-viertelfinale-bayern-muss-zum-fca-heimspiele-fuer-zweitligisten-1280076/artikel#omrss",
+          "tier": 2
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.8,
+        "confirmation": 0.25,
+        "recency": 0.345,
+        "specificity": 0.2,
+        "relevance": 0.333
+      }
     },
     {
       "id": "cec2f91d69280ee9",
@@ -2539,45 +2596,11 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.171,
+        "recency": 0.167,
         "specificity": 0.2,
         "relevance": 0.667
       },
       "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/12/12/22/630_0900_7282475_-320x160.jpg"
-    },
-    {
-      "id": "0de77b7315ac643e",
-      "title": "Bundesliga: BVB erzittert sich den Derby-Sieg, VfB rutscht in die Krise",
-      "summary": "Borussia Dortmund ist Derbysieger, der VfB hat ordentlich Weihnachtsblues und Sven Ulreich hält einfach alles. Bespricht den Bundesliga-Spieltag: das Themenfrühstück.",
-      "url": "https://www.11freunde.de/bundesliga/bundesliga-bvb-erzittert-sich-den-derby-sieg-vfb-rutscht-in-die-krise-a-e3c2ebc7-6eed-4e69-b041-e0889114c9ac#ref=rss",
-      "published": "2026-12-07T11:40:00+00:00",
-      "source": "11Freunde",
-      "source_id": "11freunde",
-      "tier": 2,
-      "kind": "rss",
-      "score": 4.63,
-      "category": "matchday",
-      "confirmations": [
-        {
-          "source": "11Freunde",
-          "url": "https://www.11freunde.de/bundesliga/bundesliga-bvb-erzittert-sich-den-derby-sieg-vfb-rutscht-in-die-krise-a-e3c2ebc7-6eed-4e69-b041-e0889114c9ac#ref=rss",
-          "tier": 2
-        },
-        {
-          "source": "11Freunde",
-          "url": "https://www.11freunde.de/bundesliga/bundesliga-borussia-dortmund-erzittert-sich-den-derby-sieg-vfb-rutscht-in-die-krise-a-0e921059-21f2-4c9e-8d01-7d82d1d24e93#ref=rss",
-          "tier": 2
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.8,
-        "confirmation": 0.25,
-        "recency": 0.001,
-        "specificity": 0.2,
-        "relevance": 1.0
-      },
-      "image": "https://cdn.prod.www.11freunde.de/images/68170b47-3494-43b7-ba6e-3c0b8c71509f_w1920_r1.778_fpx43.86_fpy50.jpg"
     },
     {
       "id": "e4cd1eac8b85f84d",
@@ -2631,7 +2654,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.002,
+        "recency": 0.001,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -2868,34 +2891,6 @@
       }
     },
     {
-      "id": "cccbe8d70814b07e",
-      "title": "Neuer Bundesliga-Bestwert für den BVB. 👏 Beim 4:2-Sieg gegen Augsburg erzielt Dortmund erstmals seit 2004/05 vier",
-      "summary": "Neuer Bundesliga-Bestwert für den BVB. 👏 Beim 4:2-Sieg gegen Augsburg erzielt Dortmund erstmals seit 2004/05 vier Standardtore. 💥⚽ https://t.co/miQ4ZRFeu3",
-      "url": "https://x.com/SkySportDE",
-      "published": "2026-12-12T20:01:49+00:00",
-      "source": "Sky Sport News DE",
-      "source_id": "x_skysportde",
-      "tier": 2,
-      "kind": "x",
-      "score": 4.61,
-      "category": "other",
-      "confirmations": [
-        {
-          "source": "Sky Sport News DE",
-          "url": "https://x.com/SkySportDE",
-          "tier": 2
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.8,
-        "confirmation": 0.25,
-        "recency": 0.158,
-        "specificity": 0.2,
-        "relevance": 0.667
-      }
-    },
-    {
       "id": "860576069ddff674",
       "title": "“Football isn’t explainable sometimes” – Niko Kovac on Borussia Dortmund’s four set-piece goals in 45 minutes",
       "summary": "Despite losing the xG battle against Augsburg, Borussia Dortmund prevailed 4-2 courtesy of four first-half set-piece goals. Niko Kovac explained how his team beat the Bundesliga's dead-ball specialists at their own game thanks to some exceptional deliveries from Joey Veerman.",
@@ -2918,7 +2913,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.159,
+        "recency": 0.156,
         "specificity": 0.2,
         "relevance": 1.0
       }
@@ -2946,39 +2941,10 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.145,
+        "recency": 0.143,
         "specificity": 0.2,
         "relevance": 0.667
       }
-    },
-    {
-      "id": "7026705b36e189a4",
-      "title": "Hamann: Dortmund clash could be a \"do-or-die game\" for Demichelis at RB Leipzig",
-      "summary": "Dietmar Hamann believes RB Leipzig's clash with Borussia Dortmund on Saturday could determine if Martin Demichelis keeps his job as head coach.",
-      "url": "https://bulinews.com/hamann-dortmund-clash-die-game-for-demichelis-leipzig?bn_feed_preview=1797168540.4098086b8213db581ec0acd47b197c5c24aa9102459791ff87c37067229cc11e",
-      "published": "2026-12-13T13:29:00+00:00",
-      "source": "Bulinews Dortmund",
-      "source_id": "bulinews_bvb",
-      "tier": 2,
-      "kind": "rss",
-      "score": 4.56,
-      "category": "other",
-      "confirmations": [
-        {
-          "source": "Bulinews Dortmund",
-          "url": "https://bulinews.com/hamann-dortmund-clash-die-game-for-demichelis-leipzig?bn_feed_preview=1797168540.4098086b8213db581ec0acd47b197c5c24aa9102459791ff87c37067229cc11e",
-          "tier": 2
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.7,
-        "confirmation": 0.25,
-        "recency": 0.309,
-        "specificity": 0.2,
-        "relevance": 0.667
-      },
-      "image": "https://bulinews.com/i/1280/22987.jpg"
     },
     {
       "id": "579f3c8fcc16474a",
@@ -3003,11 +2969,40 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.145,
+        "recency": 0.142,
         "specificity": 0.2,
         "relevance": 1.0
       },
       "image": "https://img.sparknews.funkemedien.de/413929856/413929856_1797096901_v16_9_600.jpeg"
+    },
+    {
+      "id": "7026705b36e189a4",
+      "title": "Hamann: Dortmund clash could be a \"do-or-die game\" for Demichelis at RB Leipzig",
+      "summary": "Dietmar Hamann believes RB Leipzig's clash with Borussia Dortmund on Saturday could determine if Martin Demichelis keeps his job as head coach.",
+      "url": "https://bulinews.com/hamann-dortmund-clash-die-game-for-demichelis-leipzig?bn_feed_preview=1797168540.4098086b8213db581ec0acd47b197c5c24aa9102459791ff87c37067229cc11e",
+      "published": "2026-12-13T13:29:00+00:00",
+      "source": "Bulinews Dortmund",
+      "source_id": "bulinews_bvb",
+      "tier": 2,
+      "kind": "rss",
+      "score": 4.55,
+      "category": "other",
+      "confirmations": [
+        {
+          "source": "Bulinews Dortmund",
+          "url": "https://bulinews.com/hamann-dortmund-clash-die-game-for-demichelis-leipzig?bn_feed_preview=1797168540.4098086b8213db581ec0acd47b197c5c24aa9102459791ff87c37067229cc11e",
+          "tier": 2
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.7,
+        "confirmation": 0.25,
+        "recency": 0.303,
+        "specificity": 0.2,
+        "relevance": 0.667
+      },
+      "image": "https://bulinews.com/i/1280/22987.jpg"
     },
     {
       "id": "4e60a146d372bb86",
@@ -3032,7 +3027,7 @@
       "components": {
         "credibility": 0.9,
         "confirmation": 0.25,
-        "recency": 0.042,
+        "recency": 0.041,
         "specificity": 0.0,
         "relevance": 0.667
       },
@@ -3048,7 +3043,7 @@
       "source_id": "pod_bvb_kompakt",
       "tier": 2,
       "kind": "podcast",
-      "score": 4.52,
+      "score": 4.51,
       "category": "other",
       "confirmations": [
         {
@@ -3061,40 +3056,11 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.214,
+        "recency": 0.21,
         "specificity": 0.0,
         "relevance": 0.667
       },
       "image": "https://images.podigee-cdn.net/0x,s2WqW8OtmGNwD1DNZy7iGzG3yQaGy4DMRDzhbAaNYwfA=/https://main.podigee-cdn.net/uploads/u1977/e37d7c17-5ca3-4dd1-af5e-f365bbaa5bfc.jpeg"
-    },
-    {
-      "id": "c436b5bc4361c9c7",
-      "title": "Liebe Bayern Fans, wie fühlt sich das an? 🥴 # #bundesliga #bayern #bayernmunich #borussiadortmund",
-      "summary": "",
-      "url": "https://www.youtube.com/shorts/zTKfi5eALGw",
-      "published": "2026-12-14T14:01:16+00:00",
-      "source": "Die Pöhlerz (YouTube)",
-      "source_id": "yt_poehlerz",
-      "tier": 4,
-      "kind": "youtube",
-      "score": 4.51,
-      "category": "other",
-      "confirmations": [
-        {
-          "source": "Die Pöhlerz (YouTube)",
-          "url": "https://www.youtube.com/shorts/zTKfi5eALGw",
-          "tier": 4
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.6,
-        "confirmation": 0.25,
-        "recency": 0.795,
-        "specificity": 0.2,
-        "relevance": 0.0
-      },
-      "image": "https://i.ytimg.com/vi/zTKfi5eALGw/hqdefault.jpg"
     },
     {
       "id": "f10cb719d9109b62",
@@ -3148,7 +3114,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.099,
+        "recency": 0.097,
         "specificity": 0.2,
         "relevance": 0.667
       }
@@ -3163,7 +3129,7 @@
       "source_id": "kicker_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 4.49,
+      "score": 4.48,
       "category": "matchday",
       "confirmations": [
         {
@@ -3176,7 +3142,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.097,
+        "recency": 0.095,
         "specificity": 0.2,
         "relevance": 0.667
       }
@@ -3191,7 +3157,7 @@
       "source_id": "rn_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 4.49,
+      "score": 4.48,
       "category": "other",
       "confirmations": [
         {
@@ -3204,69 +3170,11 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.265,
+        "recency": 0.26,
         "specificity": 0.2,
         "relevance": 0.333
       },
       "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/12/13/09/630_0900_7283017_-320x160.jpg"
-    },
-    {
-      "id": "d3013d7051be14b0",
-      "title": "BVB feiert gegen Augsburg \"niederländischen Kroos\"",
-      "summary": "Joey Veerman wird in seiner Heimat als \"niederländischer Kroos\" bezeichnet. Beim Sieg des BVB gegen Augsburg zeigte er, warum.",
-      "url": "https://www.sportschau.de/regional/wdr/wdr-bvb-feiert-gegen-augsburg-niederlaendischen-kroos-100.html",
-      "published": "2026-12-13T09:42:00+00:00",
-      "source": "Sportschau Bundesliga",
-      "source_id": "sportschau_bl",
-      "tier": 2,
-      "kind": "rss",
-      "score": 4.49,
-      "category": "other",
-      "confirmations": [
-        {
-          "source": "Sportschau Bundesliga",
-          "url": "https://www.sportschau.de/regional/wdr/wdr-bvb-feiert-gegen-augsburg-niederlaendischen-kroos-100.html",
-          "tier": 2
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.8,
-        "confirmation": 0.25,
-        "recency": 0.267,
-        "specificity": 0.2,
-        "relevance": 0.333
-      },
-      "image": "https://images.sportschau.de/image/897fd3ba-0764-4300-afac-4d5db9297ab8/AAABonND7M0/AAABnSSvrFg/16x9-big/wdr-joey-veerman-schiesst-eine-ecke-100.jpg?width=1920"
-    },
-    {
-      "id": "29fb27f6784215cd",
-      "title": "Confirmed lineups: Borussia Dortmund vs. FC Augsburg",
-      "summary": "Here's the official starting lineups for the clash of Borussia Dortmund and FC Augsburg.",
-      "url": "https://bulinews.com/confirmed-lineups-borussia-dortmund-augsburg-1?bn_feed_preview=1797082080.bcc14017a2c74c76bec2f74431a7740c4241d3d619946d85a2df26dd0534d46b",
-      "published": "2026-12-12T13:28:00+00:00",
-      "source": "Bulinews Dortmund",
-      "source_id": "bulinews_bvb",
-      "tier": 2,
-      "kind": "rss",
-      "score": 4.49,
-      "category": "other",
-      "confirmations": [
-        {
-          "source": "Bulinews Dortmund",
-          "url": "https://bulinews.com/confirmed-lineups-borussia-dortmund-augsburg-1?bn_feed_preview=1797082080.bcc14017a2c74c76bec2f74431a7740c4241d3d619946d85a2df26dd0534d46b",
-          "tier": 2
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.7,
-        "confirmation": 0.25,
-        "recency": 0.123,
-        "specificity": 0.5,
-        "relevance": 0.667
-      },
-      "image": "https://bulinews.com/i/1280/22962.jpg"
     },
     {
       "id": "56c5e0fd4e599747",
@@ -3297,6 +3205,93 @@
       }
     },
     {
+      "id": "c436b5bc4361c9c7",
+      "title": "Liebe Bayern Fans, wie fühlt sich das an? 🥴 # #bundesliga #bayern #bayernmunich #borussiadortmund",
+      "summary": "",
+      "url": "https://www.youtube.com/shorts/zTKfi5eALGw",
+      "published": "2026-12-14T14:01:16+00:00",
+      "source": "Die Pöhlerz (YouTube)",
+      "source_id": "yt_poehlerz",
+      "tier": 4,
+      "kind": "youtube",
+      "score": 4.48,
+      "category": "other",
+      "confirmations": [
+        {
+          "source": "Die Pöhlerz (YouTube)",
+          "url": "https://www.youtube.com/shorts/zTKfi5eALGw",
+          "tier": 4
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.6,
+        "confirmation": 0.25,
+        "recency": 0.779,
+        "specificity": 0.2,
+        "relevance": 0.0
+      },
+      "image": "https://i.ytimg.com/vi/zTKfi5eALGw/hqdefault.jpg"
+    },
+    {
+      "id": "d3013d7051be14b0",
+      "title": "BVB feiert gegen Augsburg \"niederländischen Kroos\"",
+      "summary": "Joey Veerman wird in seiner Heimat als \"niederländischer Kroos\" bezeichnet. Beim Sieg des BVB gegen Augsburg zeigte er, warum.",
+      "url": "https://www.sportschau.de/regional/wdr/wdr-bvb-feiert-gegen-augsburg-niederlaendischen-kroos-100.html",
+      "published": "2026-12-13T09:42:00+00:00",
+      "source": "Sportschau Bundesliga",
+      "source_id": "sportschau_bl",
+      "tier": 2,
+      "kind": "rss",
+      "score": 4.48,
+      "category": "other",
+      "confirmations": [
+        {
+          "source": "Sportschau Bundesliga",
+          "url": "https://www.sportschau.de/regional/wdr/wdr-bvb-feiert-gegen-augsburg-niederlaendischen-kroos-100.html",
+          "tier": 2
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.8,
+        "confirmation": 0.25,
+        "recency": 0.262,
+        "specificity": 0.2,
+        "relevance": 0.333
+      },
+      "image": "https://images.sportschau.de/image/897fd3ba-0764-4300-afac-4d5db9297ab8/AAABonND7M0/AAABnSSvrFg/16x9-big/wdr-joey-veerman-schiesst-eine-ecke-100.jpg?width=1920"
+    },
+    {
+      "id": "29fb27f6784215cd",
+      "title": "Confirmed lineups: Borussia Dortmund vs. FC Augsburg",
+      "summary": "Here's the official starting lineups for the clash of Borussia Dortmund and FC Augsburg.",
+      "url": "https://bulinews.com/confirmed-lineups-borussia-dortmund-augsburg-1?bn_feed_preview=1797082080.bcc14017a2c74c76bec2f74431a7740c4241d3d619946d85a2df26dd0534d46b",
+      "published": "2026-12-12T13:28:00+00:00",
+      "source": "Bulinews Dortmund",
+      "source_id": "bulinews_bvb",
+      "tier": 2,
+      "kind": "rss",
+      "score": 4.48,
+      "category": "other",
+      "confirmations": [
+        {
+          "source": "Bulinews Dortmund",
+          "url": "https://bulinews.com/confirmed-lineups-borussia-dortmund-augsburg-1?bn_feed_preview=1797082080.bcc14017a2c74c76bec2f74431a7740c4241d3d619946d85a2df26dd0534d46b",
+          "tier": 2
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.7,
+        "confirmation": 0.25,
+        "recency": 0.12,
+        "specificity": 0.5,
+        "relevance": 0.667
+      },
+      "image": "https://bulinews.com/i/1280/22962.jpg"
+    },
+    {
       "id": "b5aa731fb21061a2",
       "title": "Mit vielen Fotos: Gute Laune bei BVB-Fans rund ums Augsburg-Spiel",
       "summary": "Der BVB gewann am Samstag 4:2 gegen den FC Augsburg. 81.365 Zuschauer strömten nach Dortmund. Einige haben wir fotografiert.",
@@ -3306,7 +3301,7 @@
       "source_id": "waz_sport",
       "tier": 2,
       "kind": "rss",
-      "score": 4.48,
+      "score": 4.47,
       "category": "other",
       "confirmations": [
         {
@@ -3319,7 +3314,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.269,
+        "recency": 0.264,
         "specificity": 0.2,
         "relevance": 0.667
       },
@@ -3348,7 +3343,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.157,
+        "recency": 0.154,
         "specificity": 0.4,
         "relevance": 0.333
       }
@@ -3363,7 +3358,7 @@
       "source_id": "11freunde",
       "tier": 2,
       "kind": "rss",
-      "score": 4.44,
+      "score": 4.43,
       "category": "matchday",
       "confirmations": [
         {
@@ -3376,7 +3371,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.241,
+        "recency": 0.236,
         "specificity": 0.2,
         "relevance": 0.333
       },
@@ -3392,7 +3387,7 @@
       "source_id": "waz_sport",
       "tier": 2,
       "kind": "rss",
-      "score": 4.44,
+      "score": 4.43,
       "category": "matchday",
       "confirmations": [
         {
@@ -3405,40 +3400,11 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.352,
+        "recency": 0.344,
         "specificity": 0.0,
         "relevance": 0.667
       },
       "image": "https://img.sparknews.funkemedien.de/413935619/413935619_1797185235_v16_9_600.jpeg"
-    },
-    {
-      "id": "b0a3943845d72758",
-      "title": "REDE, SCHLOTTI! 💪",
-      "summary": "Beste erste Halbzeit der Saison! #shorts #bvb",
-      "url": "https://www.youtube.com/shorts/tr0ZbwVP0s8",
-      "published": "2026-12-12T17:59:56+00:00",
-      "source": "YouTube BVB (offiziell)",
-      "source_id": "yt_bvb_official",
-      "tier": 3,
-      "kind": "youtube",
-      "score": 4.4,
-      "category": "matchday",
-      "confirmations": [
-        {
-          "source": "YouTube BVB (offiziell)",
-          "url": "https://www.youtube.com/shorts/tr0ZbwVP0s8",
-          "tier": 3
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.9,
-        "confirmation": 0.25,
-        "recency": 0.146,
-        "specificity": 0.0,
-        "relevance": 0.333
-      },
-      "image": "https://i.ytimg.com/vi/tr0ZbwVP0s8/hqdefault.jpg"
     },
     {
       "id": "5241eaecca865759",
@@ -3463,40 +3429,40 @@
       "components": {
         "credibility": 0.9,
         "confirmation": 0.25,
-        "recency": 0.044,
+        "recency": 0.043,
         "specificity": 0.2,
         "relevance": 0.333
       },
       "image": "https://i.ytimg.com/vi/FM9x4s5mto8/hqdefault.jpg"
     },
     {
-      "id": "b0766d2ca7f2a43d",
-      "title": "FC Bayern verliert 1:3 in Hoffenheim: BVB jetzt vier Punkte vor den Münchenern",
-      "summary": "Nach der 3:5-Niederlage bei Slavia Prag kassiert der FC Bayern München auch bei der TSG die erste Liga-Pleite der Saison. Die Lage beim Rekordmeister spitzt sich zu. Der BVB profitiert.",
-      "url": "https://www.waz.de/sport/article413937816/fc-bayern-verliert-13-in-hoffenheim-bvb-jetzt-vier-punkte-vor-den-muenchenern.html",
-      "published": "2026-12-13T18:25:00+00:00",
-      "source": "WAZ Sport",
-      "source_id": "waz_sport",
-      "tier": 2,
-      "kind": "rss",
-      "score": 4.36,
-      "category": "other",
+      "id": "b0a3943845d72758",
+      "title": "REDE, SCHLOTTI! 💪",
+      "summary": "Beste erste Halbzeit der Saison! #shorts #bvb",
+      "url": "https://www.youtube.com/shorts/tr0ZbwVP0s8",
+      "published": "2026-12-12T17:59:56+00:00",
+      "source": "YouTube BVB (offiziell)",
+      "source_id": "yt_bvb_official",
+      "tier": 3,
+      "kind": "youtube",
+      "score": 4.39,
+      "category": "matchday",
       "confirmations": [
         {
-          "source": "WAZ Sport",
-          "url": "https://www.waz.de/sport/article413937816/fc-bayern-verliert-13-in-hoffenheim-bvb-jetzt-vier-punkte-vor-den-muenchenern.html",
-          "tier": 2
+          "source": "YouTube BVB (offiziell)",
+          "url": "https://www.youtube.com/shorts/tr0ZbwVP0s8",
+          "tier": 3
         }
       ],
       "confirmation_count": 1,
       "components": {
-        "credibility": 0.7,
+        "credibility": 0.9,
         "confirmation": 0.25,
-        "recency": 0.374,
-        "specificity": 0.2,
+        "recency": 0.143,
+        "specificity": 0.0,
         "relevance": 0.333
       },
-      "image": "https://img.sparknews.funkemedien.de/413937825/413937825_1797186373_v16_9_600.jpeg"
+      "image": "https://i.ytimg.com/vi/tr0ZbwVP0s8/hqdefault.jpg"
     },
     {
       "id": "9363295c52f21f19",
@@ -3521,11 +3487,40 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.14,
+        "recency": 0.137,
         "specificity": 0.0,
         "relevance": 1.0
       },
       "image": "https://bulinews.com/i/1280/22975.jpg"
+    },
+    {
+      "id": "b0766d2ca7f2a43d",
+      "title": "FC Bayern verliert 1:3 in Hoffenheim: BVB jetzt vier Punkte vor den Münchenern",
+      "summary": "Nach der 3:5-Niederlage bei Slavia Prag kassiert der FC Bayern München auch bei der TSG die erste Liga-Pleite der Saison. Die Lage beim Rekordmeister spitzt sich zu. Der BVB profitiert.",
+      "url": "https://www.waz.de/sport/article413937816/fc-bayern-verliert-13-in-hoffenheim-bvb-jetzt-vier-punkte-vor-den-muenchenern.html",
+      "published": "2026-12-13T18:25:00+00:00",
+      "source": "WAZ Sport",
+      "source_id": "waz_sport",
+      "tier": 2,
+      "kind": "rss",
+      "score": 4.34,
+      "category": "other",
+      "confirmations": [
+        {
+          "source": "WAZ Sport",
+          "url": "https://www.waz.de/sport/article413937816/fc-bayern-verliert-13-in-hoffenheim-bvb-jetzt-vier-punkte-vor-den-muenchenern.html",
+          "tier": 2
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.7,
+        "confirmation": 0.25,
+        "recency": 0.366,
+        "specificity": 0.2,
+        "relevance": 0.333
+      },
+      "image": "https://img.sparknews.funkemedien.de/413937825/413937825_1797186373_v16_9_600.jpeg"
     },
     {
       "id": "c789863c2d1f21ce",
@@ -3537,7 +3532,7 @@
       "source_id": "waz_sport",
       "tier": 2,
       "kind": "rss",
-      "score": 4.35,
+      "score": 4.34,
       "category": "matchday",
       "confirmations": [
         {
@@ -3550,7 +3545,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.373,
+        "recency": 0.366,
         "specificity": 0.2,
         "relevance": 0.333
       },
@@ -3566,7 +3561,7 @@
       "source_id": "kicker_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 4.34,
+      "score": 4.33,
       "category": "injury",
       "confirmations": [
         {
@@ -3635,7 +3630,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.019,
+        "recency": 0.018,
         "specificity": 0.2,
         "relevance": 0.667
       }
@@ -3663,7 +3658,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.018,
+        "recency": 0.017,
         "specificity": 0.2,
         "relevance": 0.667
       },
@@ -3754,35 +3749,6 @@
         "specificity": 0.2,
         "relevance": 1.0
       }
-    },
-    {
-      "id": "f71535f2b0fa6bf3",
-      "title": "Vier heiße Stürmer-Gerüchte beim BVB",
-      "summary": "Der Wintertransfermarkt rückt näher. FT wirft einen Blick auf die jüngsten Gerüchte um einen neuen Angreifer beim BVB. ## Amin Chiakha (20/Rosenborg BK) Den algerischen Jung-Nationalspieler hat (…)",
-      "url": "https://www.fussballtransfers.com/a2564347012228648330-vier-heisse-stuermer-geruechte-beim-bvb",
-      "published": "2026-12-13T16:41:46+00:00",
-      "source": "fussballtransfers.com",
-      "source_id": "fussballtransfers",
-      "tier": 2,
-      "kind": "rss",
-      "score": 4.31,
-      "category": "other",
-      "confirmations": [
-        {
-          "source": "fussballtransfers.com",
-          "url": "https://www.fussballtransfers.com/a2564347012228648330-vier-heisse-stuermer-geruechte-beim-bvb",
-          "tier": 2
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.7,
-        "confirmation": 0.25,
-        "recency": 0.35,
-        "specificity": 0.2,
-        "relevance": 0.333
-      },
-      "image": "https://assets-de.imgfoot.com/media/cache/1200x675/nils-ole-book-2627-3.jpg"
     },
     {
       "id": "7f286364d2c2c435",
@@ -3952,7 +3918,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.011,
+        "recency": 0.01,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -3985,6 +3951,69 @@
         "specificity": 0.2,
         "relevance": 1.0
       }
+    },
+    {
+      "id": "f71535f2b0fa6bf3",
+      "title": "Vier heiße Stürmer-Gerüchte beim BVB",
+      "summary": "Der Wintertransfermarkt rückt näher. FT wirft einen Blick auf die jüngsten Gerüchte um einen neuen Angreifer beim BVB. ## Amin Chiakha (20/Rosenborg BK) Den algerischen Jung-Nationalspieler hat (…)",
+      "url": "https://www.fussballtransfers.com/a2564347012228648330-vier-heisse-stuermer-geruechte-beim-bvb",
+      "published": "2026-12-13T16:41:46+00:00",
+      "source": "fussballtransfers.com",
+      "source_id": "fussballtransfers",
+      "tier": 2,
+      "kind": "rss",
+      "score": 4.29,
+      "category": "other",
+      "confirmations": [
+        {
+          "source": "fussballtransfers.com",
+          "url": "https://www.fussballtransfers.com/a2564347012228648330-vier-heisse-stuermer-geruechte-beim-bvb",
+          "tier": 2
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.7,
+        "confirmation": 0.25,
+        "recency": 0.343,
+        "specificity": 0.2,
+        "relevance": 0.333
+      },
+      "image": "https://assets-de.imgfoot.com/media/cache/1200x675/nils-ole-book-2627-3.jpg"
+    },
+    {
+      "id": "bb9a059321fde2fe",
+      "title": "Bundesliga: Borussia Dortmund erzittert sich den Derby-Sieg, VfB rutscht in die Krise",
+      "summary": "Borussia Dortmund ist Derbysieger, der VfB hat ordentlich Weihnachtsblues und Sven Ulreich hält einfach alles. Bespricht den Bundesliga-Spieltag: das Themenfrühstück.",
+      "url": "https://www.11freunde.de/bundesliga/bundesliga-borussia-dortmund-erzittert-sich-den-derby-sieg-vfb-rutscht-in-die-krise-a-0e921059-21f2-4c9e-8d01-7d82d1d24e93#ref=rss",
+      "published": "2026-12-07T11:40:00+00:00",
+      "source": "11Freunde",
+      "source_id": "11freunde",
+      "tier": 2,
+      "kind": "rss",
+      "score": 4.29,
+      "category": "matchday",
+      "confirmations": [
+        {
+          "source": "11Freunde",
+          "url": "https://www.11freunde.de/bundesliga/bundesliga-borussia-dortmund-erzittert-sich-den-derby-sieg-vfb-rutscht-in-die-krise-a-0e921059-21f2-4c9e-8d01-7d82d1d24e93#ref=rss",
+          "tier": 2
+        },
+        {
+          "source": "11Freunde",
+          "url": "https://www.11freunde.de/bundesliga/bundesliga-bvb-erzittert-sich-den-derby-sieg-vfb-rutscht-in-die-krise-a-e3c2ebc7-6eed-4e69-b041-e0889114c9ac#ref=rss",
+          "tier": 2
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.8,
+        "confirmation": 0.25,
+        "recency": 0.001,
+        "specificity": 0.2,
+        "relevance": 0.667
+      },
+      "image": "https://cdn.prod.www.11freunde.de/images/ba213d96-0402-48e3-aff9-4a8aefd47cae_w1920_r1.778_fpx50_fpy50.jpg"
     },
     {
       "id": "fd084bb728df94c8",
@@ -4210,7 +4239,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.008,
+        "recency": 0.007,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -4641,7 +4670,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.16,
+        "recency": 0.157,
         "specificity": 0.2,
         "relevance": 0.667
       },
@@ -4670,7 +4699,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.147,
+        "recency": 0.144,
         "specificity": 0.2,
         "relevance": 0.333
       },
@@ -4699,7 +4728,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.142,
+        "recency": 0.139,
         "specificity": 0.2,
         "relevance": 0.333
       },
@@ -4715,7 +4744,7 @@
       "source_id": "bvbbuzz",
       "tier": 4,
       "kind": "rss",
-      "score": 4.23,
+      "score": 4.22,
       "category": "other",
       "confirmations": [
         {
@@ -4728,7 +4757,7 @@
       "components": {
         "credibility": 0.5,
         "confirmation": 0.25,
-        "recency": 0.328,
+        "recency": 0.321,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -4744,7 +4773,7 @@
       "source_id": "bulinews_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 4.22,
+      "score": 4.21,
       "category": "other",
       "confirmations": [
         {
@@ -4757,7 +4786,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.137,
+        "recency": 0.135,
         "specificity": 0.2,
         "relevance": 0.667
       },
@@ -4773,7 +4802,7 @@
       "source_id": "fearthewall",
       "tier": 4,
       "kind": "rss",
-      "score": 4.22,
+      "score": 4.21,
       "category": "other",
       "confirmations": [
         {
@@ -4786,7 +4815,7 @@
       "components": {
         "credibility": 0.6,
         "confirmation": 0.25,
-        "recency": 0.145,
+        "recency": 0.142,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -4815,45 +4844,11 @@
       "components": {
         "credibility": 0.6,
         "confirmation": 0.25,
-        "recency": 0.138,
+        "recency": 0.136,
         "specificity": 0.2,
         "relevance": 1.0
       },
       "image": "https://i.ytimg.com/vi/bf1LYFSrfDE/hqdefault.jpg"
-    },
-    {
-      "id": "5101f7f29a1f5b7e",
-      "title": "10 key stats from Borussia Dortmund's 4-2 win over Augsburg",
-      "summary": "The BVB struck four first-half goals!",
-      "url": "https://bvbbuzz.com/10-key-stats-from-borussia-dortmund-s-4-2-win-over-augsburg-01m9qqwktcxh?utm_source=RSS",
-      "published": "2026-12-13T13:45:00+00:00",
-      "source": "BVB Buzz",
-      "source_id": "bvbbuzz",
-      "tier": 4,
-      "kind": "rss",
-      "score": 4.2,
-      "category": "other",
-      "confirmations": [
-        {
-          "source": "BVB Buzz",
-          "url": "https://bvbbuzz.com/10-key-stats-from-borussia-dortmund-s-4-2-win-over-augsburg-01m9qqwktcxh?utm_source=RSS",
-          "tier": 4
-        },
-        {
-          "source": "BVB Buzz",
-          "url": "https://bvbbuzz.com/10-key-stats-from-borussia-dortmund-s-2-1-win-over-inter-milan-01m9g9szxt8j?utm_source=RSS",
-          "tier": 4
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.5,
-        "confirmation": 0.25,
-        "recency": 0.312,
-        "specificity": 0.2,
-        "relevance": 1.0
-      },
-      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_6927,h_3896,x_0,y_257/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/395/01m9qqyk3975qkdtv38m.jpg"
     },
     {
       "id": "a20beb89c6f3b9ed",
@@ -4878,10 +4873,44 @@
       "components": {
         "credibility": 0.6,
         "confirmation": 0.25,
-        "recency": 0.037,
+        "recency": 0.036,
         "specificity": 0.4,
         "relevance": 1.0
       }
+    },
+    {
+      "id": "5101f7f29a1f5b7e",
+      "title": "10 key stats from Borussia Dortmund's 4-2 win over Augsburg",
+      "summary": "The BVB struck four first-half goals!",
+      "url": "https://bvbbuzz.com/10-key-stats-from-borussia-dortmund-s-4-2-win-over-augsburg-01m9qqwktcxh?utm_source=RSS",
+      "published": "2026-12-13T13:45:00+00:00",
+      "source": "BVB Buzz",
+      "source_id": "bvbbuzz",
+      "tier": 4,
+      "kind": "rss",
+      "score": 4.19,
+      "category": "other",
+      "confirmations": [
+        {
+          "source": "BVB Buzz",
+          "url": "https://bvbbuzz.com/10-key-stats-from-borussia-dortmund-s-4-2-win-over-augsburg-01m9qqwktcxh?utm_source=RSS",
+          "tier": 4
+        },
+        {
+          "source": "BVB Buzz",
+          "url": "https://bvbbuzz.com/10-key-stats-from-borussia-dortmund-s-2-1-win-over-inter-milan-01m9g9szxt8j?utm_source=RSS",
+          "tier": 4
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.5,
+        "confirmation": 0.25,
+        "recency": 0.306,
+        "specificity": 0.2,
+        "relevance": 1.0
+      },
+      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_6927,h_3896,x_0,y_257/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/395/01m9qqyk3975qkdtv38m.jpg"
     },
     {
       "id": "1a407fe1224f174c",
@@ -4893,7 +4922,7 @@
       "source_id": "bvbbuzz",
       "tier": 4,
       "kind": "rss",
-      "score": 4.18,
+      "score": 4.17,
       "category": "other",
       "confirmations": [
         {
@@ -4906,7 +4935,7 @@
       "components": {
         "credibility": 0.5,
         "confirmation": 0.25,
-        "recency": 0.303,
+        "recency": 0.297,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -4922,7 +4951,7 @@
       "source_id": "fearthewall",
       "tier": 4,
       "kind": "rss",
-      "score": 4.17,
+      "score": 4.16,
       "category": "other",
       "confirmations": [
         {
@@ -4935,7 +4964,7 @@
       "components": {
         "credibility": 0.6,
         "confirmation": 0.25,
-        "recency": 0.121,
+        "recency": 0.118,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -5079,7 +5108,7 @@
       "components": {
         "credibility": 0.6,
         "confirmation": 0.25,
-        "recency": 0.037,
+        "recency": 0.036,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -5108,7 +5137,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.028,
+        "recency": 0.027,
         "specificity": 0.2,
         "relevance": 0.667
       },
@@ -5223,7 +5252,7 @@
       "components": {
         "credibility": 0.6,
         "confirmation": 0.25,
-        "recency": 0.024,
+        "recency": 0.023,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -5458,7 +5487,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.5,
-        "recency": 0.032,
+        "recency": 0.031,
         "specificity": 0.2,
         "relevance": 0.0
       },
@@ -5545,7 +5574,7 @@
       "components": {
         "credibility": 0.6,
         "confirmation": 0.25,
-        "recency": 0.017,
+        "recency": 0.016,
         "specificity": 0.2,
         "relevance": 1.0
       }
@@ -5601,7 +5630,7 @@
       "components": {
         "credibility": 0.6,
         "confirmation": 0.25,
-        "recency": 0.011,
+        "recency": 0.01,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -5663,35 +5692,6 @@
         "specificity": 0.2,
         "relevance": 0.667
       }
-    },
-    {
-      "id": "eb47a7e02369d04e",
-      "title": "Post-Match Reactions: Dortmund Don’t (Quite) Choke 4-0 Lead Against Augsburg",
-      "summary": "Goals! Lots of goals! For the first time since September (!), Borussia Dortmund scored more than two goals in a league match. Not only that, but they scored four goals in the first half of today’s match against FC Augsburg in an offensive explosion that would have seemed impossible to anyone who has followed this [&#8230;]",
-      "url": "https://www.fearthewall.com/bvb-league/25633/post-match-reactions-dortmund-dont-quite-choke-4-0-lead-against-augsburg",
-      "published": "2026-12-12T23:15:18+00:00",
-      "source": "Fear The Wall",
-      "source_id": "fearthewall",
-      "tier": 4,
-      "kind": "rss",
-      "score": 3.95,
-      "category": "other",
-      "confirmations": [
-        {
-          "source": "Fear The Wall",
-          "url": "https://www.fearthewall.com/bvb-league/25633/post-match-reactions-dortmund-dont-quite-choke-4-0-lead-against-augsburg",
-          "tier": 4
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.6,
-        "confirmation": 0.25,
-        "recency": 0.179,
-        "specificity": 0.2,
-        "relevance": 0.667
-      },
-      "image": "https://platform.fearthewall.com/wp-content/uploads/sites/79/2026/12/gettyimages-2308937039.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "id": "eee769db9f819fcf",
@@ -5982,33 +5982,33 @@
       }
     },
     {
-      "id": "26d80103eef7eba3",
-      "title": "\"A very good first half\" - Ole Book praises Dortmund for four-goal first-half salvo in Augsburg win",
-      "summary": "The BVB lead 4-0 at half-time!",
-      "url": "https://bvbbuzz.com/a-very-good-first-half-ole-book-praises-dortmund-for-four-goal-first-half-salvo-in-augsburg-win-01m9qs9r3xrj?utm_source=RSS",
-      "published": "2026-12-13T16:30:00+00:00",
-      "source": "BVB Buzz",
-      "source_id": "bvbbuzz",
+      "id": "eb47a7e02369d04e",
+      "title": "Post-Match Reactions: Dortmund Don’t (Quite) Choke 4-0 Lead Against Augsburg",
+      "summary": "Goals! Lots of goals! For the first time since September (!), Borussia Dortmund scored more than two goals in a league match. Not only that, but they scored four goals in the first half of today’s match against FC Augsburg in an offensive explosion that would have seemed impossible to anyone who has followed this [&#8230;]",
+      "url": "https://www.fearthewall.com/bvb-league/25633/post-match-reactions-dortmund-dont-quite-choke-4-0-lead-against-augsburg",
+      "published": "2026-12-12T23:15:18+00:00",
+      "source": "Fear The Wall",
+      "source_id": "fearthewall",
       "tier": 4,
       "kind": "rss",
       "score": 3.94,
       "category": "other",
       "confirmations": [
         {
-          "source": "BVB Buzz",
-          "url": "https://bvbbuzz.com/a-very-good-first-half-ole-book-praises-dortmund-for-four-goal-first-half-salvo-in-augsburg-win-01m9qs9r3xrj?utm_source=RSS",
+          "source": "Fear The Wall",
+          "url": "https://www.fearthewall.com/bvb-league/25633/post-match-reactions-dortmund-dont-quite-choke-4-0-lead-against-augsburg",
           "tier": 4
         }
       ],
       "confirmation_count": 1,
       "components": {
-        "credibility": 0.5,
+        "credibility": 0.6,
         "confirmation": 0.25,
-        "recency": 0.347,
+        "recency": 0.175,
         "specificity": 0.2,
         "relevance": 0.667
       },
-      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3000,h_1687,x_0,y_156/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/395/01m9qsc6ts1ee84dypza.jpg"
+      "image": "https://platform.fearthewall.com/wp-content/uploads/sites/79/2026/12/gettyimages-2308937039.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "id": "3b00b36ef624b58b",
@@ -6033,7 +6033,7 @@
       "components": {
         "credibility": 0.6,
         "confirmation": 0.25,
-        "recency": 0.073,
+        "recency": 0.072,
         "specificity": 0.4,
         "relevance": 0.667
       },
@@ -6214,33 +6214,33 @@
       "image": "https://i.ytimg.com/vi/ZgWtxJvAiag/hqdefault.jpg"
     },
     {
-      "id": "5c374d967b0f49ca",
-      "title": "Gregoritsch makes Bundesliga history - Alaba sends emotional congratulations",
-      "summary": "Michael Gregoritsch made his 299th appearance in Germany's top flight, overtaking compatriot David Alaba to become Austria's record appearance holder.",
-      "url": "https://bulinews.com/gregoritsch-makes-bundesliga-history-alaba-sends-emotional-congratulations?bn_feed_preview=1797171840.c8ed0c5cd3bc4704f74a694d87a14e862c7437e4fd37abeef834b482a02fa269",
-      "published": "2026-12-13T14:24:00+00:00",
-      "source": "Bulinews Dortmund",
-      "source_id": "bulinews_bvb",
-      "tier": 2,
+      "id": "26d80103eef7eba3",
+      "title": "\"A very good first half\" - Ole Book praises Dortmund for four-goal first-half salvo in Augsburg win",
+      "summary": "The BVB lead 4-0 at half-time!",
+      "url": "https://bvbbuzz.com/a-very-good-first-half-ole-book-praises-dortmund-for-four-goal-first-half-salvo-in-augsburg-win-01m9qs9r3xrj?utm_source=RSS",
+      "published": "2026-12-13T16:30:00+00:00",
+      "source": "BVB Buzz",
+      "source_id": "bvbbuzz",
+      "tier": 4,
       "kind": "rss",
       "score": 3.92,
       "category": "other",
       "confirmations": [
         {
-          "source": "Bulinews Dortmund",
-          "url": "https://bulinews.com/gregoritsch-makes-bundesliga-history-alaba-sends-emotional-congratulations?bn_feed_preview=1797171840.c8ed0c5cd3bc4704f74a694d87a14e862c7437e4fd37abeef834b482a02fa269",
-          "tier": 2
+          "source": "BVB Buzz",
+          "url": "https://bvbbuzz.com/a-very-good-first-half-ole-book-praises-dortmund-for-four-goal-first-half-salvo-in-augsburg-win-01m9qs9r3xrj?utm_source=RSS",
+          "tier": 4
         }
       ],
       "confirmation_count": 1,
       "components": {
-        "credibility": 0.7,
+        "credibility": 0.5,
         "confirmation": 0.25,
-        "recency": 0.32,
+        "recency": 0.34,
         "specificity": 0.2,
-        "relevance": 0.0
+        "relevance": 0.667
       },
-      "image": "https://bulinews.com/i/1280/22988.jpg"
+      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3000,h_1687,x_0,y_156/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/395/01m9qsc6ts1ee84dypza.jpg"
     },
     {
       "id": "333a0030e82410c5",
@@ -6252,7 +6252,7 @@
       "source_id": "kicker_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 3.91,
+      "score": 3.9,
       "category": "matchday",
       "confirmations": [
         {
@@ -6265,10 +6265,39 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.041,
+        "recency": 0.04,
         "specificity": 0.4,
         "relevance": 0.0
       }
+    },
+    {
+      "id": "5c374d967b0f49ca",
+      "title": "Gregoritsch makes Bundesliga history - Alaba sends emotional congratulations",
+      "summary": "Michael Gregoritsch made his 299th appearance in Germany's top flight, overtaking compatriot David Alaba to become Austria's record appearance holder.",
+      "url": "https://bulinews.com/gregoritsch-makes-bundesliga-history-alaba-sends-emotional-congratulations?bn_feed_preview=1797171840.c8ed0c5cd3bc4704f74a694d87a14e862c7437e4fd37abeef834b482a02fa269",
+      "published": "2026-12-13T14:24:00+00:00",
+      "source": "Bulinews Dortmund",
+      "source_id": "bulinews_bvb",
+      "tier": 2,
+      "kind": "rss",
+      "score": 3.9,
+      "category": "other",
+      "confirmations": [
+        {
+          "source": "Bulinews Dortmund",
+          "url": "https://bulinews.com/gregoritsch-makes-bundesliga-history-alaba-sends-emotional-congratulations?bn_feed_preview=1797171840.c8ed0c5cd3bc4704f74a694d87a14e862c7437e4fd37abeef834b482a02fa269",
+          "tier": 2
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.7,
+        "confirmation": 0.25,
+        "recency": 0.314,
+        "specificity": 0.2,
+        "relevance": 0.0
+      },
+      "image": "https://bulinews.com/i/1280/22988.jpg"
     },
     {
       "id": "7d9cc3551f9059dd",
@@ -6293,40 +6322,11 @@
       "components": {
         "credibility": 0.5,
         "confirmation": 0.25,
-        "recency": 0.052,
+        "recency": 0.051,
         "specificity": 0.4,
         "relevance": 1.0
       },
       "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4227,h_2377,x_0,y_313/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/395/01m9jr7yqyqwhn578x6k.jpg"
-    },
-    {
-      "id": "7b3b6733da1aa82e",
-      "title": "Borussia Dortmund vs Augsburg Preview: Last home game of 2026!",
-      "summary": "The BVB are looking to give their fans one last reason to cheer this year...",
-      "url": "https://bvbbuzz.com/borussia-dortmund-vs-augsburg-preview-last-home-game-of-2026-01m9j7sntyrg?utm_source=RSS",
-      "published": "2026-12-11T14:26:35+00:00",
-      "source": "BVB Buzz",
-      "source_id": "bvbbuzz",
-      "tier": 4,
-      "kind": "rss",
-      "score": 3.88,
-      "category": "other",
-      "confirmations": [
-        {
-          "source": "BVB Buzz",
-          "url": "https://bvbbuzz.com/borussia-dortmund-vs-augsburg-preview-last-home-game-of-2026-01m9j7sntyrg?utm_source=RSS",
-          "tier": 4
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.5,
-        "confirmation": 0.25,
-        "recency": 0.05,
-        "specificity": 0.4,
-        "relevance": 1.0
-      },
-      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4176,h_2349,x_0,y_390/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/395/01m9jnca53pk2y8wcvd6.jpg"
     },
     {
       "id": "5a94a20b8d030c08",
@@ -6351,11 +6351,40 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.137,
+        "recency": 0.135,
         "specificity": 0.2,
         "relevance": 0.333
       },
       "image": "https://img.sparknews.funkemedien.de/413929328/413929328_1797092701_v16_9_600.jpeg"
+    },
+    {
+      "id": "7b3b6733da1aa82e",
+      "title": "Borussia Dortmund vs Augsburg Preview: Last home game of 2026!",
+      "summary": "The BVB are looking to give their fans one last reason to cheer this year...",
+      "url": "https://bvbbuzz.com/borussia-dortmund-vs-augsburg-preview-last-home-game-of-2026-01m9j7sntyrg?utm_source=RSS",
+      "published": "2026-12-11T14:26:35+00:00",
+      "source": "BVB Buzz",
+      "source_id": "bvbbuzz",
+      "tier": 4,
+      "kind": "rss",
+      "score": 3.87,
+      "category": "other",
+      "confirmations": [
+        {
+          "source": "BVB Buzz",
+          "url": "https://bvbbuzz.com/borussia-dortmund-vs-augsburg-preview-last-home-game-of-2026-01m9j7sntyrg?utm_source=RSS",
+          "tier": 4
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.5,
+        "confirmation": 0.25,
+        "recency": 0.049,
+        "specificity": 0.4,
+        "relevance": 1.0
+      },
+      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4176,h_2349,x_0,y_390/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/395/01m9jnca53pk2y8wcvd6.jpg"
     },
     {
       "id": "4c636a08aab36a3a",
@@ -6367,7 +6396,7 @@
       "source_id": "bsky_schwatzgelb",
       "tier": 4,
       "kind": "rss",
-      "score": 3.85,
+      "score": 3.84,
       "category": "matchday",
       "confirmations": [
         {
@@ -6380,39 +6409,10 @@
       "components": {
         "credibility": 0.6,
         "confirmation": 0.25,
-        "recency": 0.297,
+        "recency": 0.291,
         "specificity": 0.2,
         "relevance": 0.333
       }
-    },
-    {
-      "id": "93b7a0dcfceb576f",
-      "title": "Die Druckspiele: Was den BVB und seine Verfolger am Bundesligawochenende eint",
-      "summary": "Die Spitzenteams der Fußball-Bundesliga gehen als recht klare Favoriten in ihre Partien. Meist platzen die großen Träume nicht gegen die großen Mannschaften.",
-      "url": "https://www.waz.de/sport/borussia-dortmund/article413923414/die-druckspiele-was-den-bvb-und-seine-verfolger-am-bundesligawochenende-eint.html",
-      "published": "2026-12-12T06:30:00+00:00",
-      "source": "WAZ Sport",
-      "source_id": "waz_sport",
-      "tier": 2,
-      "kind": "rss",
-      "score": 3.8,
-      "category": "other",
-      "confirmations": [
-        {
-          "source": "WAZ Sport",
-          "url": "https://www.waz.de/sport/borussia-dortmund/article413923414/die-druckspiele-was-den-bvb-und-seine-verfolger-am-bundesligawochenende-eint.html",
-          "tier": 2
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.7,
-        "confirmation": 0.25,
-        "recency": 0.094,
-        "specificity": 0.2,
-        "relevance": 0.333
-      },
-      "image": "https://img.sparknews.funkemedien.de/413924437/413924437_1797002758_v16_9_600.jpeg"
     },
     {
       "id": "b698edcb030e7ef9",
@@ -6473,6 +6473,35 @@
       "image": "https://platform.fearthewall.com/wp-content/uploads/sites/79/2026/12/gettyimages-1244483121.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
+      "id": "93b7a0dcfceb576f",
+      "title": "Die Druckspiele: Was den BVB und seine Verfolger am Bundesligawochenende eint",
+      "summary": "Die Spitzenteams der Fußball-Bundesliga gehen als recht klare Favoriten in ihre Partien. Meist platzen die großen Träume nicht gegen die großen Mannschaften.",
+      "url": "https://www.waz.de/sport/borussia-dortmund/article413923414/die-druckspiele-was-den-bvb-und-seine-verfolger-am-bundesligawochenende-eint.html",
+      "published": "2026-12-12T06:30:00+00:00",
+      "source": "WAZ Sport",
+      "source_id": "waz_sport",
+      "tier": 2,
+      "kind": "rss",
+      "score": 3.79,
+      "category": "other",
+      "confirmations": [
+        {
+          "source": "WAZ Sport",
+          "url": "https://www.waz.de/sport/borussia-dortmund/article413923414/die-druckspiele-was-den-bvb-und-seine-verfolger-am-bundesligawochenende-eint.html",
+          "tier": 2
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.7,
+        "confirmation": 0.25,
+        "recency": 0.092,
+        "specificity": 0.2,
+        "relevance": 0.333
+      },
+      "image": "https://img.sparknews.funkemedien.de/413924437/413924437_1797002758_v16_9_600.jpeg"
+    },
+    {
       "id": "c0d46dc93ac72b10",
       "title": "Borussia Dortmund gewinnt das Derby 1:0 in Gelsenkirchen, bleibt Spitzenreiter und verschärft die Krise der Blauen. Die",
       "summary": "Borussia Dortmund gewinnt das Derby 1:0 in Gelsenkirchen, bleibt Spitzenreiter und verschärft die Krise der Blauen. Die kriegen trotzdem Applaus von ihrem Anhang. Unser Spielbericht. https://schwatzgelb.de/artikel/2026/maenner/zittriger-derbysieg",
@@ -6510,7 +6539,7 @@
       "source_id": "bvbbuzz",
       "tier": 4,
       "kind": "rss",
-      "score": 3.78,
+      "score": 3.77,
       "category": "other",
       "confirmations": [
         {
@@ -6523,7 +6552,7 @@
       "components": {
         "credibility": 0.5,
         "confirmation": 0.25,
-        "recency": 0.269,
+        "recency": 0.263,
         "specificity": 0.2,
         "relevance": 0.667
       },
@@ -6552,7 +6581,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.042,
+        "recency": 0.041,
         "specificity": 0.2,
         "relevance": 0.0
       }
@@ -6580,7 +6609,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.05,
+        "recency": 0.049,
         "specificity": 0.2,
         "relevance": 0.333
       },
@@ -6609,7 +6638,7 @@
       "components": {
         "credibility": 0.5,
         "confirmation": 0.25,
-        "recency": 0.041,
+        "recency": 0.04,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -6625,7 +6654,7 @@
       "source_id": "schwatzgelb",
       "tier": 4,
       "kind": "rss",
-      "score": 3.65,
+      "score": 3.64,
       "category": "matchday",
       "confirmations": [
         {
@@ -6638,7 +6667,7 @@
       "components": {
         "credibility": 0.6,
         "confirmation": 0.25,
-        "recency": 0.296,
+        "recency": 0.29,
         "specificity": 0.0,
         "relevance": 0.333
       },
@@ -6683,7 +6712,7 @@
       "source_id": "gnews_romano",
       "tier": 1,
       "kind": "rss",
-      "score": 3.64,
+      "score": 3.63,
       "category": "other",
       "confirmations": [
         {
@@ -6696,7 +6725,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.115,
+        "recency": 0.112,
         "specificity": 0.0,
         "relevance": 0.333
       }
@@ -6758,7 +6787,7 @@
       "components": {
         "credibility": 0.5,
         "confirmation": 0.25,
-        "recency": 0.021,
+        "recency": 0.02,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -6932,7 +6961,7 @@
       "components": {
         "credibility": 0.6,
         "confirmation": 0.25,
-        "recency": 0.01,
+        "recency": 0.009,
         "specificity": 0.2,
         "relevance": 0.667
       },
@@ -6990,7 +7019,7 @@
       "components": {
         "credibility": 0.6,
         "confirmation": 0.25,
-        "recency": 0.005,
+        "recency": 0.004,
         "specificity": 0.2,
         "relevance": 0.667
       },
@@ -7367,7 +7396,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.053,
+        "recency": 0.052,
         "specificity": 0.0,
         "relevance": 0.0
       }
@@ -7457,7 +7486,7 @@
       "components": {
         "credibility": 0.6,
         "confirmation": 0.25,
-        "recency": 0.107,
+        "recency": 0.105,
         "specificity": 0.2,
         "relevance": 0.333
       },
@@ -7571,7 +7600,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.021,
+        "recency": 0.02,
         "specificity": 0.0,
         "relevance": 0.333
       },
@@ -7629,7 +7658,7 @@
       "components": {
         "credibility": 0.6,
         "confirmation": 0.25,
-        "recency": 0.072,
+        "recency": 0.071,
         "specificity": 0.2,
         "relevance": 0.333
       }
@@ -7644,7 +7673,7 @@
       "source_id": "bsky_schwatzgelb",
       "tier": 4,
       "kind": "rss",
-      "score": 3.36,
+      "score": 3.35,
       "category": "other",
       "confirmations": [
         {
@@ -7662,7 +7691,7 @@
       "components": {
         "credibility": 0.6,
         "confirmation": 0.25,
-        "recency": 0.151,
+        "recency": 0.148,
         "specificity": 0.0,
         "relevance": 0.333
       }
@@ -7677,7 +7706,7 @@
       "source_id": "yt_poehlerz",
       "tier": 4,
       "kind": "youtube",
-      "score": 3.35,
+      "score": 3.34,
       "category": "other",
       "confirmations": [
         {
@@ -7690,7 +7719,7 @@
       "components": {
         "credibility": 0.6,
         "confirmation": 0.25,
-        "recency": 0.143,
+        "recency": 0.141,
         "specificity": 0.0,
         "relevance": 0.333
       },
@@ -7719,7 +7748,7 @@
       "components": {
         "credibility": 0.6,
         "confirmation": 0.25,
-        "recency": 0.107,
+        "recency": 0.105,
         "specificity": 0.4,
         "relevance": 0.0
       }
@@ -7783,10 +7812,10 @@
       "image": "https://www.schwatzgelb.de/imager/assets/Redaktion/2026/1210066/cl-simulator-teaser-1920x1080_a12e44e3210bc53d16e237a7c4555e81.png"
     },
     {
-      "id": "e4bb574ee28d3331",
+      "id": "35845bb49bbea6fc",
       "title": "Hoffenheim talisman Asllani before abrupt winter departure?",
       "summary": "The Kosovan marksman could leave the struggling Sinsheimers as early as January according to the pay-TV channel's latest updates.",
-      "url": "https://bulinews.com/hoffenheim-talisman-asllani-before-abrupt-winter-departure?bn_feed_preview=1796675340.0c910f45fa8d142393d21fdacd51675d211add82ed9f22018da231ad3e1deda5",
+      "url": "https://bulinews.com/hoffenheim-talisman-asllani-before-abrupt-winter-departure",
       "published": "2026-12-07T20:29:00+00:00",
       "source": "Bulinews Dortmund",
       "source_id": "bulinews_bvb",
@@ -7797,7 +7826,7 @@
       "confirmations": [
         {
           "source": "Bulinews Dortmund",
-          "url": "https://bulinews.com/hoffenheim-talisman-asllani-before-abrupt-winter-departure?bn_feed_preview=1796675340.0c910f45fa8d142393d21fdacd51675d211add82ed9f22018da231ad3e1deda5",
+          "url": "https://bulinews.com/hoffenheim-talisman-asllani-before-abrupt-winter-departure",
           "tier": 2
         }
       ],
@@ -8206,7 +8235,7 @@
       "components": {
         "credibility": 0.5,
         "confirmation": 0.25,
-        "recency": 0.043,
+        "recency": 0.042,
         "specificity": 0.2,
         "relevance": 0.333
       },
@@ -8415,19 +8444,19 @@
     }
   ],
   "stats": {
-    "total": 291,
-    "raw_total": 4042,
-    "clusters": 291,
+    "total": 292,
+    "raw_total": 4043,
+    "clusters": 292,
     "by_tier": {
       "2": 173,
       "3": 20,
-      "1": 9,
+      "1": 10,
       "4": 89
     },
     "by_category": {
       "other": 198,
       "matchday": 67,
-      "transfers": 7,
+      "transfers": 8,
       "official": 3,
       "injury": 10,
       "background": 6
@@ -8444,13 +8473,13 @@
         "id": "reddit_soccer_bvb",
         "newest_item": "2026-11-10T14:20:25+00:00",
         "days_silent": 34,
-        "fail_runs": 316
+        "fail_runs": 317
       },
       {
         "id": "reddit_bvb",
         "newest_item": "2026-11-17T10:27:46+00:00",
         "days_silent": 27,
-        "fail_runs": 268
+        "fail_runs": 269
       }
     ]
   }
