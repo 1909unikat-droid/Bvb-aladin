@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-17T08:31:57.167204+00:00",
-  "duration_s": 60.43,
+  "fetched_at": "2026-12-17T12:44:01.606454+00:00",
+  "duration_s": 59.69,
   "sources_ok": 39,
   "sources_fail": 2,
   "stale_sources": [
@@ -13,16 +13,30 @@
       "id": "reddit_soccer_bvb",
       "newest_item": "2026-11-10T14:20:25+00:00",
       "days_silent": 36,
-      "fail_runs": 351
+      "fail_runs": 352
     },
     {
       "id": "reddit_bvb",
       "newest_item": "2026-11-17T10:27:46+00:00",
-      "days_silent": 29,
-      "fail_runs": 303
+      "days_silent": 30,
+      "fail_runs": 304
     }
   ],
   "items": [
+    {
+      "id": "8b4293ca688b011d",
+      "title": "Das Bundesliga-Quiz zum 14. Spieltag",
+      "summary": "Wie gut bist du auf den 14. Spieltag der Bundesliga-Saison 2026/27 vorbereitet?",
+      "url": "https://www.kicker.de/das-bundesliga-quiz-zum-14-spieltag-1281975/artikel#omrss",
+      "published": "2026-12-17T11:40:59+00:00",
+      "source_id": "kicker_bvb",
+      "source_name": "kicker BVB",
+      "tier": 2,
+      "credibility": 8,
+      "host": "www.kicker.de",
+      "lang": "de",
+      "kind": "rss"
+    },
     {
       "id": "f9480e47ea8509d0",
       "title": "Gouweleeuw vor dem Abschied: Die Bundesliga-Rekordspieler der 18 Erstligisten",
@@ -290,32 +304,19 @@
       "kind": "rss"
     },
     {
-      "id": "148c4a293e6d17df",
-      "title": "War der Elfmeter für den BVB berechtigt?",
-      "summary": "Nach Dortmunds 2:1-Sieg gegen Inter Mailand waren Akteure beider Teams uneins über den Elfmeter für den BVB. Wie ist deine Meinung? Hier geht es zu unserer Umfrage.",
-      "url": "https://www.kicker.de/war-der-elfmeter-fuer-den-bvb-berechtigt-1279821/artikel#omrss",
-      "published": "2026-12-10T13:13:15+00:00",
-      "source_id": "kicker_bvb",
-      "source_name": "kicker BVB",
+      "id": "e30414a1329a0d21",
+      "title": "Rekord-Transfer: BVB-Flirt Marcel Regula vor dem Absprung",
+      "summary": "Der Transfer-Poker um Marcel Regula scheint sich zuzuspitzen. Jetzt hat sich der BVB-Kandidat mit einem anderen Klub getroffen.",
+      "url": "https://www.ruhr24.de/bvb/rekord-transfer-bvb-flirt-marcel-regula-vor-dem-absprung-94643694.html",
+      "published": "2026-12-17T11:39:07+00:00",
+      "source_id": "ruhr24_bvb",
+      "source_name": "RUHR24 BVB",
       "tier": 2,
-      "credibility": 8,
-      "host": "www.kicker.de",
+      "credibility": 7,
+      "host": "www.ruhr24.de",
       "lang": "de",
-      "kind": "rss"
-    },
-    {
-      "id": "55ad1c5b4ffe8b66",
-      "title": "Quarterback Veerman und der Vorteil der kurzen Pässe",
-      "summary": "Spätestens mit den drei Vorlagen gegen den FC Augsburg hat sich Joey Veerman bei Borussia Dortmund in den Vordergrund gespielt. Von einem auffällig unauffälligen Motor und einem überfälligen Schritt.",
-      "url": "https://www.kicker.de/quarterback-veerman-und-der-vorteil-der-kurzen-paesse-1281549/artikel#omrss",
-      "published": "2026-12-16T10:34:52+00:00",
-      "source_id": "kicker_bundesliga",
-      "source_name": "kicker Bundesliga",
-      "tier": 2,
-      "credibility": 8,
-      "host": "www.kicker.de",
-      "lang": "de",
-      "kind": "rss"
+      "kind": "rss",
+      "image": "https://www.ruhr24.de/assets/images/45/286/45286121-seit-monaten-im-bvb-visier-marcel-regula-2u9WkMKgjG89.jpg"
     },
     {
       "id": "e606bf9d1ea85db3",
@@ -378,34 +379,34 @@
       "image": "https://www.ruhr24.de/assets/images/45/275/45275733-spielt-seit-sommer-2026-fuer-den-fc-barcelona-ex-bvb-star-karim-adeyemi-2ltFWllcD889.jpg"
     },
     {
-      "id": "92f4450c65116309",
-      "title": "Neuer Vertrag fix: BVB kann Paris Brunner zurückholen",
-      "summary": "Bei Ex-BVB-Stürmer Paris Brunner ist eine Entscheidung zu seiner Zukunft gefallen. Diese betrifft auch weiterhin Borussia Dortmund.",
-      "url": "https://www.ruhr24.de/bvb/bvb-news-paris-brunner-rueckkehr-vertrag-verlaengerung-as-monaco-klausel-borussia-dortmund-94642486.html",
-      "published": "2026-12-16T15:30:42+00:00",
-      "source_id": "ruhr24_bvb",
-      "source_name": "RUHR24 BVB",
+      "id": "df7d18b01a320d7d",
+      "title": "BVB besteht Kraftprobe bei Aston Villa: „Das war schon Steineklopfen“",
+      "summary": "Der BVB rettet beim 1:1 gegen Aston Villa im Premier League International Cup spät einen Punkt. Dortmunds NLZ-Sportchef Broich spricht vom „Steineklopfen“.",
+      "url": "https://www.ruhrnachrichten.de/bvb/bvb-erkaempft-remis-gegen-aston-villa-premier-league-international-cup-w1287098-2002338529/",
+      "published": "2026-12-17T10:57:00+00:00",
+      "source_id": "rn_bvb",
+      "source_name": "Ruhr Nachrichten BVB",
       "tier": 2,
-      "credibility": 7,
-      "host": "www.ruhr24.de",
+      "credibility": 8,
+      "host": "www.ruhrnachrichten.de",
       "lang": "de",
       "kind": "rss",
-      "image": "https://www.ruhr24.de/assets/images/45/270/45270957-paris-brunner-schaut-nachdenklich-2qgQGAGCJa89.jpg"
+      "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/12/15/20/630_0900_7299120_-320x160.jpg"
     },
     {
-      "id": "03ed85ceb0666b83",
-      "title": "Berater packt aus – BVB hat ein „absolutes Ausnahmetalent verpflichtet“",
-      "summary": "BVB-Juwel Jan-Luca Riedl hat bewegte Tage hinter sich gebracht. Jetzt hat sein Ex-Berater spannende Details über seinen Weg nach Dortmund enthüllt.",
-      "url": "https://www.ruhr24.de/bvb/bvb-transfer-jan-luca-riedl-berater-kevin-reuter-vertrag-zukunft-ricken-nachwuchs-borussia-dortmund-94642003.html",
-      "published": "2026-12-16T12:59:04+00:00",
-      "source_id": "ruhr24_bvb",
-      "source_name": "RUHR24 BVB",
+      "id": "1a397e8d61d6f206",
+      "title": "Neues BVB-Trikot für Saison 2027/2028 geleakt: Puma setzt auf einen besonderen Retro-Look",
+      "summary": "Sieht so das neue BVB-Heimtrikot für die Saison 2027/28 aus? Ein erster Leak verrät überraschende Details. Das Design erinnert an längst vergangene Zeiten.",
+      "url": "https://www.ruhrnachrichten.de/bvb/bvb-trikot-saison-2027-28-retro-look-puma-leak-details-w1287320-2002339228/",
+      "published": "2026-12-17T10:18:00+00:00",
+      "source_id": "rn_bvb",
+      "source_name": "Ruhr Nachrichten BVB",
       "tier": 2,
-      "credibility": 7,
-      "host": "www.ruhr24.de",
+      "credibility": 8,
+      "host": "www.ruhrnachrichten.de",
       "lang": "de",
       "kind": "rss",
-      "image": "https://www.ruhr24.de/assets/images/45/273/45273699-bvb-boss-lars-ricken-schaut-fokussiert-2zhaNMzlo789.jpg"
+      "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/12/15/12/630_0900_7295363_-320x160.jpg"
     },
     {
       "id": "f03e09eaf6c1cb77",
@@ -453,21 +454,6 @@
       "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/12/16/16/630_0900_7303511_-315x160.jpg"
     },
     {
-      "id": "df7d18b01a320d7d",
-      "title": "BVB besteht Kraftprobe bei Aston Villa: „Das war schon Steineklopfen“",
-      "summary": "Der BVB rettet beim 1:1 gegen Aston Villa im Premier League International Cup spät einen Punkt. Dortmunds NLZ-Sportchef Broich spricht vom „Steineklopfen“.",
-      "url": "https://www.ruhrnachrichten.de/bvb/bvb-erkaempft-remis-gegen-aston-villa-premier-league-international-cup-w1287098-2002338529/",
-      "published": "2026-12-16T16:03:00+00:00",
-      "source_id": "rn_bvb",
-      "source_name": "Ruhr Nachrichten BVB",
-      "tier": 2,
-      "credibility": 8,
-      "host": "www.ruhrnachrichten.de",
-      "lang": "de",
-      "kind": "rss",
-      "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/12/15/20/630_0900_7299120_-320x160.jpg"
-    },
-    {
       "id": "d998621d871ba994",
       "title": "Abseits-Fluch bei Jobe Bellingham: Warum BVB-Boss Ricken nur noch die Augen verdreht",
       "summary": "BVB-Profi Jobe Bellingham wird gegen Augsburg zum dritten Mal ein Tor aberkannt. Die Pechsträhne sorgt bei Borussia Dortmund inzwischen für Galgenhumor.",
@@ -481,21 +467,6 @@
       "lang": "de",
       "kind": "rss",
       "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/12/14/13/630_0900_7288454_-320x160.jpg"
-    },
-    {
-      "id": "1a397e8d61d6f206",
-      "title": "Neues BVB-Trikot für Saison 2027/2028 geleakt: Puma setzt auf einen besonderen Retro-Look",
-      "summary": "Sieht so das neue BVB-Heimtrikot für die Saison 2027/28 aus? Ein erster Leak verrät überraschende Details. Das Design erinnert an längst vergangene Zeiten.",
-      "url": "https://www.ruhrnachrichten.de/bvb/bvb-trikot-saison-2027-28-retro-look-puma-leak-details-w1287320-2002339228/",
-      "published": "2026-12-16T15:39:00+00:00",
-      "source_id": "rn_bvb",
-      "source_name": "Ruhr Nachrichten BVB",
-      "tier": 2,
-      "credibility": 8,
-      "host": "www.ruhrnachrichten.de",
-      "lang": "de",
-      "kind": "rss",
-      "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/12/15/12/630_0900_7295363_-320x160.jpg"
     },
     {
       "id": "b8ae56879be21096",
@@ -1008,11 +979,11 @@
       "image": "https://www.schwatzgelb.de/imager/bvb-fotos_de/storage/library/2011-2012-europa-london-bvb/960x960/TOM_3843_a12e44e3210bc53d16e237a7c4555e81.jpg"
     },
     {
-      "id": "83726c62ef4621bc",
-      "title": "Enquiry made: Arsenal contacted by English club to sign Ethan Nwaneri on loan",
-      "summary": "West Ham United have enquired about taking Arsenal midfielder Ethan Nwaneri on loan in January, according to talkSPORT. The 19-year-old is already on loan at Borussia Dortmund, so Arsenal would have to end that spell before arranging another move. West Ham are looking to strengthen their squad for a Championship promotion push. For Arsenal, the [&#8230;] The post Enquiry made: Arsenal contacted by English club to sign Ethan Nwaneri on loan appeared first on CaughtOffside .",
-      "url": "https://www.caughtoffside.com/2026/12/17/enquiry-made-arsenal-contacted-english-club-ethan-nwaneri/",
-      "published": "2026-12-17T07:49:03+00:00",
+      "id": "fdeb4b9f955355c4",
+      "title": "Manchester United rivalling Liverpool for £60m transfer",
+      "summary": "Manchester United are reportedly weighing up stepping up their pursuit of Borussia Dortmund centre-back Nico Schlotterbeck, who is also viewed as an important target for Liverpool. The Germany international has shone for Dortmund and seems likely to make a big move sooner rather than later, with the Premier League a potential destination for him. Liverpool [&#8230;] The post Manchester United rivalling Liverpool for £60m transfer appeared first on CaughtOffside .",
+      "url": "https://www.caughtoffside.com/2026/12/17/nico-schlotterbeck-transfer-liverpool-man-united/",
+      "published": "2026-12-17T12:21:49+00:00",
       "source_id": "caughtoffside",
       "source_name": "CaughtOffside",
       "tier": 4,
@@ -1020,7 +991,7 @@
       "host": "www.caughtoffside.com",
       "lang": "en",
       "kind": "rss",
-      "image": "https://icdn.caughtoffside.com/2026/08/COS-FeaturedHero-Image-Templates-28.jpg"
+      "image": "https://icdn.caughtoffside.com/2026/12/COS-Featured_Hero-Image-Templates-7-1.jpg"
     },
     {
       "id": "2dcfafb61338ed4e",
@@ -1141,36 +1112,6 @@
       "lang": "de",
       "kind": "rss",
       "image": "https://cdn.prod.www.11freunde.de/images/8d42741a-1066-45d8-ab0e-16121d9b5e16_w1920_r1.778_fpx45.74_fpy55.01.png"
-    },
-    {
-      "id": "bb9a059321fde2fe",
-      "title": "Bundesliga: Borussia Dortmund erzittert sich den Derby-Sieg, VfB rutscht in die Krise",
-      "summary": "Borussia Dortmund ist Derbysieger, der VfB hat ordentlich Weihnachtsblues und Sven Ulreich hält einfach alles. Bespricht den Bundesliga-Spieltag: das Themenfrühstück.",
-      "url": "https://www.11freunde.de/bundesliga/bundesliga-borussia-dortmund-erzittert-sich-den-derby-sieg-vfb-rutscht-in-die-krise-a-0e921059-21f2-4c9e-8d01-7d82d1d24e93#ref=rss",
-      "published": "2026-12-07T11:40:00+00:00",
-      "source_id": "11freunde",
-      "source_name": "11Freunde",
-      "tier": 2,
-      "credibility": 8,
-      "host": "www.11freunde.de",
-      "lang": "de",
-      "kind": "rss",
-      "image": "https://cdn.prod.www.11freunde.de/images/ba213d96-0402-48e3-aff9-4a8aefd47cae_w1920_r1.778_fpx50_fpy50.jpg"
-    },
-    {
-      "id": "0de77b7315ac643e",
-      "title": "Bundesliga: BVB erzittert sich den Derby-Sieg, VfB rutscht in die Krise",
-      "summary": "Borussia Dortmund ist Derbysieger, der VfB hat ordentlich Weihnachtsblues und Sven Ulreich hält einfach alles. Bespricht den Bundesliga-Spieltag: das Themenfrühstück.",
-      "url": "https://www.11freunde.de/bundesliga/bundesliga-bvb-erzittert-sich-den-derby-sieg-vfb-rutscht-in-die-krise-a-e3c2ebc7-6eed-4e69-b041-e0889114c9ac#ref=rss",
-      "published": "2026-12-07T11:40:00+00:00",
-      "source_id": "11freunde",
-      "source_name": "11Freunde",
-      "tier": 2,
-      "credibility": 8,
-      "host": "www.11freunde.de",
-      "lang": "de",
-      "kind": "rss",
-      "image": "https://cdn.prod.www.11freunde.de/images/68170b47-3494-43b7-ba6e-3c0b8c71509f_w1920_r1.778_fpx43.86_fpy50.jpg"
     },
     {
       "id": "53215c6696e581d1",
@@ -48993,6 +48934,51 @@
       "kind": "rss"
     },
     {
+      "id": "14165d9ba8995181",
+      "title": "Younes Ebnoutalib to leave Eintracht Frankfurt in January after all?",
+      "summary": "According to Bild, Eintracht Frankfurt are prepared to let Younes Ebnoutalib leave during the January transfer window, provided they receive a suitable offer. However, the striker is not willing to join just any top club.",
+      "url": "https://bulinews.com/younes-ebnoutalib-leave-eintracht-frankfurt-january-after-all?bn_feed_preview=1797511260.23f385a4ba6a3d12ad5df56c57261270e9fa08cb3a88163f1f6469283d014ef6",
+      "published": "2026-12-17T12:41:00+00:00",
+      "source_id": "bulinews_bvb",
+      "source_name": "Bulinews Dortmund",
+      "tier": 2,
+      "credibility": 7,
+      "host": "bulinews.com",
+      "lang": "en",
+      "kind": "rss",
+      "image": "https://bulinews.com/i/1280/23099.jpg"
+    },
+    {
+      "id": "bb41a4698dbaa116",
+      "title": "Manchester United identify Borussia Dortmund star as top January transfer target",
+      "summary": "According to a report from England, Manchester United have made Borussia Dortmund defender Nico Schlotterbeck a \"primary target\" for the January transfer window.",
+      "url": "https://bulinews.com/manchester-united-identify-borussia-dortmund-star-top-january-transfer-target?bn_feed_preview=1797502740.f22663619b109bd3697af8f2cfc1b84a81033b9448ab06b69e97887c5a95c422",
+      "published": "2026-12-17T10:19:00+00:00",
+      "source_id": "bulinews_bvb",
+      "source_name": "Bulinews Dortmund",
+      "tier": 2,
+      "credibility": 7,
+      "host": "bulinews.com",
+      "lang": "en",
+      "kind": "rss",
+      "image": "https://bulinews.com/i/1280/23095.jpg"
+    },
+    {
+      "id": "2f9e2227b5a11506",
+      "title": "BVB eye Wintermeister status, Bayern set to be centurion again, Bottom-three clash to end 2026: Five things to look out for on Bundesliga Matchday 14",
+      "summary": "The last Bundesliga matchday of the year will have some intriguing fixtures at either end of the table.",
+      "url": "https://bulinews.com/bvb-eye-wintermeister-bayern-set-centurion-again-bottom-three-clash-end-2026-five-things-look-out-for-bundesliga-matchday-14?bn_feed_preview=1797494400.3273d90f43c963ef4e93950e1225b32b59890080104f9395970e5023ec5e9500",
+      "published": "2026-12-17T08:00:00+00:00",
+      "source_id": "bulinews_bvb",
+      "source_name": "Bulinews Dortmund",
+      "tier": 2,
+      "credibility": 7,
+      "host": "bulinews.com",
+      "lang": "en",
+      "kind": "rss",
+      "image": "https://bulinews.com/i/1280/23083.jpg"
+    },
+    {
       "id": "f3015e22cba1ca54",
       "title": "Dortmund and Liverpool pursuing 17-year-old Ajax talent Ouazane",
       "summary": "The 17-year-old Moroccan talent has admirers all over Europe, including Borussia Dortmund and Liverpool FC.",
@@ -49383,10 +49369,10 @@
       "image": "https://bulinews.com/i/1280/22898.jpg"
     },
     {
-      "id": "f10cb719d9109b62",
+      "id": "288e271bdad5a188",
       "title": "Kobel ruled out for the rest of the year",
       "summary": "Gregor Kobel will miss Borussia Dortmund's remaining games of 2026 after undergoing a procedure on his left knee.",
-      "url": "https://bulinews.com/kobel-ruled-out-for-the-rest-the-year?bn_feed_preview=1796903400.cf9192d932225cbad98552db1704bb9c5002825800edd5320a3aef005c61bdc7",
+      "url": "https://bulinews.com/kobel-ruled-out-for-the-rest-the-year",
       "published": "2026-12-10T11:50:00+00:00",
       "source_id": "bulinews_bvb",
       "source_name": "Bulinews Dortmund",
@@ -49698,51 +49684,6 @@
       "image": "https://bulinews.com/i/1280/22810.jpg"
     },
     {
-      "id": "7eb66819c95f2465",
-      "title": "Champions League 2026/27 predicted lineups: Projected starting XIs for Matchday 6",
-      "summary": "Here are our predicted starting XIs for all 36 teams ahead of Matchday 6 of the 2026/27 Champions League.",
-      "url": "https://bulinews.com/champions-league-2026/27-predicted-lineups-projected-starting-xis-for-matchday-6",
-      "published": "2026-12-07T13:15:00+00:00",
-      "source_id": "bulinews_bvb",
-      "source_name": "Bulinews Dortmund",
-      "tier": 2,
-      "credibility": 7,
-      "host": "bulinews.com",
-      "lang": "en",
-      "kind": "rss",
-      "image": "https://bulinews.com/i/1280/22805.jpg"
-    },
-    {
-      "id": "7a91f15661ee6408",
-      "title": "Bundesliga Team of the Week – Matchday 12",
-      "summary": "Here's our Team of the Week for Matchday 12 of the 2026/27 Bundesliga season.",
-      "url": "https://bulinews.com/bundesliga-team-the-week-matchday-12-2",
-      "published": "2026-12-07T09:35:00+00:00",
-      "source_id": "bulinews_bvb",
-      "source_name": "Bulinews Dortmund",
-      "tier": 2,
-      "credibility": 7,
-      "host": "bulinews.com",
-      "lang": "en",
-      "kind": "rss",
-      "image": "https://bulinews.com/i/1280/22799.jpg"
-    },
-    {
-      "id": "30a4bb8af10ce1ed",
-      "title": "Southampton- and Milan-linked Borussia Dortmund youngster suffers long-term injury",
-      "summary": "Luca Reggiani has been linked with clubs such as Southampton and AC Milan, but a January move now appears highly unlikely for the Borussia Dortmund centre-back following an injury setback.",
-      "url": "https://bulinews.com/southampton-and-milan-linked-borussia-dortmund-youngster-suffers-long-term-injury",
-      "published": "2026-12-07T08:50:00+00:00",
-      "source_id": "bulinews_bvb",
-      "source_name": "Bulinews Dortmund",
-      "tier": 2,
-      "credibility": 7,
-      "host": "bulinews.com",
-      "lang": "en",
-      "kind": "rss",
-      "image": "https://bulinews.com/i/1280/22797.jpg"
-    },
-    {
       "id": "66f94da319661c70",
       "title": "Borussia Dortmund plan deal until 2031 for title-chasing goalkeeper",
       "summary": "Gregor Kobel has been a key part of Borussia Dortmund since his move from Stuttgart in 2021. The Swiss keeper’s contract expires in 2028, and the club wants to extend&#8230;",
@@ -49881,6 +49822,21 @@
       "host": "www.getfootballnewsgermany.com",
       "lang": "en",
       "kind": "rss"
+    },
+    {
+      "id": "3f49cdc2cc4470c4",
+      "title": "3 reasons why Borussia Dortmund can beat RB Leipzig",
+      "summary": "The BVB play their final game of 2026!",
+      "url": "https://bvbbuzz.com/3-reasons-why-borussia-dortmund-can-beat-rb-leipzig-01ma1yhftkq5?utm_source=RSS",
+      "published": "2026-12-17T12:36:31+00:00",
+      "source_id": "bvbbuzz",
+      "source_name": "BVB Buzz",
+      "tier": 4,
+      "credibility": 5,
+      "host": "bvbbuzz.com",
+      "lang": "en",
+      "kind": "rss",
+      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4176,h_2349,x_0,y_402/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/395/01ma1yvd08bttz1659jf.jpg"
     },
     {
       "id": "b131b3760a907502",
@@ -51216,21 +51172,6 @@
       "lang": "en",
       "kind": "rss",
       "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3467,h_1950,x_0,y_221/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/395/01m5wq8q9jvze8fw94ja.jpg"
-    },
-    {
-      "id": "9267e2ec3d8871d6",
-      "title": "Borussia Dortmund vs Werder Bremen: 3 young BVB players who deserve a chance",
-      "summary": "Niko Kovac is set to shake up his XI for tomorrow's cup game.",
-      "url": "https://bvbbuzz.com/borussia-dortmund-vs-werder-bremen-3-young-bvb-players-who-deserve-a-chance-01m5wmh1zh5f?utm_source=RSS",
-      "published": "2026-10-27T02:30:00+00:00",
-      "source_id": "bvbbuzz",
-      "source_name": "BVB Buzz",
-      "tier": 4,
-      "credibility": 5,
-      "host": "bvbbuzz.com",
-      "lang": "en",
-      "kind": "rss",
-      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_7778,h_4375,x_0,y_230/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/395/01m5wmn5tsgesy46bpz7.jpg"
     },
     {
       "id": "eb47a7e02369d04e",
@@ -57998,11 +57939,11 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc35/live/70a39660-0ce1-11f1-9972-d3f265c101c6.jpg"
     },
     {
-      "id": "a4f60e559beb9743",
-      "title": "Ex-BVB-Stürmer Sebastien Haller macht in Japan plötzlich ganz anders Karriere",
-      "summary": "Sebastien Haller hat in Japan sein sportliches Glück gefunden. Der ehemalige BVB-Stürmer begeistert inzwischen aber auch abseits des Rasens.",
-      "url": "https://www.waz.de/sport/borussia-dortmund/article413966943/ex-bvb-stuermer-sebastien-haller-macht-in-japan-ploetzlich-ganz-anders-karriere.html",
-      "published": "2026-12-16T16:48:19+00:00",
+      "id": "3064814f1ebfa71a",
+      "title": "Vertragsverlängerung steht an: Anton steigt in Riege der BVB-Topverdiener auf",
+      "summary": "Der BVB bindet Waldemar Anton langfristig, der Vertrag dürfte bald unterschrieben werden. Das Gehalt des Abwehrspielers erhöht sich deutlich.",
+      "url": "https://www.waz.de/sport/borussia-dortmund/article413966474/vertragsverlaengerung-steht-an-anton-steigt-in-riege-der-bvb-topverdiener-auf.html",
+      "published": "2026-12-17T08:41:27+00:00",
       "source_id": "waz_sport",
       "source_name": "WAZ Sport",
       "tier": 2,
@@ -58010,7 +57951,37 @@
       "host": "www.waz.de",
       "lang": "de",
       "kind": "rss",
-      "image": "https://img.sparknews.funkemedien.de/413967350/413967350_1797444538_v16_9_600.jpeg"
+      "image": "https://img.sparknews.funkemedien.de/413283563/413283563_1790666979_v16_9_600.jpeg"
+    },
+    {
+      "id": "b0fd16f58cc96dea",
+      "title": "Gerüchte um BVB-Talent: Wird Romeo Ritter Schalkes erster Neuer?",
+      "summary": "Ein Talent aus der U19 von Borussia Dortmund hat es Schalke 04 offenbar angetan. Sky berichtet von einem Interesse an Romeo Ritter.",
+      "url": "https://www.waz.de/sport/fc-schalke-04/article413971450/geruechte-um-bvb-talent-wird-romeo-ritter-schalkes-erster-neuer.html",
+      "published": "2026-12-17T10:52:00+00:00",
+      "source_id": "waz_sport",
+      "source_name": "WAZ Sport",
+      "tier": 2,
+      "credibility": 7,
+      "host": "www.waz.de",
+      "lang": "de",
+      "kind": "rss",
+      "image": "https://img.sparknews.funkemedien.de/413971967/413971967_1797504277_v16_9_600.jpeg"
+    },
+    {
+      "id": "d9281b870099d69f",
+      "title": "BVB-Trikot im Retro-Stil geleakt: Sieht so das Bundesliga-Heimtrikot 2027/28 aus?",
+      "summary": "Im Netz kursiert ein Bild, das das BVB-Heimtrikot der kommenden Bundesligasaison zeigen soll. Es weckt Erinnerungen an vergangene Zeiten.",
+      "url": "https://www.waz.de/sport/borussia-dortmund/article413971299/bvb-trikot-im-retro-stil-geleakt-sieht-so-das-bundesliga-heimtrikot-202728-aus.html",
+      "published": "2026-12-17T11:15:29+00:00",
+      "source_id": "waz_sport",
+      "source_name": "WAZ Sport",
+      "tier": 2,
+      "credibility": 7,
+      "host": "www.waz.de",
+      "lang": "de",
+      "kind": "rss",
+      "image": "https://img.sparknews.funkemedien.de/413972207/413972207_1797508467_v16_9_600.jpeg"
     },
     {
       "id": "18359d518303b864",
@@ -58028,11 +57999,11 @@
       "image": "https://img.sparknews.funkemedien.de/413855766/413855766_1796380386_v16_9_600.jpeg"
     },
     {
-      "id": "068466b1e98a6e4b",
-      "title": "Ex-BVB-Talent Paris Brunner verlängert in Monaco – eine Frage bleibt offen",
-      "summary": "Früher spielte Paris Brunner im Nachwuchs von Borussia Dortmund, zuletzt startete er bei der AS Monaco durch. Das wurde mit einem neuen Vertrag belohnt.",
-      "url": "https://www.waz.de/sport/borussia-dortmund/article413961713/ex-bvb-talent-paris-brunner-verlaengert-in-monaco-eine-entscheidung-bleibt-offen.html",
-      "published": "2026-12-16T10:53:08+00:00",
+      "id": "a4f60e559beb9743",
+      "title": "Ex-BVB-Stürmer Sebastien Haller macht in Japan plötzlich ganz anders Karriere",
+      "summary": "Sebastien Haller hat in Japan sein sportliches Glück gefunden. Der ehemalige BVB-Stürmer begeistert inzwischen aber auch abseits des Rasens.",
+      "url": "https://www.waz.de/sport/borussia-dortmund/article413966943/ex-bvb-stuermer-sebastien-haller-macht-in-japan-ploetzlich-ganz-anders-karriere.html",
+      "published": "2026-12-16T16:48:19+00:00",
       "source_id": "waz_sport",
       "source_name": "WAZ Sport",
       "tier": 2,
@@ -58040,7 +58011,7 @@
       "host": "www.waz.de",
       "lang": "de",
       "kind": "rss",
-      "image": "https://img.sparknews.funkemedien.de/413961692/413961692_1797416932_v16_9_600.jpeg"
+      "image": "https://img.sparknews.funkemedien.de/413967350/413967350_1797495433_v16_9_600.jpeg"
     },
     {
       "id": "93b7a0dcfceb576f",
@@ -58071,6 +58042,21 @@
       "lang": "de",
       "kind": "rss",
       "image": "https://img.sparknews.funkemedien.de/413914896/413914896_1796917611_v16_9_600.jpeg"
+    },
+    {
+      "id": "068466b1e98a6e4b",
+      "title": "Ex-BVB-Talent Paris Brunner verlängert in Monaco – eine Frage bleibt offen",
+      "summary": "Früher spielte Paris Brunner im Nachwuchs von Borussia Dortmund, zuletzt startete er bei der AS Monaco durch. Das wurde mit einem neuen Vertrag belohnt.",
+      "url": "https://www.waz.de/sport/borussia-dortmund/article413961713/ex-bvb-talent-paris-brunner-verlaengert-in-monaco-eine-entscheidung-bleibt-offen.html",
+      "published": "2026-12-16T10:53:08+00:00",
+      "source_id": "waz_sport",
+      "source_name": "WAZ Sport",
+      "tier": 2,
+      "credibility": 7,
+      "host": "www.waz.de",
+      "lang": "de",
+      "kind": "rss",
+      "image": "https://img.sparknews.funkemedien.de/413961692/413961692_1797416932_v16_9_600.jpeg"
     },
     {
       "id": "7d7b0106a6d43d53",
@@ -58131,66 +58117,6 @@
       "lang": "de",
       "kind": "rss",
       "image": "https://img.sparknews.funkemedien.de/413938132/413938132_1797241104_v16_9_600.jpeg"
-    },
-    {
-      "id": "b0766d2ca7f2a43d",
-      "title": "FC Bayern verliert 1:3 in Hoffenheim: BVB jetzt vier Punkte vor den Münchenern",
-      "summary": "Nach der 3:5-Niederlage bei Slavia Prag kassiert der FC Bayern München auch bei der TSG die erste Liga-Pleite der Saison. Die Lage beim Rekordmeister spitzt sich zu. Der BVB profitiert.",
-      "url": "https://www.waz.de/sport/article413937816/fc-bayern-verliert-13-in-hoffenheim-bvb-jetzt-vier-punkte-vor-den-muenchenern.html",
-      "published": "2026-12-13T18:25:00+00:00",
-      "source_id": "waz_sport",
-      "source_name": "WAZ Sport",
-      "tier": 2,
-      "credibility": 7,
-      "host": "www.waz.de",
-      "lang": "de",
-      "kind": "rss",
-      "image": "https://img.sparknews.funkemedien.de/413937825/413937825_1797186373_v16_9_600.jpeg"
-    },
-    {
-      "id": "c789863c2d1f21ce",
-      "title": "Solidarität mit Dramé-Brüdern: Die Hintergründe zu den Bannern der BVB-Fans",
-      "summary": "Beim Heimsieg gegen den FC Augsburg präsentierten BVB-Fans auf der Südtribüne mehrere große Spruchbänder. Das steckt dahinter.",
-      "url": "https://www.waz.de/sport/borussia-dortmund/article413930107/fall-dramC3A9-eine-schande-das-steckte-hinter-plakaten-der-bvb-fans-auf-suedtribuene.html",
-      "published": "2026-12-13T18:23:00+00:00",
-      "source_id": "waz_sport",
-      "source_name": "WAZ Sport",
-      "tier": 2,
-      "credibility": 7,
-      "host": "www.waz.de",
-      "lang": "de",
-      "kind": "rss",
-      "image": "https://img.sparknews.funkemedien.de/413930112/413930112_1797102556_v16_9_600.jpeg"
-    },
-    {
-      "id": "7b1ce9129dcab047",
-      "title": "BVB: Veerman kontert Zweifler – „Wusste, dass ich diesen Schritt gehen kann“",
-      "summary": "Beim 4:2-Sieg von Borussia Dortmund gegen den FC Augsburg war Joey Veerman beteiligt an einem Vereinsrekord. Der Sommer-Zugang wird immer wichtiger.",
-      "url": "https://www.waz.de/sport/borussia-dortmund/article413931117/bvb-veerman-kontert-zweifler-wusste-dass-ich-diesen-schritt-gehen-kann.html",
-      "published": "2026-12-13T17:44:00+00:00",
-      "source_id": "waz_sport",
-      "source_name": "WAZ Sport",
-      "tier": 2,
-      "credibility": 7,
-      "host": "www.waz.de",
-      "lang": "de",
-      "kind": "rss",
-      "image": "https://img.sparknews.funkemedien.de/413937790/413937790_1797185534_v16_9_600.jpeg"
-    },
-    {
-      "id": "87330d03876b9777",
-      "title": "BVB-Noten zum 4:2: Quartett um Veerman stark, Anton sieht nicht gut aus",
-      "summary": "4:2 gewinnt der BVB gegen Augsburg, lässt dabei auf eine brutal effiziente aber eine schwache zweite Hälfte folgen. Vor allem ein Leistungsträger enttäuscht.",
-      "url": "https://www.waz.de/sport/borussia-dortmund/article413928799/bvb-noten-zum-42-quartett-um-veerman-stark-anton-sieht-nicht-gut-aus.html",
-      "published": "2026-12-13T16:50:00+00:00",
-      "source_id": "waz_sport",
-      "source_name": "WAZ Sport",
-      "tier": 2,
-      "credibility": 7,
-      "host": "www.waz.de",
-      "lang": "de",
-      "kind": "rss",
-      "image": "https://img.sparknews.funkemedien.de/413935619/413935619_1797185235_v16_9_600.jpeg"
     },
     {
       "id": "4c636a08aab36a3a",
@@ -58655,6 +58581,34 @@
       "kind": "rss"
     },
     {
+      "id": "51625bcc87cba578",
+      "title": "Fußball-Transfergerüchte heute: Real Madrid an zwei Bayern-Stars dran – Man United mit Vorstoß bei BVB-Säule? - 90min.de",
+      "summary": "Fußball-Transfergerüchte heute: Real Madrid an zwei Bayern-Stars dran – Man United mit Vorstoß bei BVB-Säule? &nbsp;&nbsp; 90min.de",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BYVM5cXA1bVpkb0t2MThndmt5M2xQWk9uR3p1M1E5em9SRkFCUWtGWjBnSlliME42VEpmYmJlbkRXc3dDWHdtWEhTTEdvT0J0RzJaOHB0dG5iaWVUTVRBR1VaaGRBa0U0aDJSQnNyZko?oc=5",
+      "published": "2026-12-17T09:08:17+00:00",
+      "source_id": "gnews_romano",
+      "source_name": "Insider-Radar Romano",
+      "tier": 1,
+      "credibility": 7,
+      "host": "news.google.com",
+      "lang": "de",
+      "kind": "rss"
+    },
+    {
+      "id": "0e68994843cc41d7",
+      "title": "BVB-Profi Chukwuemeka bei Inter Mailand angeboten: Italienischer Insider sieht gute Gründe für einen Wechsel - Tribuna.com",
+      "summary": "BVB-Profi Chukwuemeka bei Inter Mailand angeboten: Italienischer Insider sieht gute Gründe für einen Wechsel &nbsp;&nbsp; Tribuna.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWkFiNi12UGlveFhMN0FNNmVqT19OQzFsTlNPUE9NUjh6MnpzejJXbE1UZ2Z6d3NBM1VSeWMwNEdqVnRtcDl5V1dUS1B3eTE2MDlmZXRpUWdTWV9ORnJ4OXlsYzNqckRZWUdmZDAyOHp2dnpKdU9UZmhzbmJOcUgzZDVSVk5samFuZXJLN3FyNW9wQlJqUmFjRWZhSnpSV1ZNV1N6UU4waXFqenJ3OENBaTJubExLUUZyaUpIdzNWaWpPeHdXMEl30gHMAUFVX3lxTE1XTVExeEJoSEtMVmFYeUJXamliOW5aLXlmcXVFRTFpNTZLSWp6TTVYVlgzLUFHcGRlLUpqLUNsRWJMaGVZb3BjVV9BWmZaTG5GaEFaVGdtTXlPUTBidExBbnNOWFM1cURaQnZyWHgzbUpJN24zNDZ5QV9zR0pSQVhmSnZuZ0E2b0JsX0JndHdzNDJrdEdvMHU4RF9jRFBRRlRoR092dExaYjllV1pmM21DNEJhNjBkY3dZY0pMWXdwaVhyd19UOWdjRUJqZA?oc=5",
+      "published": "2026-12-17T08:30:00+00:00",
+      "source_id": "gnews_romano",
+      "source_name": "Insider-Radar Romano",
+      "tier": 1,
+      "credibility": 7,
+      "host": "news.google.com",
+      "lang": "de",
+      "kind": "rss"
+    },
+    {
       "id": "5ef771ce31752e77",
       "title": "Nur die genaue Laufzeit ist noch offen: Waldemar Anton steht kurz vor seiner Vertragsverlängerung beim BVB - Sky - Tribuna.com",
       "summary": "Nur die genaue Laufzeit ist noch offen: Waldemar Anton steht kurz vor seiner Vertragsverlängerung beim BVB - Sky &nbsp;&nbsp; Tribuna.com",
@@ -58669,11 +58623,11 @@
       "kind": "rss"
     },
     {
-      "id": "08aa7ea292158033",
-      "title": "Augsburg traf zuletzt in 12 BuLi-Spielen in Folge - mit BVB wartet aber nun die beste Defensive der Liga - Tribuna.com",
-      "summary": "Augsburg traf zuletzt in 12 BuLi-Spielen in Folge - mit BVB wartet aber nun die beste Defensive der Liga &nbsp;&nbsp; Tribuna.com",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNY08yMUoweUU2Y3RGOE9NanVOSGUzQlN5RG5xUXpISlVyVm53c1FlMkI4OVNEY1k2YVFYN1luWldrSjZ3OHl3cTFvRTQtM3UybHF5ZmhlVFByQXU0UDJxRExGWWpvdHdPaGJFM1lVZ2J5dVRUR3hObjRXaWRsUFZBcUpnWXB2YkZrMXV2UXpLQjE3LWJ2OU02UlRpZGZLaGt4RjJkWlhJQ09XSGNWMnQ4ZGdJTENBYzVQeWo1UmpDODdBajM3TU5QMtIBzgFBVV95cUxOQzhDeG9uSHVwcE5GTmZ3MUFMUWRJSURqMm16cWZ2Y1M4bkJ3ejhicl9QU1lzZUFhOGg0bnB5MkZVUTFWUnVJTHpseTk2X0pTak9oYmZfZzMtNm1CSE5YdzVVdVdPaDMycW44YVdaQ2VzWGQ3WkliNm9nbF8xcWJzeGsyTHFnekQxZ0UzSkVpaDZsRnhtNlNwUWtlWEMzOUxoRUtjTkp1QlZGWm9fVkZ2Qi1FSXVNNzNKQ0s2U2t1dV8zT2ttQ0R5Y0g4ek9tUQ?oc=5",
-      "published": "2026-12-12T11:43:00+00:00",
+      "id": "4ea3676a5d9534a9",
+      "title": "\"Das Spiel ist schneller als in Holland und körperlich deutlich intensiver\": Joey Veerman über seine ersten Monate beim BVB - Tribuna.com",
+      "summary": "\"Das Spiel ist schneller als in Holland und körperlich deutlich intensiver\": Joey Veerman über seine ersten Monate beim BVB &nbsp;&nbsp; Tribuna.com",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWnFycTN6LUxtZlMybzhoR2ZxTmRHeHVTc2xHMjB3am96V2RTUjlRekduSEtZZ3pmS3dDeTZyOWtseXlWZG5INHpLb3B3Q183eTdTajhfckdxRFZteVV5UTRTY0VOb1U2dnRJOEtobHAxSDlDbVY1YWs5WnY4V0g3ams3b1gwUElUaUUwanNGX2FaTzl1Z25JYk5nX2hlQ0tURDFhS0NvUk9pbU1SWEU4Tzg0dWpTa0ZWT1N4bU9reG1OSVdSbzZ3TdIBzgFBVV95cUxPQmJWd0swTFgtVVk4RGVTWUpBVWt5VVFDRXhVZWtGMVRtTUlHZnoxdDRYbHdjeDEybktqX3h6SGE3Tmc1NDdUbTVKYjJibVRCQ0lHc1NqUVpVWHA2Yk1KWXFSMU1SS3dWQjY5WnBaUWpZX1hOTU8xbGNaNU9fVUgydUJ3alRTTkRIckVTTUtVYW1yQ0tIUllZXy1BNWFSVms0TUxkYWxFaGFBUG5iZ01oSHhPaVpEOUJaSU96OU5VaWhBWUhNZWZMZi02M1I2UQ?oc=5",
+      "published": "2026-12-17T06:47:00+00:00",
       "source_id": "gnews_romano",
       "source_name": "Insider-Radar Romano",
       "tier": 1,
@@ -58683,11 +58637,11 @@
       "kind": "rss"
     },
     {
-      "id": "4665a333de27f8cc",
-      "title": "Vertrag von BVB-Talent Jan-Luca Riedl soll sich am 18. Geburtstag automatisch bis mindestens 2029 verlängern - Sport BILD - Tribuna.com",
-      "summary": "Vertrag von BVB-Talent Jan-Luca Riedl soll sich am 18. Geburtstag automatisch bis mindestens 2029 verlängern - Sport BILD &nbsp;&nbsp; Tribuna.com",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdnlRenZRRDA3djBlMGdGMmhjMTJQd0FtRmRGYWk0S2tzbjZiVTA2LUV4Y1VXZl9NZXNMWmN0VGpOeDZscDJ0eVUwYXZEQTdnSXpTcW9Gc0c4emRNa2F3WFpmOU1ReWcwUEdmMG1ybERQc1pyVWUwTUoxNnNXOFhXaEJvb2NCSFlDaEFZWFROUkI5NmlIVGhOZk9rYjRkeVkwVFo2ZlBLYlhvUkxiYUlWZTVGQUF3SzBPcFBJYklBcjNmMFFWVmdmWtIBzgFBVV95cUxNTXlzMGYtQjl0bTlNUW5TeG1OR2hxbDNRUU5KM1d2V0hYTDllT1ZrWHp4cElFYlNoNGUxVVdFQXkwaWpHRFRGbzVPczdFUXhCWkl6a0dsdlRkMTI2SkI1RjVKNnhvQVZXU1h4QzdvbHdSdjJvSHJpZW1BZEpXZThXY2JxcERmbWJ5V2dfV0c4aElCNXY4TWVKSUdEYkhERlFuTi1fOFFicXB1ems3cnlfdmpIUklsRGlFSkJ4VjE5VWQ5MGh5U1IxQnFXVFdlZw?oc=5",
-      "published": "2026-12-13T17:35:00+00:00",
+      "id": "08aa7ea292158033",
+      "title": "Augsburg traf zuletzt in 12 BuLi-Spielen in Folge - mit BVB wartet aber nun die beste Defensive der Liga - Tribuna.com",
+      "summary": "Augsburg traf zuletzt in 12 BuLi-Spielen in Folge - mit BVB wartet aber nun die beste Defensive der Liga &nbsp;&nbsp; Tribuna.com",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNY08yMUoweUU2Y3RGOE9NanVOSGUzQlN5RG5xUXpISlVyVm53c1FlMkI4OVNEY1k2YVFYN1luWldrSjZ3OHl3cTFvRTQtM3UybHF5ZmhlVFByQXU0UDJxRExGWWpvdHdPaGJFM1lVZ2J5dVRUR3hObjRXaWRsUFZBcUpnWXB2YkZrMXV2UXpLQjE3LWJ2OU02UlRpZGZLaGt4RjJkWlhJQ09XSGNWMnQ4ZGdJTENBYzVQeWo1UmpDODdBajM3TU5QMtIBzgFBVV95cUxOQzhDeG9uSHVwcE5GTmZ3MUFMUWRJSURqMm16cWZ2Y1M4bkJ3ejhicl9QU1lzZUFhOGg0bnB5MkZVUTFWUnVJTHpseTk2X0pTak9oYmZfZzMtNm1CSE5YdzVVdVdPaDMycW44YVdaQ2VzWGQ3WkliNm9nbF8xcWJzeGsyTHFnekQxZ0UzSkVpaDZsRnhtNlNwUWtlWEMzOUxoRUtjTkp1QlZGWm9fVkZ2Qi1FSXVNNzNKQ0s2U2t1dV8zT2ttQ0R5Y0g4ek9tUQ?oc=5",
+      "published": "2026-12-12T11:43:00+00:00",
       "source_id": "gnews_romano",
       "source_name": "Insider-Radar Romano",
       "tier": 1,
@@ -58912,20 +58866,6 @@
       "summary": "🆕⚫️🟡 #BVB vor Durchbruch bei Waldemar Anton (30/🇩🇪): Gespräche über Verlängerung auf der Zielgeraden. Grundsätzliche Einigung besteht. Vertrag, derzeit bis 2028, soll um mindestens zwei weitere Jahre ausgedehnt werden, zudem Gehaltserhöhung. Verdient! Wichtige Säule beim #BVB, Top-Profi und Führungsspieler, der die Kabine im Griff hat. Dortmund-Bosse sehen noch 3-4 Top-Jahre in ihm. Noch in diesem Jahr dürfte, wenn nichts Außergewöhnliches passiert, Vollzug gemeldet werden. @SkySportDE",
       "url": "https://x.com/berger_pj",
       "published": "2026-12-15T14:46:35+00:00",
-      "source_id": "x_berger",
-      "source_name": "Patrick Berger",
-      "tier": 1,
-      "credibility": 9,
-      "host": "x.com",
-      "lang": "de",
-      "kind": "x"
-    },
-    {
-      "id": "bd855eb9eaf6de85",
-      "title": "🎙️ 🎧 Wen es interessiert: ich durfte Gast sein im Podcast „Football Finance“ mit Luis Zehnter und über meine Arbeit als",
-      "summary": "🎙️ 🎧 Wen es interessiert: ich durfte Gast sein im Podcast „Football Finance“ mit Luis Zehnter und über meine Arbeit als Sportjournalist, #BVB-Reporter und Transferexperte berichten. Ein paar bislang unbekannte Geschichten sind dabei. Hat Spaß gemacht 😊 https://t.co/76FWMz7WRT",
-      "url": "https://x.com/berger_pj",
-      "published": "2026-12-15T08:59:23+00:00",
       "source_id": "x_berger",
       "source_name": "Patrick Berger",
       "tier": 1,
