@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-17T14:51:20.611764+00:00",
-  "duration_s": 66.25,
+  "fetched_at": "2026-12-17T17:29:12.777098+00:00",
+  "duration_s": 61.25,
   "sources_ok": 39,
   "sources_fail": 2,
   "stale_sources": [
@@ -13,16 +13,30 @@
       "id": "reddit_soccer_bvb",
       "newest_item": "2026-11-10T14:20:25+00:00",
       "days_silent": 37,
-      "fail_runs": 354
+      "fail_runs": 355
     },
     {
       "id": "reddit_bvb",
       "newest_item": "2026-11-17T10:27:46+00:00",
       "days_silent": 30,
-      "fail_runs": 306
+      "fail_runs": 307
     }
   ],
   "items": [
+    {
+      "id": "eddf32e111fef0d2",
+      "title": "\"Ein Meister Leverkusen würde nicht überraschen\": Die große Analyse zum Titelkampf",
+      "summary": "Borussia Dortmund führt die Tabelle an, der FC Bayern ist dagegen nur Vierter und macht aktuell nicht den Eindruck, schnell eine Siegesserie starten zu können. Mit kicker-Reporter Frank Linkesch bespricht Moderator Marc Wiese im Studio: Bleiben die Bayern bis zum Saisonende inkonstant? Und welchem Konkurrenten wäre der Titel am ehesten zuzutrauen?",
+      "url": "https://www.kicker.de/ein-meister-leverkusen-wuerde-nicht-ueberraschen-die-grosse-analyse-zum-titelkampf-1282066/video#omrss",
+      "published": "2026-12-17T16:19:34+00:00",
+      "source_id": "kicker_bvb",
+      "source_name": "kicker BVB",
+      "tier": 2,
+      "credibility": 8,
+      "host": "www.kicker.de",
+      "lang": "de",
+      "kind": "rss"
+    },
     {
       "id": "8b4293ca688b011d",
       "title": "Das Bundesliga-Quiz zum 14. Spieltag",
@@ -290,18 +304,47 @@
       "kind": "rss"
     },
     {
-      "id": "0a6971db5e8eaadd",
-      "title": "\"Nicht zu große Töne spucken\": BVB auf dem Weg zur Herbstmeisterschaft",
-      "summary": "Borussia Dortmund muss für den Rest des Jahres auf Gregor Kobel verzichten. Am Samstag soll ein weiterer Schritt Richtung Herbstmeisterschaft gemacht werden. Aus Dortmund berichtet kicker-Reporter Christian Woop.",
-      "url": "https://www.kicker.de/nicht-zu-grosse-toene-spucken-bvb-auf-dem-weg-zur-herbstmeisterschaft-1279859/video#omrss",
-      "published": "2026-12-10T13:16:10+00:00",
-      "source_id": "kicker_bvb",
-      "source_name": "kicker BVB",
+      "id": "eddf32e111fef0d2",
+      "title": "\"Ein Meister Leverkusen würde nicht überraschen\": Die große Analyse zum Titelkampf",
+      "summary": "Borussia Dortmund führt die Tabelle an, der FC Bayern ist dagegen nur Vierter und macht aktuell nicht den Eindruck, schnell eine Siegesserie starten zu können. Mit kicker-Reporter Frank Linkesch bespricht Moderator Marc Wiese im Studio: Bleiben die Bayern bis zum Saisonende inkonstant? Und welchem Konkurrenten wäre der Titel am ehesten zuzutrauen?",
+      "url": "https://www.kicker.de/ein-meister-leverkusen-wuerde-nicht-ueberraschen-die-grosse-analyse-zum-titelkampf-1282066/video#omrss",
+      "published": "2026-12-17T16:19:34+00:00",
+      "source_id": "kicker_bundesliga",
+      "source_name": "kicker Bundesliga",
       "tier": 2,
       "credibility": 8,
       "host": "www.kicker.de",
       "lang": "de",
       "kind": "rss"
+    },
+    {
+      "id": "082b10934737f718",
+      "title": "Der BVB als Vorbild: Leipzigs Suche nach der Stabilität",
+      "summary": "Am Samstag hat RB Leipzig Tabellenführer Borussia Dortmund zu Gast. Trainer Martin Demichelis wünscht sich eine kompaktere Defensive und kann dabei wohl wieder auf einen zuletzt angeschlagenen Leistungsträger setzen.",
+      "url": "https://www.kicker.de/der-bvb-als-vorbild-leipzigs-suche-nach-der-stabilitaet-1282025/artikel#omrss",
+      "published": "2026-12-17T13:31:45+00:00",
+      "source_id": "kicker_bundesliga",
+      "source_name": "kicker Bundesliga",
+      "tier": 2,
+      "credibility": 8,
+      "host": "www.kicker.de",
+      "lang": "de",
+      "kind": "rss"
+    },
+    {
+      "id": "9f769a896b7e28cf",
+      "title": "BVB-Transfers: Ole Book setzt 26-Tore-Knipser auf die Liste",
+      "summary": "Der BVB hat einen Torjäger aus Brasilien ins Visier genommen. Die Trefferquote hat mit Blick auf einen Transfer jedoch ihren Preis.",
+      "url": "https://www.ruhr24.de/bvb/bvb-transfers-ole-book-setzt-26-tore-knipser-auf-die-liste-94644296.html",
+      "published": "2026-12-17T15:03:42+00:00",
+      "source_id": "ruhr24_bvb",
+      "source_name": "RUHR24 BVB",
+      "tier": 2,
+      "credibility": 7,
+      "host": "www.ruhr24.de",
+      "lang": "de",
+      "kind": "rss",
+      "image": "https://www.ruhr24.de/assets/images/45/290/45290017-stuermt-kaio-jorge-zukuenftig-fuer-den-bvb-2mJC46KGWR89.jpg"
     },
     {
       "id": "d7d884c475b6e9e8",
@@ -334,19 +377,34 @@
       "image": "https://www.ruhr24.de/assets/images/45/286/45286121-seit-monaten-im-bvb-visier-marcel-regula-2u9WkMKgjG89.jpg"
     },
     {
-      "id": "e606bf9d1ea85db3",
-      "title": "BVB-Profi plötzlich Transfer-Thema bei Inter Mailand: „Spannendes Profil“",
-      "summary": "Wenig Spielzeit, große Pläne: Berater eines BVB-Profis drängen offenbar auf einen Vereinswechsel.",
-      "url": "https://www.ruhr24.de/bvb/bvb-transfer-news-carney-chukwuemeka-wechsel-inter-mailand-angebot-borussia-dortmund-94643051.html",
-      "published": "2026-12-17T07:29:18+00:00",
-      "source_id": "ruhr24_bvb",
-      "source_name": "RUHR24 BVB",
+      "id": "f3c54f5028605ce1",
+      "title": "Große Fanclub-Weihnachtsfeier mit Anhängern aus aller Welt: BVB-News",
+      "summary": "Borussia Dortmund veranstaltet die traditionelle Fanclub-Weihnachtsfeier. Anhänger aus 33 Ländern folgen der Einladung. Die BVB-News.",
+      "url": "https://www.ruhrnachrichten.de/bvb/bvb-fanclub-weihnachtsfeier-signal-iduna-park-mit-fans-aus-aller-welt-w1176107-2002025092/",
+      "published": "2026-12-17T17:25:00+00:00",
+      "source_id": "rn_bvb",
+      "source_name": "Ruhr Nachrichten BVB",
       "tier": 2,
-      "credibility": 7,
-      "host": "www.ruhr24.de",
+      "credibility": 8,
+      "host": "www.ruhrnachrichten.de",
       "lang": "de",
       "kind": "rss",
-      "image": "https://www.ruhr24.de/assets/images/45/280/45280180-wechselte-im-sommer-2025-fest-zum-bvb-carney-chukwuemeka-2ymkwjZUvK89.jpg"
+      "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/12/16/12/630_0900_7301501_-320x160.jpg"
+    },
+    {
+      "id": "3aabaa8efbd1f121",
+      "title": "BVB-Pläne für Sporthalle an Strobelallee nehmen Konturen an: Watzke verspricht „neue Heimat“",
+      "summary": "Pläne für die neue BVB-Sporthalle an der Strobelallee nehmen Konturen an. Gespräche mit Stadt und Politik sind fortgeschritten. Eine Sache könnte zum Problem werden.",
+      "url": "https://www.ruhrnachrichten.de/bvb/bvb-neue-sporthalle-strobelallee-watzke-handball-tischtennis-integrationssport-w1288470-2002341901/",
+      "published": "2026-12-17T17:00:00+00:00",
+      "source_id": "rn_bvb",
+      "source_name": "Ruhr Nachrichten BVB",
+      "tier": 2,
+      "credibility": 8,
+      "host": "www.ruhrnachrichten.de",
+      "lang": "de",
+      "kind": "rss",
+      "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/12/17/16/630_0900_7308778_-320x160.jpg"
     },
     {
       "id": "df7d18b01a320d7d",
@@ -454,21 +512,6 @@
       "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/12/16/15/630_0900_7302624_-320x160.jpg"
     },
     {
-      "id": "f3c54f5028605ce1",
-      "title": "Große Fanclub-Weihnachtsfeier mit Anhängern aus aller Welt: BVB-News",
-      "summary": "Borussia Dortmund veranstaltet die traditionelle Fanclub-Weihnachtsfeier. Anhänger aus 33 Ländern folgen der Einladung. Die BVB-News.",
-      "url": "https://www.ruhrnachrichten.de/bvb/bvb-fanclub-weihnachtsfeier-signal-iduna-park-mit-fans-aus-aller-welt-w1176107-2002025092/",
-      "published": "2026-12-16T12:25:00+00:00",
-      "source_id": "rn_bvb",
-      "source_name": "Ruhr Nachrichten BVB",
-      "tier": 2,
-      "credibility": 8,
-      "host": "www.ruhrnachrichten.de",
-      "lang": "de",
-      "kind": "rss",
-      "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/12/16/12/630_0900_7301501_-320x160.jpg"
-    },
-    {
       "id": "9b5eed6838342ce6",
       "title": "Bewegender BVB-Besuch in Kinderklinik: Ein kleiner Fan sorgt für einen großen Moment",
       "summary": "Die BVB-Profis sorgen in der Kinderklinik für strahlende Gesichter. Ein neunjähriger Dortmund-Fan erlebt dabei einen Moment, den er wohl nicht vergessen wird.",
@@ -512,21 +555,6 @@
       "lang": "de",
       "kind": "rss",
       "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/12/14/17/630_0900_7293834_-320x160.jpg"
-    },
-    {
-      "id": "9b8d24aa2efbdb66",
-      "title": "BVB-Podcast 570: Historischer Standard-Wahnsinn, zwei Gesichter und eine besondere Premiere",
-      "summary": "Vier Dortmunder Standardtore, ein rätselhafter Einbruch und große Champions-League-Träume. Der BVB-Podcast feiert seine Live-Premiere im Lensing Media Port.",
-      "url": "https://www.ruhrnachrichten.de/bvb/historischer-standard-wahnsinn-bvb-podcast-live-premiere-champions-league-w1286490-2002337076/",
-      "published": "2026-12-14T11:00:00+00:00",
-      "source_id": "rn_bvb",
-      "source_name": "Ruhr Nachrichten BVB",
-      "tier": 2,
-      "credibility": 8,
-      "host": "www.ruhrnachrichten.de",
-      "lang": "de",
-      "kind": "rss",
-      "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/12/13/22/630_0900_7285095_-320x160.jpg"
     },
     {
       "id": "2a96bc87ed8fd5a8",
@@ -617,36 +645,6 @@
       "lang": "de",
       "kind": "rss",
       "image": "https://assets-de.imgfoot.com/media/cache/1200x675/serhou-guirassy-waldemar-anton-2627-1920x1080.jpg"
-    },
-    {
-      "id": "9053ba6047892725",
-      "title": "Monat der Entscheidung für Demichelis",
-      "summary": "RB Leipzig wird mit Martín Demichelis ins neue Jahr gehen, daran würde auch eine Niederlage am kommenden abschließenden Spieltag gegen Borussia Dortmund (Samstag, 18:30 Uhr) nichts ändern. Wie die (…)",
-      "url": "https://www.fussballtransfers.com/a3643728278246096941-monat-der-entscheidung-fuer-demichelis",
-      "published": "2026-12-16T08:58:57+00:00",
-      "source_id": "fussballtransfers",
-      "source_name": "fussballtransfers.com",
-      "tier": 2,
-      "credibility": 7,
-      "host": "www.fussballtransfers.com",
-      "lang": "de",
-      "kind": "rss",
-      "image": "https://assets-de.imgfoot.com/media/cache/1200x675/martin-demichelis-2627-1920x1080.jpg"
-    },
-    {
-      "id": "9abafe3073ddb857",
-      "title": "XXL-Angebot für Kobel",
-      "summary": "Gregor Kobel ist seit Jahren eine wichtige Stütze beim BVB und in dieser Saison ein potenzieller Meistermacher. Doch der Vertrag des Keepers läuft in eineinhalb Jahren aus. Die Bosse wollen daher zu (…)",
-      "url": "https://www.fussballtransfers.com/a8937109070898065542-xxl-angebot-fuer-kobel",
-      "published": "2026-12-16T07:57:05+00:00",
-      "source_id": "fussballtransfers",
-      "source_name": "fussballtransfers.com",
-      "tier": 2,
-      "credibility": 7,
-      "host": "www.fussballtransfers.com",
-      "lang": "de",
-      "kind": "rss",
-      "image": "https://assets-de.imgfoot.com/media/cache/1200x675/gregor-kobel-2627-3.jpg"
     },
     {
       "id": "e585a509edb26a12",
@@ -1099,6 +1097,21 @@
       "image": "https://cdn.prod.www.11freunde.de/images/8d42741a-1066-45d8-ab0e-16121d9b5e16_w1920_r1.778_fpx45.74_fpy55.01.png"
     },
     {
+      "id": "7e540b8ef695c741",
+      "title": "Gemeinsam singen im schönsten Stadion der Welt 💛",
+      "summary": "Auf Einladung der Stiftung Lebenskraft, des Seniorenglück e. V. und der BVB-Gründerkirche waren 35 Seniorinnen und Senioren in diesem Jahr Teil des schwarzgelben Weihnachtschors im SIGNAL IDUNA PARK. Wir haben die Gruppe rund um das Weihnachtssingen mit der Kamera begleitet und die besonderen Momente des Abends festgehalten. Dass Menschen auch im Alter die Möglichkeit haben, solche Momente miteinander zu teilen, ist der Stiftung Lebenskraft ein Anliegen. Dafür setzt sie sich in Dortmund und Umge",
+      "url": "https://www.youtube.com/shorts/g-1wOomkEYU",
+      "published": "2026-12-17T15:01:39+00:00",
+      "source_id": "yt_bvb_official",
+      "source_name": "YouTube BVB (offiziell)",
+      "tier": 3,
+      "credibility": 9,
+      "host": "www.youtube.com",
+      "lang": "de",
+      "kind": "youtube",
+      "image": "https://i.ytimg.com/vi/g-1wOomkEYU/hqdefault.jpg"
+    },
+    {
       "id": "53215c6696e581d1",
       "title": "Schlotti, Beier & Co. are making fans from all over the world happy! | Fan Club Christmas Party 2026",
       "summary": "More than 1,400 fans from 700 fan clubs accepted Borussia Dortmund’s invitation to the fan club Christmas party at SIGNAL IDUNA PARK. Whether they came from China, the U.S., or right out of Dortmund—by the end of the day, after countless autographs, freshly tapped Brinkhoff’s beer, and exciting matches at the dartboard, ping-pong table, and foosball table, there were nothing but beaming faces. We were there with our camera and have compiled the best moments for you. ▶ Subscribe & hit the bell: h",
@@ -1142,6 +1155,21 @@
       "lang": "de",
       "kind": "youtube",
       "image": "https://i.ytimg.com/vi/6RkW7_CoFbk/hqdefault.jpg"
+    },
+    {
+      "id": "ce67fab9152c5ebe",
+      "title": "Live: Pressekonferenz mit Niko Kovac | Leipzig - BVB",
+      "summary": "Zum Abschluss des Jahres 2026 gastiert Borussia Dortmund in Leipzig. Im Vorfeld der Partie gibt Cheftrainer Niko Kovac ein Update zur Personalsituation seines Teams und beantwortet die Fragen der anwesenden Journalisten. Hier seht ihr die PK live. ▶ Abonnieren & die Glocke aktivieren: https://goo.gl/kujepC BVB-TV: https://www.bvb.tv/ Facebook: https://facebook.com/BVB Twitter: https://twitter.com/BVB Instagram: https://www.instagram.com/bvb09 Twitch: https://www.twitch.tv/bvb_official TikTok: BV",
+      "url": "https://www.youtube.com/watch?v=Nr_jB55pPw0",
+      "published": "2026-12-15T10:13:29+00:00",
+      "source_id": "yt_bvb_official",
+      "source_name": "YouTube BVB (offiziell)",
+      "tier": 3,
+      "credibility": 9,
+      "host": "www.youtube.com",
+      "lang": "de",
+      "kind": "youtube",
+      "image": "https://i.ytimg.com/vi/Nr_jB55pPw0/hqdefault.jpg"
     },
     {
       "id": "b4d6b0841b3de0f1",
@@ -1292,36 +1320,6 @@
       "lang": "de",
       "kind": "youtube",
       "image": "https://i.ytimg.com/vi/tr0ZbwVP0s8/hqdefault.jpg"
-    },
-    {
-      "id": "806c3e980c13544a",
-      "title": "„Kompliment an die Mannschaft!“ | PK mit Kovac & Baum | BVB – FC Augsburg 4:2",
-      "summary": "Niko Kovac zeigt sich nach der Belastung in den vergangenen Tagen und Wochen auf der Pressekonferenz nach dem 4:2-Heimsieg überrascht von den starken ersten 45 Minuten und der klaren 4:0-Pausenführung seiner Mannschaft. Warum es gerade bei den Standardsituationen heute gut geklappt hat und welche Rolle Joey Veerman dabei spielt, erläutert der Trainer im Gespräch mit den Journalisten. Alle Aussagen gibt es im Video. ▶ Abonnieren & die Glocke aktivieren: https://goo.gl/kujepC BVB-TV: https://www.b",
-      "url": "https://www.youtube.com/watch?v=abavZc15AlY",
-      "published": "2026-12-12T17:26:49+00:00",
-      "source_id": "yt_bvb_official",
-      "source_name": "YouTube BVB (offiziell)",
-      "tier": 3,
-      "credibility": 9,
-      "host": "www.youtube.com",
-      "lang": "de",
-      "kind": "youtube",
-      "image": "https://i.ytimg.com/vi/abavZc15AlY/hqdefault.jpg"
-    },
-    {
-      "id": "5241eaecca865759",
-      "title": "🤯😱 Die räumen uns die Fanwelt leer! | Fanwelt-Raserei mit Minh & Corni Küpper. Inklusive Rabattcode",
-      "summary": "Ihr seid noch auf der Suche nach dem passenden Weihnachtsgeschenk, dann sichert euch mit dem Rabattcode \"Fanwelt\" 19% auf Einkäufe ab 80€: https://www.bvb.de/shop Einfach mal für 60 Sekunden durch die Fanwelt rennen und alles, was im Einkaufskorb landet, mit nach Hause nehmen dürfen? Diese einmalige Gelegenheit haben vier Kinder unseres Kidsclubs dieses Mal bekommen. Für was sie sich alles entschieden haben und wer den großen Hauptpreis abstauben konnte, seht ihr im Video. Und falls ihr selbst n",
-      "url": "https://www.youtube.com/watch?v=FM9x4s5mto8",
-      "published": "2026-12-11T11:00:22+00:00",
-      "source_id": "yt_bvb_official",
-      "source_name": "YouTube BVB (offiziell)",
-      "tier": 3,
-      "credibility": 9,
-      "host": "www.youtube.com",
-      "lang": "de",
-      "kind": "youtube",
-      "image": "https://i.ytimg.com/vi/FM9x4s5mto8/hqdefault.jpg"
     },
     {
       "id": "c0da9ffd88044184",
@@ -48460,6 +48458,21 @@
       "kind": "podcast"
     },
     {
+      "id": "ecb52c01ad6cee5f",
+      "title": "BVB seit 2021 sieglos in Leipzig – fällt jetzt der Fluch? | VORSPIEL",
+      "summary": "BVB seit 2021 sieglos in Leipzig – fällt jetzt der Fluch? | VORSPIEL ⸻ RB Leipzig gegen Borussia Dortmund – auf den BVB wartet ein echtes Topspiel in der Bundesliga! Im Pöhlerz-Vorspiel analysiere ich Leipzigs Heimstärke, die personelle Ausgangslage, die mögliche BVB-Aufstellung und die entscheidenden Faktoren für einen Auswärtssieg. Was traut ihr dem BVB in Leipzig zu? 🖤💛 ⸻ 💛 Über diesen Kanal – Die Pöhlerz Die Pöhlerz – euer authentischer Fußball-Kanal mit Leidenschaft, Meinung & Emotion.Hier ",
+      "url": "https://www.youtube.com/watch?v=B2RGZF7O0tc",
+      "published": "2026-12-17T16:00:20+00:00",
+      "source_id": "yt_poehlerz",
+      "source_name": "Die Pöhlerz (YouTube)",
+      "tier": 4,
+      "credibility": 6,
+      "host": "www.youtube.com",
+      "lang": "de",
+      "kind": "youtube",
+      "image": "https://i.ytimg.com/vi/B2RGZF7O0tc/hqdefault.jpg"
+    },
+    {
       "id": "c436b5bc4361c9c7",
       "title": "Liebe Bayern Fans, wie fühlt sich das an? 🥴 # #bundesliga #bayern #bayernmunich #borussiadortmund",
       "summary": "",
@@ -48668,36 +48681,6 @@
       "lang": "de",
       "kind": "youtube",
       "image": "https://i.ytimg.com/vi/ZgWtxJvAiag/hqdefault.jpg"
-    },
-    {
-      "id": "df9008559e775cca",
-      "title": "Eintracht Frankfurt – Borussia Dortmund | Verlieren verboten! ❌ | DFB-Pokal Watchalong LIVE",
-      "summary": "Eintracht Frankfurt – Borussia Dortmund | Verlieren verboten! ❌ | DFB-Pokal Watchalong LIVE ⸻ 🔴 EINTRACHT FRANKFURT – BORUSSIA DORTMUND LIVE! DFB-POKAL ACHTELFINALE 2026/27! ⚽🏆 Verlieren verboten! ❌ Borussia Dortmund muss nach der Heimniederlage gegen Bayer Leverkusen auswärts bei Eintracht Frankfurt im DFB-Pokal bestehen. Doch die Eintracht hat noch eine Rechnung mit dem BVB offen! 🔥 POKALFIGHT MIT REVANCHE-CHARAKTER! Schon in der vergangenen Saison trafen beide Mannschaften im DFB-Pokal aufein",
-      "url": "https://www.youtube.com/watch?v=QrFoWiy7cHM",
-      "published": "2026-12-02T21:52:30+00:00",
-      "source_id": "yt_poehlerz",
-      "source_name": "Die Pöhlerz (YouTube)",
-      "tier": 4,
-      "credibility": 6,
-      "host": "www.youtube.com",
-      "lang": "de",
-      "kind": "youtube",
-      "image": "https://i.ytimg.com/vi/QrFoWiy7cHM/hqdefault.jpg"
-    },
-    {
-      "id": "d3013d7051be14b0",
-      "title": "BVB feiert gegen Augsburg \"niederländischen Kroos\"",
-      "summary": "Joey Veerman wird in seiner Heimat als \"niederländischer Kroos\" bezeichnet. Beim Sieg des BVB gegen Augsburg zeigte er, warum.",
-      "url": "https://www.sportschau.de/regional/wdr/wdr-bvb-feiert-gegen-augsburg-niederlaendischen-kroos-100.html",
-      "published": "2026-12-13T09:42:00+00:00",
-      "source_id": "sportschau_bl",
-      "source_name": "Sportschau Bundesliga",
-      "tier": 2,
-      "credibility": 8,
-      "host": "www.sportschau.de",
-      "lang": "de",
-      "kind": "rss",
-      "image": "https://images.sportschau.de/image/897fd3ba-0764-4300-afac-4d5db9297ab8/AAABonND7M0/AAABnSSvrFg/16x9-big/wdr-joey-veerman-schiesst-eine-ecke-100.jpg?width=1920"
     },
     {
       "id": "fc2ab05595dccc04",
@@ -49339,10 +49322,10 @@
       "image": "https://bulinews.com/i/1280/22915.jpg"
     },
     {
-      "id": "218064b480fdef03",
+      "id": "89c2881dddc265a3",
       "title": "Borussia Dortmund vs. FC Augsburg preview: Injury-hit hosts face tricky test",
       "summary": "Here's our preview for the clash of Borussia Dortmund and FC Augsburg – with team news and predicted lineups included.",
-      "url": "https://bulinews.com/borussia-dortmund-augsburg-preview-injury-hit-hosts-face-tricky-test?bn_feed_preview=1796918400.d90c5cec258c626e3940aebec38ff286a6a169a5592f71fa7cfab88aa1dcc790",
+      "url": "https://bulinews.com/borussia-dortmund-augsburg-preview-injury-hit-hosts-face-tricky-test",
       "published": "2026-12-10T16:00:00+00:00",
       "source_id": "bulinews_bvb",
       "source_name": "Bulinews Dortmund",
@@ -49354,10 +49337,10 @@
       "image": "https://bulinews.com/i/1280/22902.jpg"
     },
     {
-      "id": "29ed0c0b97d72030",
+      "id": "5f2438af1df46573",
       "title": "Baum tight-lipped on squad health as Augsburg prepare for Dortmund trip",
       "summary": "The FCA head coach said they will make a late decision regarding some players battling colds and injuries in a bid to be fit to face Dortmund.",
-      "url": "https://bulinews.com/baum-tight-lipped-squad-health-augsburg-prepare-dortmund-trip?bn_feed_preview=1796915760.1a4c3c5e74250cf8cf671ce92e541f22c1a1c923af208ecbeeab24aaf2ac994a",
+      "url": "https://bulinews.com/baum-tight-lipped-squad-health-augsburg-prepare-dortmund-trip",
       "published": "2026-12-10T15:16:00+00:00",
       "source_id": "bulinews_bvb",
       "source_name": "Bulinews Dortmund",
@@ -57924,11 +57907,11 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc35/live/70a39660-0ce1-11f1-9972-d3f265c101c6.jpg"
     },
     {
-      "id": "3064814f1ebfa71a",
-      "title": "Vertragsverlängerung steht an: Anton steigt in Riege der BVB-Topverdiener auf",
-      "summary": "Der BVB bindet Waldemar Anton langfristig, der Vertrag dürfte bald unterschrieben werden. Das Gehalt des Abwehrspielers erhöht sich deutlich.",
-      "url": "https://www.waz.de/sport/borussia-dortmund/article413966474/vertragsverlaengerung-steht-an-anton-steigt-in-riege-der-bvb-topverdiener-auf.html",
-      "published": "2026-12-17T08:41:27+00:00",
+      "id": "fa1ef799368010e7",
+      "title": "Das steckt hinter den Wachstumsplänen von BVB-Boss Carsten Cramer",
+      "summary": "Mehr Erlöse, mehr Wachstum – und ein größeres Stadion? Der BVB hat ehrgeizige Pläne. In einer neuen Folge von „Echte Tiefe“ erklären wir die Hintergründe.",
+      "url": "https://www.waz.de/sport/borussia-dortmund/article413977628/das-steckt-hinter-den-wachstumsplaenen-von-bvb-boss-carsten-cramer.html",
+      "published": "2026-12-17T16:49:29+00:00",
       "source_id": "waz_sport",
       "source_name": "WAZ Sport",
       "tier": 2,
@@ -57936,7 +57919,7 @@
       "host": "www.waz.de",
       "lang": "de",
       "kind": "rss",
-      "image": "https://img.sparknews.funkemedien.de/413283563/413283563_1790666979_v16_9_600.jpeg"
+      "image": "https://img.sparknews.funkemedien.de/413977754/413977754_1797526369_v16_9_600.jpeg"
     },
     {
       "id": "b0fd16f58cc96dea",
@@ -57954,11 +57937,11 @@
       "image": "https://img.sparknews.funkemedien.de/413971967/413971967_1797504277_v16_9_600.jpeg"
     },
     {
-      "id": "d9281b870099d69f",
-      "title": "BVB-Trikot im Retro-Stil geleakt: Sieht so das Bundesliga-Heimtrikot 2027/28 aus?",
-      "summary": "Im Netz kursiert ein Bild, das das BVB-Heimtrikot der kommenden Bundesligasaison zeigen soll. Es weckt Erinnerungen an vergangene Zeiten.",
-      "url": "https://www.waz.de/sport/borussia-dortmund/article413971299/bvb-trikot-im-retro-stil-geleakt-sieht-so-das-bundesliga-heimtrikot-202728-aus.html",
-      "published": "2026-12-17T11:15:29+00:00",
+      "id": "61d5e6044ca08ddd",
+      "title": "Ex-BVB-Star begeistert Hunderttausende: Wie Haller in Japan zum TikTok-Star wurde",
+      "summary": "Bei Borussia Dortmund blieb er vor allem mit einem verschossenen Elfmeter im Gedächtnis. Jetzt ist er Social-Media-Star in Japan.",
+      "url": "https://www.waz.de/sport/borussia-dortmund/article413966943/ex-bvb-star-begeistert-hunderttausende-wie-haller-in-japan-zum-tiktok-star-wurde.html",
+      "published": "2026-12-17T15:54:00+00:00",
       "source_id": "waz_sport",
       "source_name": "WAZ Sport",
       "tier": 2,
@@ -57966,7 +57949,37 @@
       "host": "www.waz.de",
       "lang": "de",
       "kind": "rss",
-      "image": "https://img.sparknews.funkemedien.de/413972207/413972207_1797508467_v16_9_600.jpeg"
+      "image": "https://img.sparknews.funkemedien.de/413977223/413977223_1797522755_v16_9_600.jpeg"
+    },
+    {
+      "id": "1f5133ed49bfb721",
+      "title": "Demichelis unter Druck: RB Leipzigs riskanter Offensivkurs wird zum Problem",
+      "summary": "RB Leipzig liefert Spektakel – doch die Defensive stolpert. Nach zwei Pleiten muss Trainer Demichelis sein Team gegen den BVB stabilisieren.",
+      "url": "https://www.waz.de/sport/article413976273/demichelis-unter-druck-rb-leipzigs-riskanter-offensivkurs-wird-zum-problem.html",
+      "published": "2026-12-17T15:16:01+00:00",
+      "source_id": "waz_sport",
+      "source_name": "WAZ Sport",
+      "tier": 2,
+      "credibility": 7,
+      "host": "www.waz.de",
+      "lang": "de",
+      "kind": "rss",
+      "image": "https://img.sparknews.funkemedien.de/413976432/413976432_1797519874_v16_9_600.jpeg"
+    },
+    {
+      "id": "07a698031e6495c4",
+      "title": "„Extrem schade“: Jobe Bellingham und der Kampf gegen einen kuriosen BVB-Fluch",
+      "summary": "Jobe Bellingham haftet der Torfluch an. In dieser Saison hat die Flaute des fleißigen BVB-Arbeiters eine kuriose Note bekommen.",
+      "url": "https://www.waz.de/sport/borussia-dortmund/article413971766/extrem-schade-jobe-bellingham-und-der-kampf-gegen-einen-kuriosen-bvb-fluch.html",
+      "published": "2026-12-17T14:50:00+00:00",
+      "source_id": "waz_sport",
+      "source_name": "WAZ Sport",
+      "tier": 2,
+      "credibility": 7,
+      "host": "www.waz.de",
+      "lang": "de",
+      "kind": "rss",
+      "image": "https://img.sparknews.funkemedien.de/413975772/413975772_1797517403_v16_9_600.jpeg"
     },
     {
       "id": "18359d518303b864",
@@ -57984,11 +57997,11 @@
       "image": "https://img.sparknews.funkemedien.de/413855766/413855766_1796380386_v16_9_600.jpeg"
     },
     {
-      "id": "a4f60e559beb9743",
-      "title": "Ex-BVB-Stürmer Sebastien Haller macht in Japan plötzlich ganz anders Karriere",
-      "summary": "Sebastien Haller hat in Japan sein sportliches Glück gefunden. Der ehemalige BVB-Stürmer begeistert inzwischen aber auch abseits des Rasens.",
-      "url": "https://www.waz.de/sport/borussia-dortmund/article413966943/ex-bvb-stuermer-sebastien-haller-macht-in-japan-ploetzlich-ganz-anders-karriere.html",
-      "published": "2026-12-16T16:48:19+00:00",
+      "id": "d9281b870099d69f",
+      "title": "BVB-Trikot im Retro-Stil geleakt: Sieht so das Bundesliga-Heimtrikot 2027/28 aus?",
+      "summary": "Im Netz kursiert ein Bild, das das BVB-Heimtrikot der kommenden Bundesligasaison zeigen soll. Es weckt Erinnerungen an vergangene Zeiten.",
+      "url": "https://www.waz.de/sport/borussia-dortmund/article413971299/bvb-trikot-im-retro-stil-geleakt-sieht-so-das-bundesliga-heimtrikot-202728-aus.html",
+      "published": "2026-12-17T11:15:29+00:00",
       "source_id": "waz_sport",
       "source_name": "WAZ Sport",
       "tier": 2,
@@ -57996,7 +58009,7 @@
       "host": "www.waz.de",
       "lang": "de",
       "kind": "rss",
-      "image": "https://img.sparknews.funkemedien.de/413967350/413967350_1797495433_v16_9_600.jpeg"
+      "image": "https://img.sparknews.funkemedien.de/413972207/413972207_1797508467_v16_9_600.jpeg"
     },
     {
       "id": "93b7a0dcfceb576f",
@@ -58027,6 +58040,21 @@
       "lang": "de",
       "kind": "rss",
       "image": "https://img.sparknews.funkemedien.de/413914896/413914896_1796917611_v16_9_600.jpeg"
+    },
+    {
+      "id": "3064814f1ebfa71a",
+      "title": "Vertragsverlängerung steht an: Anton steigt in Riege der BVB-Topverdiener auf",
+      "summary": "Der BVB bindet Waldemar Anton langfristig, der Vertrag dürfte bald unterschrieben werden. Das Gehalt des Abwehrspielers erhöht sich deutlich.",
+      "url": "https://www.waz.de/sport/borussia-dortmund/article413966474/vertragsverlaengerung-steht-an-anton-steigt-in-riege-der-bvb-topverdiener-auf.html",
+      "published": "2026-12-17T08:41:27+00:00",
+      "source_id": "waz_sport",
+      "source_name": "WAZ Sport",
+      "tier": 2,
+      "credibility": 7,
+      "host": "www.waz.de",
+      "lang": "de",
+      "kind": "rss",
+      "image": "https://img.sparknews.funkemedien.de/413283563/413283563_1790666979_v16_9_600.jpeg"
     },
     {
       "id": "068466b1e98a6e4b",
@@ -58557,6 +58585,20 @@
       "summary": "Anton-Deal fix: Dieses Gehalt streicht der Abwehrstar künftig ein &nbsp;&nbsp; 90min.de",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZnhSNlc0RVBrSVJLZFVpMnM5djE0d3BGWTlrM0YteVF6Ykd0ZDhKVkZIRFplbkJqNUVJWjJ6WDBnNXExV0tTbW4tck9kMzI2Y0I1WWttckdpQ3RBNWV1NGlyeU0wRDNtWnRXQl96aThQZE1qTm5udkk3R1VINmRoS2k3blRHUkVXVkcxLTV3?oc=5",
       "published": "2026-12-16T11:50:41+00:00",
+      "source_id": "gnews_plettenberg",
+      "source_name": "Insider-Radar Plettenberg",
+      "tier": 1,
+      "credibility": 7,
+      "host": "news.google.com",
+      "lang": "de",
+      "kind": "rss"
+    },
+    {
+      "id": "536e3089f602f4c0",
+      "title": "Angelos Charisteas im Interview mit Sky Sport über Bayern, BVB, Schalke, Werder Bremen - Sky.de",
+      "summary": "Angelos Charisteas im Interview mit Sky Sport über Bayern, BVB, Schalke, Werder Bremen &nbsp;&nbsp; Sky.de",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbG1HZzNfUzdfYmhSaVpsdE5TRVhJeG8xWGFVNUJMRE9GZWhnaDRKOU03RjNhTHlUd0Myc1RaN1ZlQXF1Qi15cnBHaW9WRTN5SndPdFRZM2c1amtwcG9KOWFkVU1ER29kekhwS0laRWw4SEhPeUFFQ01ubnBZMmIxNk1xdV92Q2s0SUF0ZGdDMW4xaFZnMnBJbkpxYnBnUlY3NW02RzJtV2FwclpWcEk5Q0NvYWFwOERpUWJMbV9lUVBiQnZpbUYyUDNJS1N4ZXNUNUNZ?oc=5",
+      "published": "2026-12-17T15:39:00+00:00",
       "source_id": "gnews_plettenberg",
       "source_name": "Insider-Radar Plettenberg",
       "tier": 1,
