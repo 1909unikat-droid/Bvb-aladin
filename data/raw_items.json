@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-19T23:10:35.798771+00:00",
-  "duration_s": 58.71,
+  "fetched_at": "2026-12-20T01:48:12.280648+00:00",
+  "duration_s": 63.03,
   "sources_ok": 39,
   "sources_fail": 2,
   "stale_sources": [
@@ -13,16 +13,30 @@
       "id": "reddit_soccer_bvb",
       "newest_item": "2026-11-10T14:20:25+00:00",
       "days_silent": 39,
-      "fail_runs": 387
+      "fail_runs": 388
     },
     {
       "id": "reddit_bvb",
       "newest_item": "2026-11-17T10:27:46+00:00",
       "days_silent": 32,
-      "fail_runs": 339
+      "fail_runs": 340
     }
   ],
   "items": [
+    {
+      "id": "081178554b9b8bc1",
+      "title": "Kovac aufgebracht: \"Mir kann keiner sagen, es scheint\"",
+      "summary": "Nach der Niederlage gegen RB Leipzig spricht BVB-Trainer Niko Kovac über die Entscheidungen des Schiedsrichters und die Leistung seiner Mannschaft.",
+      "url": "https://www.kicker.de/kovac-aufgebracht-mir-kann-keiner-sagen-es-scheint-1282719/video#omrss",
+      "published": "2026-12-19T23:15:25+00:00",
+      "source_id": "kicker_bvb",
+      "source_name": "kicker BVB",
+      "tier": 2,
+      "credibility": 8,
+      "host": "www.kicker.de",
+      "lang": "de",
+      "kind": "rss"
+    },
     {
       "id": "71d2ff616abbedcc",
       "title": "Kovac hadert mit nicht gegebenem Elfmeter - Referee Schröder widerspricht",
@@ -276,13 +290,13 @@
       "kind": "rss"
     },
     {
-      "id": "b294627d3facff10",
-      "title": "Das Prinzip Ketchup-Flasche: Dortmunds neue \"starke Waffe\"",
-      "summary": "Gegen den FC Augsburg konnte Borussia Dortmund vier Standard-Tore in einer Halbzeit erzielen. Eine Waffe, die für den BVB noch sehr wichtig werden kann. kicker-Reporter Patrick Kleinmann berichtet aus Dortmund.",
-      "url": "https://www.kicker.de/das-prinzip-ketchup-flasche-dortmunds-neue-starke-waffe-1280494/video#omrss",
-      "published": "2026-12-12T18:22:06+00:00",
-      "source_id": "kicker_bvb",
-      "source_name": "kicker BVB",
+      "id": "081178554b9b8bc1",
+      "title": "Kovac aufgebracht: \"Mir kann keiner sagen, es scheint\"",
+      "summary": "Nach der Niederlage gegen RB Leipzig spricht BVB-Trainer Niko Kovac über die Entscheidungen des Schiedsrichters und die Leistung seiner Mannschaft.",
+      "url": "https://www.kicker.de/kovac-aufgebracht-mir-kann-keiner-sagen-es-scheint-1282719/video#omrss",
+      "published": "2026-12-19T23:15:25+00:00",
+      "source_id": "kicker_bundesliga",
+      "source_name": "kicker Bundesliga",
       "tier": 2,
       "credibility": 8,
       "host": "www.kicker.de",
@@ -436,6 +450,36 @@
       "image": "https://www.ruhr24.de/assets/images/45/297/45297068-ex-bvb-trainer-juergen-klopp-ist-jetzt-bundestrainer-2ooFgkyEd789.jpg"
     },
     {
+      "id": "611e030f392100f1",
+      "title": "BVB verliert in Leipzig mehr als die Tabellenführung: Dieses 0:2 wird nachhallen",
+      "summary": "Borussia Dortmund erlebt beim 0:2 in Leipzig ein böses Erwachen und verliert mehr als die Tabellenführung. Dieser Auftritt wird nachhallen.",
+      "url": "https://www.ruhrnachrichten.de/bvb/bvb-verliert-gegen-leipzig-0-2-tabellenfuehrung-und-mehr-w1290241-2002344248/",
+      "published": "2026-12-20T00:21:48+00:00",
+      "source_id": "rn_bvb",
+      "source_name": "Ruhr Nachrichten BVB",
+      "tier": 2,
+      "credibility": 8,
+      "host": "www.ruhrnachrichten.de",
+      "lang": "de",
+      "kind": "rss",
+      "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/12/20/00/630_0900_7317991_-320x160.jpg"
+    },
+    {
+      "id": "34028d3a7a08d681",
+      "title": "Anton und Ryerson sehen Rot: Schiedsrichter Schröder erklärt strittige BVB-Entscheidungen",
+      "summary": "Zwei BVB-Platzverweise, ein verweigerter Elfmeter. Dortmund hadert in Leipzig mit den Entscheidungen von Robert Schröder. Der Schiedsrichter wird deutlich.",
+      "url": "https://www.ruhrnachrichten.de/bvb/bvb-platzverweise-anton-ryerson-schiedsrichter-schroeder-entscheidungen-leipzig-w1290233-2002344237/",
+      "published": "2026-12-19T23:51:00+00:00",
+      "source_id": "rn_bvb",
+      "source_name": "Ruhr Nachrichten BVB",
+      "tier": 2,
+      "credibility": 8,
+      "host": "www.ruhrnachrichten.de",
+      "lang": "de",
+      "kind": "rss",
+      "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/12/19/23/630_0900_7317976_-320x160.jpg"
+    },
+    {
       "id": "29827dfda06b65b5",
       "title": "BVB lässt sich von Leipzig vorführen: Dortmund geht mit unangenehmen Denkaufgaben in die Pause",
       "summary": "Borussia Dortmund lässt sich von Leipzig vorführen und verliert die Tabellenführung. Der BVB geht mit unangenehmen Denkaufgaben in die Winterpause.",
@@ -584,36 +628,6 @@
       "lang": "de",
       "kind": "rss",
       "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/12/18/11/630_0900_7311353_-320x160.jpg"
-    },
-    {
-      "id": "04a1d2c539d58e7e",
-      "title": "Waldemar Anton verlängert beim BVB: „Er hat Dortmund ins Herz geschlossen“",
-      "summary": "Waldemar Anton verlängert seinen BVB-Vertrag. Der 30-Jährige hat sich zum Führungsspieler entwickelt - das macht sich jetzt auch finanziell bemerkbar.",
-      "url": "https://www.ruhrnachrichten.de/bvb/borussia-dortmund-waldemar-anton-verlaengert-bvb-vertrag-fuehrungsspieler-w1288644-2002342390/",
-      "published": "2026-12-18T10:06:09+00:00",
-      "source_id": "rn_bvb",
-      "source_name": "Ruhr Nachrichten BVB",
-      "tier": 2,
-      "credibility": 8,
-      "host": "www.ruhrnachrichten.de",
-      "lang": "de",
-      "kind": "rss",
-      "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/12/18/10/630_0900_7309617_-320x160.jpg"
-    },
-    {
-      "id": "3aabaa8efbd1f121",
-      "title": "BVB-Pläne für Sporthalle an Strobelallee nehmen Konturen an: Watzke verspricht „neue Heimat“",
-      "summary": "Pläne für die neue BVB-Sporthalle an der Strobelallee nehmen Konturen an. Gespräche mit Stadt und Politik sind fortgeschritten. Eine Sache könnte zum Problem werden.",
-      "url": "https://www.ruhrnachrichten.de/bvb/bvb-neue-sporthalle-strobelallee-watzke-handball-tischtennis-integrationssport-w1288470-2002341901/",
-      "published": "2026-12-18T09:47:00+00:00",
-      "source_id": "rn_bvb",
-      "source_name": "Ruhr Nachrichten BVB",
-      "tier": 2,
-      "credibility": 8,
-      "host": "www.ruhrnachrichten.de",
-      "lang": "de",
-      "kind": "rss",
-      "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/12/17/16/630_0900_7308778_-320x160.jpg"
     },
     {
       "id": "01f2407b0c3d1dbd",
@@ -58862,20 +58876,6 @@
       "summary": "Ablöse als großes Hindernis: Der BVB und Philadelphia liegen im Poker um Malik Jakupovic weit auseinander &nbsp;&nbsp; Tribuna.com",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWnY1ekV6RjRXOVBwajVTRjJ2Vk5rcEhseFBlQlhYZ3V3Qjc2azdIb21lTlJiSFdFal8wc3ZCTGROTE5VdWdRUjkweVZHSkRDX1NKY0FyLWhTNTRRc2F2ZUdZZktWOWhaSFVQcVdpNnRacFBqYUxKNHowamxzTTJSOFZ6dFdaVUd1RFNaSnZQNkFfYjBOak5XQ3NUUzhOc0FXWUhhMWZXUTNQRWRFVzNWNjZEYW84elpYajMwN09pa19sTEoxa2dB0gHMAUFVX3lxTE9Na2V0MTFHTE5VdXBkeGVnbTUteWZhU2hZR1JHVi1YaGZqaF9yb2pLNjV6TmhNSk1tWTlNTE0zSWRUeHU4c0N4NGFEaE1lT3pOcHd3My04WFViYzVoV1hGRjFtVlJoTms3UzRiengwVERBelRGZWpzczhaWnZNNDdVTC1PRGNWWnlLSDJVSE45c2RGM0x3dVEwUGJoS3FHSUNUWnVKbC1GaWFoM2ZnZklZbWp1NERrMjRiTmFNY0lTZXc2ejhUX1NjcDFMQw?oc=5",
       "published": "2026-12-17T18:01:38+00:00",
-      "source_id": "gnews_romano",
-      "source_name": "Insider-Radar Romano",
-      "tier": 1,
-      "credibility": 7,
-      "host": "news.google.com",
-      "lang": "de",
-      "kind": "rss"
-    },
-    {
-      "id": "b600d3e9aed96952",
-      "title": "Umstellung bremst Sommer-Neuzugang aus: So erklärt Niko Kovac das Karetsas-Problem - Tribuna.com",
-      "summary": "Umstellung bremst Sommer-Neuzugang aus: So erklärt Niko Kovac das Karetsas-Problem &nbsp;&nbsp; Tribuna.com",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOak1maDFDaGZEOXZsQkhQdk90bjBGTVg1QUxwaWtrV0JOWHFoa1JhT25VVlI4ZHBtaHNzMXFEQVMxc0lSUy1fZGJNV0N6c2M3Y1JSMkFydnRtUE5ENlp6SEtOZTZKRnJZOEVkWHoxeW0tbXZlc0p1SkVqUlZwYnl3Y1kyc0lmaWlsREVjZ1VydjlfdGpzSFlZckZ3M0d5Snhja09ENzh3Vlk4M2p3dnhDcWp2d1FTRXJ4cnh3bnh0VmlTeGZ5d0YyNHBEM0NIZ2xQZDhoUGdXVnFOUThuNnQxRzNzQ25qcTMta3VldUJ2Yk1fQmVyVDBkeUlDazJvV2Y20gHAAUFVX3lxTFBoYllQRDJqVjQ2QVd6dGJBWWdpX3pmNVl5R0cxNW4zcGVVYXpOTjFmem9wUnEzSXJkU2t2U0hqRW5KdlpvNEE5N0VQNXk4a01JcjZESkhPdl9DTEk5ZjdLMmpIdFRDNm8tVjgxM1F0QmdkRDBzalpWREtaQzYxbXhROFNDMjRTcEQzQkxpOERndENVNzBhLVh3Um9qaE1aZzRUM1VrdlRobl9qUDNsSEFfX0VFcG5oOW1hR2FENl9ZUg?oc=5",
-      "published": "2026-12-19T09:50:04+00:00",
       "source_id": "gnews_romano",
       "source_name": "Insider-Radar Romano",
       "tier": 1,
