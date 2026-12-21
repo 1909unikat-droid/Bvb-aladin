@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T10:56:59.943526+00:00",
+  "updated_at": "2026-12-21T11:28:19.042340+00:00",
   "items": [
     {
       "id": "c3aec1cdfd140f8c",
@@ -11,7 +11,7 @@
       "source_id": "pod_auffesuerd",
       "tier": 1,
       "kind": "podcast",
-      "score": 7.17,
+      "score": 7.13,
       "category": "matchday",
       "confirmations": [
         {
@@ -24,7 +24,7 @@
       "components": {
         "credibility": 0.9,
         "confirmation": 0.25,
-        "recency": 0.996,
+        "recency": 0.976,
         "specificity": 0.4,
         "relevance": 1.0
       },
@@ -40,7 +40,7 @@
       "source_id": "kicker_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 7.15,
+      "score": 7.11,
       "category": "other",
       "confirmations": [
         {
@@ -58,7 +58,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.5,
-        "recency": 0.95,
+        "recency": 0.931,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -74,7 +74,7 @@
       "source_id": "bsky_kicker",
       "tier": 2,
       "kind": "rss",
-      "score": 6.53,
+      "score": 6.5,
       "category": "other",
       "confirmations": [
         {
@@ -87,10 +87,68 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.955,
+        "recency": 0.936,
         "specificity": 0.2,
         "relevance": 1.0
       }
+    },
+    {
+      "id": "f51f3dad9c97c823",
+      "title": "Ryerson droht längere Sperre: Schiedsrichter Schröder erklärt strittige BVB-Entscheidungen",
+      "summary": "Der BVB hadert beim 0:2 in Leipzig mit den Entscheidungen von Robert Schröder. Der Schiedsrichter wird anschließend deutlich, Ryerson droht eine längere Sperre.",
+      "url": "https://www.ruhrnachrichten.de/bvb/bvb-platzverweise-anton-ryerson-schiedsrichter-schroeder-entscheidungen-leipzig-w1290233-2002344237/",
+      "published": "2026-12-21T11:26:00+00:00",
+      "source": "Ruhr Nachrichten BVB",
+      "source_id": "rn_bvb",
+      "tier": 2,
+      "kind": "rss",
+      "score": 6.29,
+      "category": "other",
+      "confirmations": [
+        {
+          "source": "Ruhr Nachrichten BVB",
+          "url": "https://www.ruhrnachrichten.de/bvb/bvb-platzverweise-anton-ryerson-schiedsrichter-schroeder-entscheidungen-leipzig-w1290233-2002344237/",
+          "tier": 2
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.8,
+        "confirmation": 0.25,
+        "recency": 0.999,
+        "specificity": 0.2,
+        "relevance": 0.667
+      },
+      "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/12/20/11/630_0900_7319320_-320x160.jpg"
+    },
+    {
+      "id": "5036ccbe7c67b7e0",
+      "title": "Echtes Problem im Titelkampf: Was dem BVB in der Bundesliga viel zu selten gelingt",
+      "summary": "Borussia Dortmund verabschiedet sich mit einem Dämpfer in die Winterpause. Was der BVB im neuen Jahr dringend besser machen muss.",
+      "url": "https://www.waz.de/sport/borussia-dortmund/article413994960/echtes-problem-im-titelkampf-was-dem-bvb-in-der-bundesliga-viel-zu-selten-gelingt.html",
+      "published": "2026-12-21T11:20:00+00:00",
+      "source": "WAZ Sport",
+      "source_id": "waz_sport",
+      "tier": 2,
+      "kind": "rss",
+      "score": 6.26,
+      "category": "other",
+      "confirmations": [
+        {
+          "source": "WAZ Sport",
+          "url": "https://www.waz.de/sport/borussia-dortmund/article413994960/echtes-problem-im-titelkampf-was-dem-bvb-in-der-bundesliga-viel-zu-selten-gelingt.html",
+          "tier": 2
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.7,
+        "confirmation": 0.25,
+        "recency": 0.995,
+        "specificity": 0.2,
+        "relevance": 1.0
+      },
+      "image": "https://img.sparknews.funkemedien.de/414004055/414004055_1797852095_v16_9_600.jpeg"
     },
     {
       "id": "87678c62242abd7c",
@@ -102,7 +160,7 @@
       "source_id": "waz_sport",
       "tier": 2,
       "kind": "rss",
-      "score": 6.19,
+      "score": 6.15,
       "category": "other",
       "confirmations": [
         {
@@ -115,7 +173,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.958,
+        "recency": 0.939,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -131,7 +189,7 @@
       "source_id": "pod_bvb_kompakt",
       "tier": 2,
       "kind": "podcast",
-      "score": 6.16,
+      "score": 6.12,
       "category": "other",
       "confirmations": [
         {
@@ -144,7 +202,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.765,
+        "recency": 0.75,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -160,7 +218,7 @@
       "source_id": "yt_bvb_official",
       "tier": 3,
       "kind": "youtube",
-      "score": 5.95,
+      "score": 5.94,
       "category": "other",
       "confirmations": [
         {
@@ -173,7 +231,7 @@
       "components": {
         "credibility": 0.9,
         "confirmation": 0.25,
-        "recency": 0.239,
+        "recency": 0.234,
         "specificity": 0.7,
         "relevance": 1.0
       },
@@ -189,7 +247,7 @@
       "source_id": "ruhr24_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 5.93,
+      "score": 5.89,
       "category": "other",
       "confirmations": [
         {
@@ -202,7 +260,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.995,
+        "recency": 0.976,
         "specificity": 0.2,
         "relevance": 0.667
       },
@@ -218,7 +276,7 @@
       "source_id": "waz_sport",
       "tier": 2,
       "kind": "rss",
-      "score": 5.93,
+      "score": 5.89,
       "category": "other",
       "confirmations": [
         {
@@ -231,7 +289,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.996,
+        "recency": 0.976,
         "specificity": 0.2,
         "relevance": 0.667
       },
@@ -247,7 +305,7 @@
       "source_id": "sportschau_bl",
       "tier": 2,
       "kind": "rss",
-      "score": 5.89,
+      "score": 5.86,
       "category": "matchday",
       "confirmations": [
         {
@@ -260,7 +318,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.631,
+        "recency": 0.619,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -276,7 +334,7 @@
       "source_id": "sportschau_bl",
       "tier": 2,
       "kind": "rss",
-      "score": 5.89,
+      "score": 5.86,
       "category": "other",
       "confirmations": [
         {
@@ -289,7 +347,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.632,
+        "recency": 0.619,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -305,7 +363,7 @@
       "source_id": "fussballtransfers",
       "tier": 2,
       "kind": "rss",
-      "score": 5.84,
+      "score": 5.82,
       "category": "other",
       "confirmations": [
         {
@@ -318,7 +376,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.533,
+        "recency": 0.523,
         "specificity": 0.7,
         "relevance": 1.0
       },
@@ -334,7 +392,7 @@
       "source_id": "yt_bvb_official",
       "tier": 3,
       "kind": "youtube",
-      "score": 5.61,
+      "score": 5.6,
       "category": "other",
       "confirmations": [
         {
@@ -347,40 +405,11 @@
       "components": {
         "credibility": 0.9,
         "confirmation": 0.25,
-        "recency": 0.066,
+        "recency": 0.065,
         "specificity": 0.7,
         "relevance": 1.0
       },
       "image": "https://i.ytimg.com/vi/i37i-q4PLho/hqdefault.jpg"
-    },
-    {
-      "id": "a9ed9d8300644b66",
-      "title": "Julian Ryerson seit Wochen außer Form: BVB-Außenspieler erlebt heftigen Absturz",
-      "summary": "BVB-Außenspieler Julian Ryerson präsentiert sich seit Wochen außer Form. Nach einer herausragenden Saison 25/26 erlebt der Norweger einen heftigen Absturz.",
-      "url": "https://www.ruhrnachrichten.de/bvb/borussia-dortmund-julian-ryerson-in-formkrise-bvb-aussenspieler-erlebt-absturz-w1290498-2002345445/",
-      "published": "2026-12-20T23:22:18+00:00",
-      "source": "Ruhr Nachrichten BVB",
-      "source_id": "rn_bvb",
-      "tier": 2,
-      "kind": "rss",
-      "score": 5.57,
-      "category": "other",
-      "confirmations": [
-        {
-          "source": "Ruhr Nachrichten BVB",
-          "url": "https://www.ruhrnachrichten.de/bvb/borussia-dortmund-julian-ryerson-in-formkrise-bvb-aussenspieler-erlebt-absturz-w1290498-2002345445/",
-          "tier": 2
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.8,
-        "confirmation": 0.25,
-        "recency": 0.64,
-        "specificity": 0.2,
-        "relevance": 0.667
-      },
-      "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/12/20/23/630_0900_7321926_-320x160.jpg"
     },
     {
       "id": "56d3c3bab81c5107",
@@ -392,7 +421,7 @@
       "source_id": "yt_bvb_official",
       "tier": 3,
       "kind": "youtube",
-      "score": 5.57,
+      "score": 5.56,
       "category": "other",
       "confirmations": [
         {
@@ -405,11 +434,40 @@
       "components": {
         "credibility": 0.9,
         "confirmation": 0.25,
-        "recency": 0.146,
+        "recency": 0.143,
         "specificity": 0.5,
         "relevance": 1.0
       },
       "image": "https://i.ytimg.com/vi/h41HFTjpFUM/hqdefault.jpg"
+    },
+    {
+      "id": "a9ed9d8300644b66",
+      "title": "Julian Ryerson seit Wochen außer Form: BVB-Außenspieler erlebt heftigen Absturz",
+      "summary": "BVB-Außenspieler Julian Ryerson präsentiert sich seit Wochen außer Form. Nach einer herausragenden Saison 25/26 erlebt der Norweger einen heftigen Absturz.",
+      "url": "https://www.ruhrnachrichten.de/bvb/borussia-dortmund-julian-ryerson-in-formkrise-bvb-aussenspieler-erlebt-absturz-w1290498-2002345445/",
+      "published": "2026-12-20T23:22:18+00:00",
+      "source": "Ruhr Nachrichten BVB",
+      "source_id": "rn_bvb",
+      "tier": 2,
+      "kind": "rss",
+      "score": 5.55,
+      "category": "other",
+      "confirmations": [
+        {
+          "source": "Ruhr Nachrichten BVB",
+          "url": "https://www.ruhrnachrichten.de/bvb/borussia-dortmund-julian-ryerson-in-formkrise-bvb-aussenspieler-erlebt-absturz-w1290498-2002345445/",
+          "tier": 2
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.8,
+        "confirmation": 0.25,
+        "recency": 0.628,
+        "specificity": 0.2,
+        "relevance": 0.667
+      },
+      "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/12/20/23/630_0900_7321926_-320x160.jpg"
     },
     {
       "id": "fa2f5933db23f910",
@@ -421,7 +479,7 @@
       "source_id": "waz_sport",
       "tier": 2,
       "kind": "rss",
-      "score": 5.57,
+      "score": 5.53,
       "category": "matchday",
       "confirmations": [
         {
@@ -434,7 +492,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.983,
+        "recency": 0.963,
         "specificity": 0.2,
         "relevance": 0.333
       },
@@ -450,7 +508,7 @@
       "source_id": "bvbbuzz",
       "tier": 4,
       "kind": "rss",
-      "score": 5.45,
+      "score": 5.42,
       "category": "other",
       "confirmations": [
         {
@@ -463,7 +521,7 @@
       "components": {
         "credibility": 0.5,
         "confirmation": 0.25,
-        "recency": 0.837,
+        "recency": 0.821,
         "specificity": 0.4,
         "relevance": 1.0
       },
@@ -479,7 +537,7 @@
       "source_id": "ruhr24_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 5.4,
+      "score": 5.38,
       "category": "official",
       "confirmations": [
         {
@@ -492,7 +550,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.565,
+        "recency": 0.554,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -508,7 +566,7 @@
       "source_id": "rn_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 5.39,
+      "score": 5.38,
       "category": "matchday",
       "confirmations": [
         {
@@ -521,7 +579,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.384,
+        "recency": 0.376,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -537,7 +595,7 @@
       "source_id": "kicker_bundesliga",
       "tier": 2,
       "kind": "rss",
-      "score": 5.38,
+      "score": 5.36,
       "category": "matchday",
       "confirmations": [
         {
@@ -550,7 +608,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.611,
+        "recency": 0.599,
         "specificity": 0.4,
         "relevance": 0.333
       }
@@ -565,7 +623,7 @@
       "source_id": "ruhr24_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 5.35,
+      "score": 5.32,
       "category": "injury",
       "confirmations": [
         {
@@ -578,7 +636,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.873,
+        "recency": 0.856,
         "specificity": 0.2,
         "relevance": 0.333
       },
@@ -607,7 +665,7 @@
       "components": {
         "credibility": 0.9,
         "confirmation": 0.25,
-        "recency": 0.062,
+        "recency": 0.06,
         "specificity": 0.4,
         "relevance": 1.0
       },
@@ -623,7 +681,7 @@
       "source_id": "waz_sport",
       "tier": 2,
       "kind": "rss",
-      "score": 5.28,
+      "score": 5.26,
       "category": "transfers",
       "confirmations": [
         {
@@ -636,7 +694,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.504,
+        "recency": 0.494,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -652,7 +710,7 @@
       "source_id": "bsky_kicker",
       "tier": 2,
       "kind": "rss",
-      "score": 5.27,
+      "score": 5.26,
       "category": "matchday",
       "confirmations": [
         {
@@ -665,7 +723,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.221,
+        "recency": 0.216,
         "specificity": 0.4,
         "relevance": 1.0
       }
@@ -714,7 +772,7 @@
       "source_id": "waz_sport",
       "tier": 2,
       "kind": "rss",
-      "score": 5.23,
+      "score": 5.22,
       "category": "matchday",
       "confirmations": [
         {
@@ -727,7 +785,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.48,
+        "recency": 0.47,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -756,7 +814,7 @@
       "components": {
         "credibility": 0.9,
         "confirmation": 0.25,
-        "recency": 0.012,
+        "recency": 0.011,
         "specificity": 0.4,
         "relevance": 1.0
       },
@@ -772,7 +830,7 @@
       "source_id": "bvbbuzz",
       "tier": 4,
       "kind": "rss",
-      "score": 5.2,
+      "score": 5.17,
       "category": "other",
       "confirmations": [
         {
@@ -785,7 +843,7 @@
       "components": {
         "credibility": 0.5,
         "confirmation": 0.25,
-        "recency": 0.814,
+        "recency": 0.798,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -801,7 +859,7 @@
       "source_id": "rn_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 5.18,
+      "score": 5.16,
       "category": "other",
       "confirmations": [
         {
@@ -814,7 +872,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.444,
+        "recency": 0.435,
         "specificity": 0.2,
         "relevance": 0.667
       },
@@ -830,7 +888,7 @@
       "source_id": "fussballtransfers",
       "tier": 2,
       "kind": "rss",
-      "score": 5.17,
+      "score": 5.15,
       "category": "other",
       "confirmations": [
         {
@@ -843,7 +901,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.445,
+        "recency": 0.437,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -859,7 +917,7 @@
       "source_id": "gnews_romano",
       "tier": 1,
       "kind": "rss",
-      "score": 5.17,
+      "score": 5.15,
       "category": "transfers",
       "confirmations": [
         {
@@ -872,7 +930,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.532,
+        "recency": 0.521,
         "specificity": 0.7,
         "relevance": 0.333
       }
@@ -887,7 +945,7 @@
       "source_id": "rn_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 5.15,
+      "score": 5.14,
       "category": "other",
       "confirmations": [
         {
@@ -900,7 +958,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.264,
+        "recency": 0.259,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -916,7 +974,7 @@
       "source_id": "kicker_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 5.14,
+      "score": 5.13,
       "category": "other",
       "confirmations": [
         {
@@ -929,7 +987,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.156,
+        "recency": 0.152,
         "specificity": 0.4,
         "relevance": 1.0
       }
@@ -944,7 +1002,7 @@
       "source_id": "ruhr24_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 5.14,
+      "score": 5.12,
       "category": "other",
       "confirmations": [
         {
@@ -957,7 +1015,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.43,
+        "recency": 0.422,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -973,7 +1031,7 @@
       "source_id": "bsky_kicker",
       "tier": 2,
       "kind": "rss",
-      "score": 5.13,
+      "score": 5.12,
       "category": "matchday",
       "confirmations": [
         {
@@ -986,39 +1044,10 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.488,
+        "recency": 0.479,
         "specificity": 0.4,
         "relevance": 0.333
       }
-    },
-    {
-      "id": "f51f3dad9c97c823",
-      "title": "Ryerson droht längere Sperre: Schiedsrichter Schröder erklärt strittige BVB-Entscheidungen",
-      "summary": "Der BVB hadert beim 0:2 in Leipzig mit den Entscheidungen von Robert Schröder. Der Schiedsrichter wird anschließend deutlich, Ryerson droht eine längere Sperre.",
-      "url": "https://www.ruhrnachrichten.de/bvb/bvb-platzverweise-anton-ryerson-schiedsrichter-schroeder-entscheidungen-leipzig-w1290233-2002344237/",
-      "published": "2026-12-20T11:29:00+00:00",
-      "source": "Ruhr Nachrichten BVB",
-      "source_id": "rn_bvb",
-      "tier": 2,
-      "kind": "rss",
-      "score": 5.1,
-      "category": "other",
-      "confirmations": [
-        {
-          "source": "Ruhr Nachrichten BVB",
-          "url": "https://www.ruhrnachrichten.de/bvb/bvb-platzverweise-anton-ryerson-schiedsrichter-schroeder-entscheidungen-leipzig-w1290233-2002344237/",
-          "tier": 2
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.8,
-        "confirmation": 0.25,
-        "recency": 0.405,
-        "specificity": 0.2,
-        "relevance": 0.667
-      },
-      "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/12/20/11/630_0900_7319320_-320x160.jpg"
     },
     {
       "id": "71d2ff616abbedcc",
@@ -1030,7 +1059,7 @@
       "source_id": "kicker_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 5.09,
+      "score": 5.08,
       "category": "matchday",
       "confirmations": [
         {
@@ -1043,7 +1072,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.233,
+        "recency": 0.228,
         "specificity": 0.2,
         "relevance": 1.0
       }
@@ -1058,7 +1087,7 @@
       "source_id": "rn_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 5.09,
+      "score": 5.08,
       "category": "other",
       "confirmations": [
         {
@@ -1071,7 +1100,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.232,
+        "recency": 0.227,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -1087,7 +1116,7 @@
       "source_id": "yt_rn_bvb",
       "tier": 2,
       "kind": "youtube",
-      "score": 5.09,
+      "score": 5.08,
       "category": "background",
       "confirmations": [
         {
@@ -1100,7 +1129,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.234,
+        "recency": 0.23,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -1116,7 +1145,7 @@
       "source_id": "waz_sport",
       "tier": 2,
       "kind": "rss",
-      "score": 5.09,
+      "score": 5.08,
       "category": "other",
       "confirmations": [
         {
@@ -1129,7 +1158,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.409,
+        "recency": 0.401,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -1145,7 +1174,7 @@
       "source_id": "rn_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 5.08,
+      "score": 5.07,
       "category": "other",
       "confirmations": [
         {
@@ -1158,7 +1187,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.226,
+        "recency": 0.222,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -1174,7 +1203,7 @@
       "source_id": "rn_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 5.06,
+      "score": 5.05,
       "category": "background",
       "confirmations": [
         {
@@ -1187,7 +1216,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.219,
+        "recency": 0.214,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -1203,7 +1232,7 @@
       "source_id": "rn_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 5.06,
+      "score": 5.05,
       "category": "other",
       "confirmations": [
         {
@@ -1216,7 +1245,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.216,
+        "recency": 0.212,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -1232,7 +1261,7 @@
       "source_id": "fussballtransfers",
       "tier": 2,
       "kind": "rss",
-      "score": 5.05,
+      "score": 5.04,
       "category": "other",
       "confirmations": [
         {
@@ -1245,40 +1274,11 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.389,
+        "recency": 0.382,
         "specificity": 0.2,
         "relevance": 1.0
       },
       "image": "https://assets-de.imgfoot.com/media/cache/1200x675/bartosz-mazurek-2627.jpg"
-    },
-    {
-      "id": "1879a2e936483b4b",
-      "title": "Westfalenpark Dortmund bekommt neue Attraktion mit Nachbau des Westfalenstadions",
-      "summary": "Im Westfalenpark entsteht ein Mini-Westfalenstadion. Ab Mai 2027 können Besucher dort mit kleinen Bällen schwingen.",
-      "url": "https://www.ruhr24.de/dortmund/westfalenpark-dortmund-attraktion-minigolf-neu-2027-eintritt-kosten-city-spielen-freizeit-erlebnis-94647732.html",
-      "published": "2026-12-20T14:00:00+00:00",
-      "source": "RUHR24 BVB",
-      "source_id": "ruhr24_bvb",
-      "tier": 2,
-      "kind": "rss",
-      "score": 5.03,
-      "category": "other",
-      "confirmations": [
-        {
-          "source": "RUHR24 BVB",
-          "url": "https://www.ruhr24.de/dortmund/westfalenpark-dortmund-attraktion-minigolf-neu-2027-eintritt-kosten-city-spielen-freizeit-erlebnis-94647732.html",
-          "tier": 2
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.7,
-        "confirmation": 0.25,
-        "recency": 0.446,
-        "specificity": 0.4,
-        "relevance": 0.667
-      },
-      "image": "https://www.ruhr24.de/assets/images/45/281/45281224-eine-fiktive-moegliche-darstellung-der-neuen-minigolfanlage-in-dortmund-2kw2Eo3Ixx89.jpg"
     },
     {
       "id": "7e540b8ef695c741",
@@ -1303,11 +1303,40 @@
       "components": {
         "credibility": 0.9,
         "confirmation": 0.25,
-        "recency": 0.029,
+        "recency": 0.028,
         "specificity": 0.2,
         "relevance": 1.0
       },
       "image": "https://i.ytimg.com/vi/g-1wOomkEYU/hqdefault.jpg"
+    },
+    {
+      "id": "1879a2e936483b4b",
+      "title": "Westfalenpark Dortmund bekommt neue Attraktion mit Nachbau des Westfalenstadions",
+      "summary": "Im Westfalenpark entsteht ein Mini-Westfalenstadion. Ab Mai 2027 können Besucher dort mit kleinen Bällen schwingen.",
+      "url": "https://www.ruhr24.de/dortmund/westfalenpark-dortmund-attraktion-minigolf-neu-2027-eintritt-kosten-city-spielen-freizeit-erlebnis-94647732.html",
+      "published": "2026-12-20T14:00:00+00:00",
+      "source": "RUHR24 BVB",
+      "source_id": "ruhr24_bvb",
+      "tier": 2,
+      "kind": "rss",
+      "score": 5.02,
+      "category": "other",
+      "confirmations": [
+        {
+          "source": "RUHR24 BVB",
+          "url": "https://www.ruhr24.de/dortmund/westfalenpark-dortmund-attraktion-minigolf-neu-2027-eintritt-kosten-city-spielen-freizeit-erlebnis-94647732.html",
+          "tier": 2
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.7,
+        "confirmation": 0.25,
+        "recency": 0.437,
+        "specificity": 0.4,
+        "relevance": 0.667
+      },
+      "image": "https://www.ruhr24.de/assets/images/45/281/45281224-eine-fiktive-moegliche-darstellung-der-neuen-minigolfanlage-in-dortmund-2kw2Eo3Ixx89.jpg"
     },
     {
       "id": "37e67b3b215ebd37",
@@ -1319,7 +1348,7 @@
       "source_id": "fussballtransfers",
       "tier": 2,
       "kind": "rss",
-      "score": 5.01,
+      "score": 4.99,
       "category": "other",
       "confirmations": [
         {
@@ -1332,7 +1361,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.366,
+        "recency": 0.359,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -1377,7 +1406,7 @@
       "source_id": "11freunde",
       "tier": 2,
       "kind": "rss",
-      "score": 4.97,
+      "score": 4.96,
       "category": "other",
       "confirmations": [
         {
@@ -1390,7 +1419,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.341,
+        "recency": 0.334,
         "specificity": 0.2,
         "relevance": 0.667
       },
@@ -1419,7 +1448,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.064,
+        "recency": 0.063,
         "specificity": 0.4,
         "relevance": 1.0
       }
@@ -1434,7 +1463,7 @@
       "source_id": "kicker_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 4.95,
+      "score": 4.94,
       "category": "transfers",
       "confirmations": [
         {
@@ -1447,7 +1476,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.061,
+        "recency": 0.059,
         "specificity": 0.4,
         "relevance": 1.0
       }
@@ -1462,7 +1491,7 @@
       "source_id": "yt_rn_bvb",
       "tier": 2,
       "kind": "youtube",
-      "score": 4.92,
+      "score": 4.91,
       "category": "other",
       "confirmations": [
         {
@@ -1475,40 +1504,11 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.147,
+        "recency": 0.144,
         "specificity": 0.2,
         "relevance": 1.0
       },
       "image": "https://i.ytimg.com/vi/dU5GwSahyn4/hqdefault.jpg"
-    },
-    {
-      "id": "bff2d8c2b990273a",
-      "title": "„Hat einfach gepasst“: BVB-Klartext zum Anton-Rot – nur eine Sache stört Kovac",
-      "summary": "An einem verkorksten Abend in Leipzig gesellte sich der Platzverweis von Waldemar Anton zur schwachen Dortmunder Leistung hinzu. Die Reaktionen.",
-      "url": "https://www.waz.de/sport/borussia-dortmund/article413992775/hat-einfach-gepasst-bvb-klartext-zum-anton-rot-nur-eine-sache-stoert-kovac.html",
-      "published": "2026-12-20T05:09:00+00:00",
-      "source": "WAZ Sport",
-      "source_id": "waz_sport",
-      "tier": 2,
-      "kind": "rss",
-      "score": 4.91,
-      "category": "other",
-      "confirmations": [
-        {
-          "source": "WAZ Sport",
-          "url": "https://www.waz.de/sport/borussia-dortmund/article413992775/hat-einfach-gepasst-bvb-klartext-zum-anton-rot-nur-eine-sache-stoert-kovac.html",
-          "tier": 2
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.7,
-        "confirmation": 0.25,
-        "recency": 0.317,
-        "specificity": 0.2,
-        "relevance": 1.0
-      },
-      "image": "https://img.sparknews.funkemedien.de/413993164/413993164_1797720605_v16_9_600.jpeg"
     },
     {
       "id": "f90d4e7ef4cf79ec",
@@ -1533,38 +1533,39 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.062,
+        "recency": 0.061,
         "specificity": 0.7,
         "relevance": 1.0
       }
     },
     {
-      "id": "c5cee8e7f2e7e1bb",
-      "title": "Wer überträgt RB Leipzig gegen den BVB heute live im TV und Stream?",
-      "summary": "Im Samstagabendspiel der Bundesliga duellieren sich Borussia Dortmund und RB Leipzig. Wo ihr die Partie live verfolgen könnt, erfahrt ihr hier.",
-      "url": "https://www.kicker.de/wer-uebertraegt-rb-leipzig-gegen-den-bvb-heute-live-im-tv-und-stream-1281779/artikel#omrss",
-      "published": "2026-12-19T06:00:00+00:00",
-      "source": "kicker BVB",
-      "source_id": "kicker_bvb",
+      "id": "bff2d8c2b990273a",
+      "title": "„Hat einfach gepasst“: BVB-Klartext zum Anton-Rot – nur eine Sache stört Kovac",
+      "summary": "An einem verkorksten Abend in Leipzig gesellte sich der Platzverweis von Waldemar Anton zur schwachen Dortmunder Leistung hinzu. Die Reaktionen.",
+      "url": "https://www.waz.de/sport/borussia-dortmund/article413992775/hat-einfach-gepasst-bvb-klartext-zum-anton-rot-nur-eine-sache-stoert-kovac.html",
+      "published": "2026-12-20T05:09:00+00:00",
+      "source": "WAZ Sport",
+      "source_id": "waz_sport",
       "tier": 2,
       "kind": "rss",
-      "score": 4.89,
+      "score": 4.9,
       "category": "other",
       "confirmations": [
         {
-          "source": "kicker BVB",
-          "url": "https://www.kicker.de/wer-uebertraegt-rb-leipzig-gegen-den-bvb-heute-live-im-tv-und-stream-1281779/artikel#omrss",
+          "source": "WAZ Sport",
+          "url": "https://www.waz.de/sport/borussia-dortmund/article413992775/hat-einfach-gepasst-bvb-klartext-zum-anton-rot-nur-eine-sache-stoert-kovac.html",
           "tier": 2
         }
       ],
       "confirmation_count": 1,
       "components": {
-        "credibility": 0.8,
+        "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.13,
+        "recency": 0.311,
         "specificity": 0.2,
         "relevance": 1.0
-      }
+      },
+      "image": "https://img.sparknews.funkemedien.de/413993164/413993164_1797720605_v16_9_600.jpeg"
     },
     {
       "id": "f12e44b3ea12daf4",
@@ -1589,9 +1590,37 @@
       "components": {
         "credibility": 1.0,
         "confirmation": 0.25,
-        "recency": 0.218,
+        "recency": 0.214,
         "specificity": 0.0,
         "relevance": 0.333
+      }
+    },
+    {
+      "id": "c5cee8e7f2e7e1bb",
+      "title": "Wer überträgt RB Leipzig gegen den BVB heute live im TV und Stream?",
+      "summary": "Im Samstagabendspiel der Bundesliga duellieren sich Borussia Dortmund und RB Leipzig. Wo ihr die Partie live verfolgen könnt, erfahrt ihr hier.",
+      "url": "https://www.kicker.de/wer-uebertraegt-rb-leipzig-gegen-den-bvb-heute-live-im-tv-und-stream-1281779/artikel#omrss",
+      "published": "2026-12-19T06:00:00+00:00",
+      "source": "kicker BVB",
+      "source_id": "kicker_bvb",
+      "tier": 2,
+      "kind": "rss",
+      "score": 4.88,
+      "category": "other",
+      "confirmations": [
+        {
+          "source": "kicker BVB",
+          "url": "https://www.kicker.de/wer-uebertraegt-rb-leipzig-gegen-den-bvb-heute-live-im-tv-und-stream-1281779/artikel#omrss",
+          "tier": 2
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.8,
+        "confirmation": 0.25,
+        "recency": 0.128,
+        "specificity": 0.2,
+        "relevance": 1.0
       }
     },
     {
@@ -1604,7 +1633,7 @@
       "source_id": "pod_bvb_kompakt",
       "tier": 2,
       "kind": "podcast",
-      "score": 4.87,
+      "score": 4.86,
       "category": "transfers",
       "confirmations": [
         {
@@ -1617,40 +1646,11 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.121,
+        "recency": 0.118,
         "specificity": 0.2,
         "relevance": 1.0
       },
       "image": "https://images.podigee-cdn.net/0x,sUCcsD9p2LkyO0SXAtZZdFJLtlxZea1LGxKkSswc07z0=/https://main.podigee-cdn.net/uploads/u44972/1de37d1f-dea5-4c6b-af3e-58d758aca066.jpeg"
-    },
-    {
-      "id": "a1d19173f0f81013",
-      "title": "RB Leipzig: \"Unsere Mannschaft hat alles, um eine absolute Topmannschaft zu sein\"",
-      "summary": "Nach den defensiv beunruhigenden Auftritten der letzten Wochen setzt RB Leipzig gegen Spitzenreiter Dortmund ein Ausrufezeichen. Sportchef Marcel Schäfer versieht sein Lob mit einem klaren Auftrag für das neue Jahr.",
-      "url": "https://www.sportschau.de/regional/mdr/rb-leipzig-3938.html",
-      "published": "2026-12-20T13:51:37+00:00",
-      "source": "Sportschau Bundesliga",
-      "source_id": "sportschau_bl",
-      "tier": 2,
-      "kind": "rss",
-      "score": 4.85,
-      "category": "other",
-      "confirmations": [
-        {
-          "source": "Sportschau Bundesliga",
-          "url": "https://www.sportschau.de/regional/mdr/rb-leipzig-3938.html",
-          "tier": 2
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.8,
-        "confirmation": 0.25,
-        "recency": 0.444,
-        "specificity": 0.2,
-        "relevance": 0.333
-      },
-      "image": "https://images.mdr.de/image/227cbe81-518e-41a0-8b8a-83c3ea70880f/AAABoo9xtOc/AAABnSSvrFg/16x9-big/bild-409604.jpg?width=1920"
     },
     {
       "id": "c8a01d54784d5565",
@@ -1711,6 +1711,35 @@
       "image": "https://i.ytimg.com/vi/Hn0jSIQtiYc/hqdefault.jpg"
     },
     {
+      "id": "a1d19173f0f81013",
+      "title": "RB Leipzig: \"Unsere Mannschaft hat alles, um eine absolute Topmannschaft zu sein\"",
+      "summary": "Nach den defensiv beunruhigenden Auftritten der letzten Wochen setzt RB Leipzig gegen Spitzenreiter Dortmund ein Ausrufezeichen. Sportchef Marcel Schäfer versieht sein Lob mit einem klaren Auftrag für das neue Jahr.",
+      "url": "https://www.sportschau.de/regional/mdr/rb-leipzig-3938.html",
+      "published": "2026-12-20T13:51:37+00:00",
+      "source": "Sportschau Bundesliga",
+      "source_id": "sportschau_bl",
+      "tier": 2,
+      "kind": "rss",
+      "score": 4.83,
+      "category": "other",
+      "confirmations": [
+        {
+          "source": "Sportschau Bundesliga",
+          "url": "https://www.sportschau.de/regional/mdr/rb-leipzig-3938.html",
+          "tier": 2
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.8,
+        "confirmation": 0.25,
+        "recency": 0.435,
+        "specificity": 0.2,
+        "relevance": 0.333
+      },
+      "image": "https://images.mdr.de/image/227cbe81-518e-41a0-8b8a-83c3ea70880f/AAABoo9xtOc/AAABnSSvrFg/16x9-big/bild-409604.jpg?width=1920"
+    },
+    {
       "id": "df196c7cb18aeaf2",
       "title": "BVB: Lange Sperre für Ryerson?",
       "summary": "Die Niederlage gegen RB Leipzig (0:2) wird für Julian Ryerson ein Nachspiel haben. Wie die ‚Ruhr Nachrichten‘ berichten, wurde das Verhalten des Norwegers im Anschluss an den Platzverweis durch (…)",
@@ -1720,7 +1749,7 @@
       "source_id": "fussballtransfers",
       "tier": 2,
       "kind": "rss",
-      "score": 4.82,
+      "score": 4.8,
       "category": "other",
       "confirmations": [
         {
@@ -1733,7 +1762,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.437,
+        "recency": 0.429,
         "specificity": 0.2,
         "relevance": 0.667
       },
@@ -1749,7 +1778,7 @@
       "source_id": "kicker_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 4.8,
+      "score": 4.79,
       "category": "other",
       "confirmations": [
         {
@@ -1762,39 +1791,10 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.253,
+        "recency": 0.248,
         "specificity": 0.2,
         "relevance": 0.667
       }
-    },
-    {
-      "id": "c85a7e106edc9001",
-      "title": "Leipzig gesteht Transfer-Fehler",
-      "summary": "Oliver Mintzlaff blickt selbstkritisch auf den Wechsel von Joane Gadou zu Borussia Dortmund zurück. Der Geschäftsführer von RB Leipzig räumt bei ‚Sky‘ ein, dass RB beim französischen Abwehrtalent eine (…)",
-      "url": "https://www.fussballtransfers.com/a7518294185042271595-leipzig-gesteht-transfer-fehler",
-      "published": "2026-12-20T12:38:42+00:00",
-      "source": "fussballtransfers.com",
-      "source_id": "fussballtransfers",
-      "tier": 2,
-      "kind": "rss",
-      "score": 4.79,
-      "category": "transfers",
-      "confirmations": [
-        {
-          "source": "fussballtransfers.com",
-          "url": "https://www.fussballtransfers.com/a7518294185042271595-leipzig-gesteht-transfer-fehler",
-          "tier": 2
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.7,
-        "confirmation": 0.25,
-        "recency": 0.424,
-        "specificity": 0.2,
-        "relevance": 0.667
-      },
-      "image": "https://assets-de.imgfoot.com/media/cache/1200x675/oliver-mintzlaff.jpg"
     },
     {
       "id": "a13592247ffe4617",
@@ -1819,11 +1819,40 @@
       "components": {
         "credibility": 0.9,
         "confirmation": 0.25,
-        "recency": 0.093,
+        "recency": 0.091,
         "specificity": 0.5,
         "relevance": 0.333
       },
       "image": "https://i.ytimg.com/vi/awSOuCBrNsc/hqdefault.jpg"
+    },
+    {
+      "id": "c85a7e106edc9001",
+      "title": "Leipzig gesteht Transfer-Fehler",
+      "summary": "Oliver Mintzlaff blickt selbstkritisch auf den Wechsel von Joane Gadou zu Borussia Dortmund zurück. Der Geschäftsführer von RB Leipzig räumt bei ‚Sky‘ ein, dass RB beim französischen Abwehrtalent eine (…)",
+      "url": "https://www.fussballtransfers.com/a7518294185042271595-leipzig-gesteht-transfer-fehler",
+      "published": "2026-12-20T12:38:42+00:00",
+      "source": "fussballtransfers.com",
+      "source_id": "fussballtransfers",
+      "tier": 2,
+      "kind": "rss",
+      "score": 4.77,
+      "category": "transfers",
+      "confirmations": [
+        {
+          "source": "fussballtransfers.com",
+          "url": "https://www.fussballtransfers.com/a7518294185042271595-leipzig-gesteht-transfer-fehler",
+          "tier": 2
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.7,
+        "confirmation": 0.25,
+        "recency": 0.415,
+        "specificity": 0.2,
+        "relevance": 0.667
+      },
+      "image": "https://assets-de.imgfoot.com/media/cache/1200x675/oliver-mintzlaff.jpg"
     },
     {
       "id": "cbfba77c217e85e4",
@@ -1835,7 +1864,7 @@
       "source_id": "yt_bvb_official",
       "tier": 3,
       "kind": "youtube",
-      "score": 4.78,
+      "score": 4.77,
       "category": "other",
       "confirmations": [
         {
@@ -1848,7 +1877,7 @@
       "components": {
         "credibility": 0.9,
         "confirmation": 0.25,
-        "recency": 0.068,
+        "recency": 0.066,
         "specificity": 0.2,
         "relevance": 0.667
       },
@@ -1864,7 +1893,7 @@
       "source_id": "x_skysportde",
       "tier": 2,
       "kind": "x",
-      "score": 4.77,
+      "score": 4.76,
       "category": "matchday",
       "confirmations": [
         {
@@ -1877,7 +1906,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.241,
+        "recency": 0.236,
         "specificity": 0.2,
         "relevance": 0.667
       }
@@ -1892,7 +1921,7 @@
       "source_id": "waz_sport",
       "tier": 2,
       "kind": "rss",
-      "score": 4.74,
+      "score": 4.73,
       "category": "other",
       "confirmations": [
         {
@@ -1905,73 +1934,11 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.232,
+        "recency": 0.227,
         "specificity": 0.2,
         "relevance": 1.0
       },
       "image": "https://img.sparknews.funkemedien.de/413992698/413992698_1797711939_v16_9_600.jpeg"
-    },
-    {
-      "id": "528594092f4c3d08",
-      "title": "Schlotterbeck admits Dortmund were \"far too sloppy\" in Leipzig defeat",
-      "summary": "Nico Schlotterbeck found clear words after Borussia Dortmund's 2-0 defeat to RB Leipzig.",
-      "url": "https://bulinews.com/schlotterbeck-admits-dortmund-were-far-too-sloppy-leipzig-defeat?bn_feed_preview=1797711720.ac1b9c0a01f762b9e58eb0107b0b048986eb51c8fa25e8982ef3e873bfa1f9f4",
-      "published": "2026-12-19T20:22:00+00:00",
-      "source": "Bulinews Dortmund",
-      "source_id": "bulinews_bvb",
-      "tier": 2,
-      "kind": "rss",
-      "score": 4.73,
-      "category": "other",
-      "confirmations": [
-        {
-          "source": "Bulinews Dortmund",
-          "url": "https://bulinews.com/schlotterbeck-admits-dortmund-were-far-too-sloppy-leipzig-defeat?bn_feed_preview=1797711720.ac1b9c0a01f762b9e58eb0107b0b048986eb51c8fa25e8982ef3e873bfa1f9f4",
-          "tier": 2
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.7,
-        "confirmation": 0.25,
-        "recency": 0.226,
-        "specificity": 0.2,
-        "relevance": 1.0
-      },
-      "image": "https://bulinews.com/i/1280/23187.jpg"
-    },
-    {
-      "id": "8d45a8dac8c63614",
-      "title": "Auch Ryerson fliegt vom Platz! 🟥 Der BVB verliert zu neunt mit 0:2 in Leipzig! 👉 Die Bundesliga LIVE auf SKY SPORT 📺📱🖥️",
-      "summary": "Auch Ryerson fliegt vom Platz! 🟥 Der BVB verliert zu neunt mit 0:2 in Leipzig! 👉 Die Bundesliga LIVE auf SKY SPORT 📺📱🖥️ #RBLBVB #skybundesliga #bundesliga https://t.co/S7z79GT64l",
-      "url": "https://x.com/SkySportDE",
-      "published": "2026-12-19T19:28:03+00:00",
-      "source": "Sky Sport News DE",
-      "source_id": "x_skysportde",
-      "tier": 2,
-      "kind": "x",
-      "score": 4.73,
-      "category": "other",
-      "confirmations": [
-        {
-          "source": "Sky Sport News DE",
-          "url": "https://x.com/SkySportDE",
-          "tier": 2
-        },
-        {
-          "source": "Sky Sport News DE",
-          "url": "https://x.com/SkySportDE",
-          "tier": 2
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.8,
-        "confirmation": 0.25,
-        "recency": 0.219,
-        "specificity": 0.2,
-        "relevance": 0.667
-      }
     },
     {
       "id": "72ba1536f5e7c7f4",
@@ -1996,56 +1963,28 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.048,
+        "recency": 0.047,
         "specificity": 0.2,
         "relevance": 1.0
       },
       "image": "https://images.podigee-cdn.net/0x,sz-oUSyQoZO4k3y_1U1oT2AU7HeL6jOBoL7iots2jOso=/https://main.podigee-cdn.net/uploads/u43587/0c28523d-97ef-4bf8-9bf6-f616971edee8.jpeg"
     },
     {
-      "id": "5d77c009d94eb41e",
-      "title": "Mintzlaff über Gadou: \"Sicherlich eine Fehleinschätzung\"",
-      "summary": "Seit diesem Sommer spielt Joane Gadou bei Borussia Dortmund und hat seinen Marktwert dabei ordentlich nach oben geschraubt. Im RB-Kosmos rutschte der Franzose durch die Maschen, was Aufsichtsratschef Oliver Mintzlaff ärgert.",
-      "url": "https://www.kicker.de/mintzlaff-ueber-gadou-sicherlich-eine-fehleinschaetzung-1282635/artikel#omrss",
-      "published": "2026-12-19T18:09:34+00:00",
-      "source": "kicker BVB",
-      "source_id": "kicker_bvb",
-      "tier": 2,
-      "kind": "rss",
-      "score": 4.71,
-      "category": "other",
-      "confirmations": [
-        {
-          "source": "kicker BVB",
-          "url": "https://www.kicker.de/mintzlaff-ueber-gadou-sicherlich-eine-fehleinschaetzung-1282635/artikel#omrss",
-          "tier": 2
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.8,
-        "confirmation": 0.25,
-        "recency": 0.208,
-        "specificity": 0.2,
-        "relevance": 0.667
-      }
-    },
-    {
-      "id": "c08e27bb4d5591db",
-      "title": "Nightmare before Christmas for Dortmund: Nine-man BVB lose top spot after Leipzig defeat",
-      "summary": "Bayer Leverkusen will head into the Bundesliga winter break at the top of the table after nine-man Borussia Dortmund suffered a 2-0 defeat to RB Leipzig on Saturday evening.",
-      "url": "https://bulinews.com/nightmare-before-christmas-for-dortmund-nine-man-bvb-lose-top-spot-after-leipzig-defeat?bn_feed_preview=1797708180.268101718c6ed1a70dbfba7dd135d2d0765c7e1d228e3c52691f200d596502b7",
-      "published": "2026-12-19T19:23:00+00:00",
+      "id": "528594092f4c3d08",
+      "title": "Schlotterbeck admits Dortmund were \"far too sloppy\" in Leipzig defeat",
+      "summary": "Nico Schlotterbeck found clear words after Borussia Dortmund's 2-0 defeat to RB Leipzig.",
+      "url": "https://bulinews.com/schlotterbeck-admits-dortmund-were-far-too-sloppy-leipzig-defeat?bn_feed_preview=1797711720.ac1b9c0a01f762b9e58eb0107b0b048986eb51c8fa25e8982ef3e873bfa1f9f4",
+      "published": "2026-12-19T20:22:00+00:00",
       "source": "Bulinews Dortmund",
       "source_id": "bulinews_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 4.71,
+      "score": 4.72,
       "category": "other",
       "confirmations": [
         {
           "source": "Bulinews Dortmund",
-          "url": "https://bulinews.com/nightmare-before-christmas-for-dortmund-nine-man-bvb-lose-top-spot-after-leipzig-defeat?bn_feed_preview=1797708180.268101718c6ed1a70dbfba7dd135d2d0765c7e1d228e3c52691f200d596502b7",
+          "url": "https://bulinews.com/schlotterbeck-admits-dortmund-were-far-too-sloppy-leipzig-defeat?bn_feed_preview=1797711720.ac1b9c0a01f762b9e58eb0107b0b048986eb51c8fa25e8982ef3e873bfa1f9f4",
           "tier": 2
         }
       ],
@@ -2053,11 +1992,44 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.218,
+        "recency": 0.222,
         "specificity": 0.2,
         "relevance": 1.0
       },
-      "image": "https://bulinews.com/i/1280/23182.jpg"
+      "image": "https://bulinews.com/i/1280/23187.jpg"
+    },
+    {
+      "id": "8d45a8dac8c63614",
+      "title": "Auch Ryerson fliegt vom Platz! 🟥 Der BVB verliert zu neunt mit 0:2 in Leipzig! 👉 Die Bundesliga LIVE auf SKY SPORT 📺📱🖥️",
+      "summary": "Auch Ryerson fliegt vom Platz! 🟥 Der BVB verliert zu neunt mit 0:2 in Leipzig! 👉 Die Bundesliga LIVE auf SKY SPORT 📺📱🖥️ #RBLBVB #skybundesliga #bundesliga https://t.co/S7z79GT64l",
+      "url": "https://x.com/SkySportDE",
+      "published": "2026-12-19T19:28:03+00:00",
+      "source": "Sky Sport News DE",
+      "source_id": "x_skysportde",
+      "tier": 2,
+      "kind": "x",
+      "score": 4.72,
+      "category": "other",
+      "confirmations": [
+        {
+          "source": "Sky Sport News DE",
+          "url": "https://x.com/SkySportDE",
+          "tier": 2
+        },
+        {
+          "source": "Sky Sport News DE",
+          "url": "https://x.com/SkySportDE",
+          "tier": 2
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.8,
+        "confirmation": 0.25,
+        "recency": 0.214,
+        "specificity": 0.2,
+        "relevance": 0.667
+      }
     },
     {
       "id": "b1c770db9fa3510d",
@@ -2082,11 +2054,68 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.22,
+        "recency": 0.216,
         "specificity": 0.2,
         "relevance": 1.0
       },
       "image": "https://img.sparknews.funkemedien.de/413992328/413992328_1797709060_v16_9_600.jpeg"
+    },
+    {
+      "id": "5d77c009d94eb41e",
+      "title": "Mintzlaff über Gadou: \"Sicherlich eine Fehleinschätzung\"",
+      "summary": "Seit diesem Sommer spielt Joane Gadou bei Borussia Dortmund und hat seinen Marktwert dabei ordentlich nach oben geschraubt. Im RB-Kosmos rutschte der Franzose durch die Maschen, was Aufsichtsratschef Oliver Mintzlaff ärgert.",
+      "url": "https://www.kicker.de/mintzlaff-ueber-gadou-sicherlich-eine-fehleinschaetzung-1282635/artikel#omrss",
+      "published": "2026-12-19T18:09:34+00:00",
+      "source": "kicker BVB",
+      "source_id": "kicker_bvb",
+      "tier": 2,
+      "kind": "rss",
+      "score": 4.7,
+      "category": "other",
+      "confirmations": [
+        {
+          "source": "kicker BVB",
+          "url": "https://www.kicker.de/mintzlaff-ueber-gadou-sicherlich-eine-fehleinschaetzung-1282635/artikel#omrss",
+          "tier": 2
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.8,
+        "confirmation": 0.25,
+        "recency": 0.204,
+        "specificity": 0.2,
+        "relevance": 0.667
+      }
+    },
+    {
+      "id": "c08e27bb4d5591db",
+      "title": "Nightmare before Christmas for Dortmund: Nine-man BVB lose top spot after Leipzig defeat",
+      "summary": "Bayer Leverkusen will head into the Bundesliga winter break at the top of the table after nine-man Borussia Dortmund suffered a 2-0 defeat to RB Leipzig on Saturday evening.",
+      "url": "https://bulinews.com/nightmare-before-christmas-for-dortmund-nine-man-bvb-lose-top-spot-after-leipzig-defeat?bn_feed_preview=1797708180.268101718c6ed1a70dbfba7dd135d2d0765c7e1d228e3c52691f200d596502b7",
+      "published": "2026-12-19T19:23:00+00:00",
+      "source": "Bulinews Dortmund",
+      "source_id": "bulinews_bvb",
+      "tier": 2,
+      "kind": "rss",
+      "score": 4.7,
+      "category": "other",
+      "confirmations": [
+        {
+          "source": "Bulinews Dortmund",
+          "url": "https://bulinews.com/nightmare-before-christmas-for-dortmund-nine-man-bvb-lose-top-spot-after-leipzig-defeat?bn_feed_preview=1797708180.268101718c6ed1a70dbfba7dd135d2d0765c7e1d228e3c52691f200d596502b7",
+          "tier": 2
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.7,
+        "confirmation": 0.25,
+        "recency": 0.214,
+        "specificity": 0.2,
+        "relevance": 1.0
+      },
+      "image": "https://bulinews.com/i/1280/23182.jpg"
     },
     {
       "id": "aa66721a32b955c0",
@@ -2098,7 +2127,7 @@
       "source_id": "waz_sport",
       "tier": 2,
       "kind": "rss",
-      "score": 4.71,
+      "score": 4.7,
       "category": "other",
       "confirmations": [
         {
@@ -2111,7 +2140,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.219,
+        "recency": 0.215,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -2127,7 +2156,7 @@
       "source_id": "waz_sport",
       "tier": 2,
       "kind": "rss",
-      "score": 4.71,
+      "score": 4.7,
       "category": "other",
       "confirmations": [
         {
@@ -2140,7 +2169,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.218,
+        "recency": 0.214,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -2156,7 +2185,7 @@
       "source_id": "x_hinze",
       "tier": 1,
       "kind": "x",
-      "score": 4.71,
+      "score": 4.7,
       "category": "other",
       "confirmations": [
         {
@@ -2169,7 +2198,7 @@
       "components": {
         "credibility": 0.9,
         "confirmation": 0.25,
-        "recency": 0.201,
+        "recency": 0.197,
         "specificity": 0.2,
         "relevance": 0.333
       }
@@ -2184,7 +2213,7 @@
       "source_id": "bulinews_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 4.7,
+      "score": 4.69,
       "category": "other",
       "confirmations": [
         {
@@ -2197,7 +2226,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.061,
+        "recency": 0.059,
         "specificity": 0.5,
         "relevance": 1.0
       },
@@ -2255,7 +2284,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.081,
+        "recency": 0.08,
         "specificity": 0.4,
         "relevance": 0.667
       },
@@ -2316,64 +2345,6 @@
         "specificity": 0.2,
         "relevance": 1.0
       }
-    },
-    {
-      "id": "e7836cc53985d398",
-      "title": "Schalke-Ultras widersprechen The Unity: „Gelsenkirchen bleibt kein gutes Pflaster“",
-      "summary": "Vor dem Anpfiff des Derbys kam es zwischen Fans von Schalke 04 und des BVB zu einer Massenschlägerei. Jetzt äußern sich die Ultras Gelsenkirchen.",
-      "url": "https://www.ruhr24.de/s04/schalke-ultras-widersprechen-the-unity-gelsenkirchen-bleibt-kein-gutes-pflaster-94648065.html",
-      "published": "2026-12-20T17:31:54+00:00",
-      "source": "RUHR24 BVB",
-      "source_id": "ruhr24_bvb",
-      "tier": 2,
-      "kind": "rss",
-      "score": 4.63,
-      "category": "matchday",
-      "confirmations": [
-        {
-          "source": "RUHR24 BVB",
-          "url": "https://www.ruhr24.de/s04/schalke-ultras-widersprechen-the-unity-gelsenkirchen-bleibt-kein-gutes-pflaster-94648065.html",
-          "tier": 2
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.7,
-        "confirmation": 0.25,
-        "recency": 0.511,
-        "specificity": 0.2,
-        "relevance": 0.333
-      },
-      "image": "https://www.ruhr24.de/assets/images/45/322/45322567-zwischen-schalke-und-bvb-fans-kam-es-beim-derby-zu-einer-massenschlaegerei-in-der-veltins-arena-2f1y2VqO0x89.jpg"
-    },
-    {
-      "id": "6c3f4128992e80a8",
-      "title": "Champions League: BVB feiert Riedl, VfB verliert auch gegen Lille",
-      "summary": "Borussia Dortmund gewinnt dramatisch gegen Inter und hat einen neuen Shootingstar, beim VfB ist weiterhin Tristesse angesagt. Bespricht den Champions-League-Mittwoch: das Themenfrühstück.",
-      "url": "https://www.11freunde.de/international/champions-league/champions-league-bvb-feiert-riedl-vfb-verliert-auch-gegen-lille-a-f8f6a719-c01e-4795-a115-a21aa217202d#ref=rss",
-      "published": "2026-12-10T11:18:00+00:00",
-      "source": "11Freunde",
-      "source_id": "11freunde",
-      "tier": 2,
-      "kind": "rss",
-      "score": 4.63,
-      "category": "other",
-      "confirmations": [
-        {
-          "source": "11Freunde",
-          "url": "https://www.11freunde.de/international/champions-league/champions-league-bvb-feiert-riedl-vfb-verliert-auch-gegen-lille-a-f8f6a719-c01e-4795-a115-a21aa217202d#ref=rss",
-          "tier": 2
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.8,
-        "confirmation": 0.25,
-        "recency": 0.0,
-        "specificity": 0.2,
-        "relevance": 1.0
-      },
-      "image": "https://cdn.prod.www.11freunde.de/images/67bcad4c-0531-4800-9f65-fe8fa2d961aa_w1920_r1.778_fpx49_fpy45.jpg"
     },
     {
       "id": "b18bc471a8097bba",
@@ -2671,6 +2642,35 @@
       "image": "https://i.ytimg.com/vi/7XffLyC-VNI/hqdefault.jpg"
     },
     {
+      "id": "e7836cc53985d398",
+      "title": "Schalke-Ultras widersprechen The Unity: „Gelsenkirchen bleibt kein gutes Pflaster“",
+      "summary": "Vor dem Anpfiff des Derbys kam es zwischen Fans von Schalke 04 und des BVB zu einer Massenschlägerei. Jetzt äußern sich die Ultras Gelsenkirchen.",
+      "url": "https://www.ruhr24.de/s04/schalke-ultras-widersprechen-the-unity-gelsenkirchen-bleibt-kein-gutes-pflaster-94648065.html",
+      "published": "2026-12-20T17:31:54+00:00",
+      "source": "RUHR24 BVB",
+      "source_id": "ruhr24_bvb",
+      "tier": 2,
+      "kind": "rss",
+      "score": 4.61,
+      "category": "matchday",
+      "confirmations": [
+        {
+          "source": "RUHR24 BVB",
+          "url": "https://www.ruhr24.de/s04/schalke-ultras-widersprechen-the-unity-gelsenkirchen-bleibt-kein-gutes-pflaster-94648065.html",
+          "tier": 2
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.7,
+        "confirmation": 0.25,
+        "recency": 0.501,
+        "specificity": 0.2,
+        "relevance": 0.333
+      },
+      "image": "https://www.ruhr24.de/assets/images/45/322/45322567-zwischen-schalke-und-bvb-fans-kam-es-beim-derby-zu-einer-massenschlaegerei-in-der-veltins-arena-2f1y2VqO0x89.jpg"
+    },
+    {
       "id": "e32d676f873a8316",
       "title": "Four Goals Off Set Pieces in the First Half! | BVB - FCA 4:2 | Highlights",
       "summary": "BVB wins its home game against FC Augsburg 4-2, defending its lead in the Bundesliga standings. Interestingly, all of BVB’s goals came off set pieces in the first half. Here you can see the highlights and analysis from set-piece specialist Joey Veerman and goalkeeper Alex Meyer. ▶ Subscribe & hit the bell: https://goo.gl/kujepC BVB-TV: https://www.bvb.tv/ Twitch: https://www.twitch.tv/bvb_official Twitter: https://twitter.com/BVB Instagram: https://www.instagram.com/bvb09 Facebook: https://faceb",
@@ -2709,7 +2709,7 @@
       "source_id": "ruhr24_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 4.59,
+      "score": 4.57,
       "category": "transfers",
       "confirmations": [
         {
@@ -2722,7 +2722,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.491,
+        "recency": 0.481,
         "specificity": 0.2,
         "relevance": 0.333
       },
@@ -2738,7 +2738,7 @@
       "source_id": "waz_sport",
       "tier": 2,
       "kind": "rss",
-      "score": 4.58,
+      "score": 4.57,
       "category": "other",
       "confirmations": [
         {
@@ -2751,40 +2751,11 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.152,
+        "recency": 0.149,
         "specificity": 0.2,
         "relevance": 1.0
       },
       "image": "https://img.sparknews.funkemedien.de/413976432/413976432_1797674370_v16_9_600.jpeg"
-    },
-    {
-      "id": "36b6e988cc138345",
-      "title": "Letztes Topspiel des Jahres | Erste Niederlage für BVB-Nachwuchs",
-      "summary": "Guten Morgen und herzlich Willkommen zu einer neuen Ausgabe am 4. Advent! Wir schauen heute, wie das Spiel gegen RB Leipzig so lief? Konnte der BVB die Tabellenführung beibehalten und als Spitzenreiter in die Winterpause gehen? Und wie hat der Nachwuchs sich beim Premier League International Cup geschlagen?",
-      "url": "https://bvb-kompakt.podigee.io/2009-letztes-topspiel-des-jahres-erste-niederlage-fur-bvb-nachwuchs",
-      "published": "2026-12-20T04:00:00+00:00",
-      "source": "BVB kompakt (WAZ/RN)",
-      "source_id": "pod_bvb_kompakt",
-      "tier": 2,
-      "kind": "podcast",
-      "score": 4.57,
-      "category": "other",
-      "confirmations": [
-        {
-          "source": "BVB kompakt (WAZ/RN)",
-          "url": "https://bvb-kompakt.podigee.io/2009-letztes-topspiel-des-jahres-erste-niederlage-fur-bvb-nachwuchs",
-          "tier": 2
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.8,
-        "confirmation": 0.25,
-        "recency": 0.304,
-        "specificity": 0.2,
-        "relevance": 0.333
-      },
-      "image": "https://images.podigee-cdn.net/0x,sjfrzVgkCQy1uwtj5nVuHw-U4QT1pIxlR99j62m7woS8=/https://main.podigee-cdn.net/uploads/u44972/78d961fb-6352-4613-99af-5acd9300b25f.jpeg"
     },
     {
       "id": "4133c34738cfbf28",
@@ -2809,11 +2780,40 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.149,
+        "recency": 0.146,
         "specificity": 0.2,
         "relevance": 1.0
       },
       "image": "https://img.sparknews.funkemedien.de/413989766/413989766_1797671301_v16_9_600.jpeg"
+    },
+    {
+      "id": "36b6e988cc138345",
+      "title": "Letztes Topspiel des Jahres | Erste Niederlage für BVB-Nachwuchs",
+      "summary": "Guten Morgen und herzlich Willkommen zu einer neuen Ausgabe am 4. Advent! Wir schauen heute, wie das Spiel gegen RB Leipzig so lief? Konnte der BVB die Tabellenführung beibehalten und als Spitzenreiter in die Winterpause gehen? Und wie hat der Nachwuchs sich beim Premier League International Cup geschlagen?",
+      "url": "https://bvb-kompakt.podigee.io/2009-letztes-topspiel-des-jahres-erste-niederlage-fur-bvb-nachwuchs",
+      "published": "2026-12-20T04:00:00+00:00",
+      "source": "BVB kompakt (WAZ/RN)",
+      "source_id": "pod_bvb_kompakt",
+      "tier": 2,
+      "kind": "podcast",
+      "score": 4.55,
+      "category": "other",
+      "confirmations": [
+        {
+          "source": "BVB kompakt (WAZ/RN)",
+          "url": "https://bvb-kompakt.podigee.io/2009-letztes-topspiel-des-jahres-erste-niederlage-fur-bvb-nachwuchs",
+          "tier": 2
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.8,
+        "confirmation": 0.25,
+        "recency": 0.298,
+        "specificity": 0.2,
+        "relevance": 0.333
+      },
+      "image": "https://images.podigee-cdn.net/0x,sjfrzVgkCQy1uwtj5nVuHw-U4QT1pIxlR99j62m7woS8=/https://main.podigee-cdn.net/uploads/u44972/78d961fb-6352-4613-99af-5acd9300b25f.jpeg"
     },
     {
       "id": "4e03ad8dccb51f84",
@@ -2825,7 +2825,7 @@
       "source_id": "x_skysportde",
       "tier": 2,
       "kind": "x",
-      "score": 4.56,
+      "score": 4.54,
       "category": "other",
       "confirmations": [
         {
@@ -2838,39 +2838,10 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.398,
+        "recency": 0.39,
         "specificity": 0.0,
         "relevance": 0.333
       }
-    },
-    {
-      "id": "c6b566d587c62b32",
-      "title": "Transfer-Absage an den BVB",
-      "summary": "Linus Gechter will die Saison definitiv bei Aufstiegsaspirant Hertha BSC beenden. „Ja, auf jeden Fall. Ich habe diese Saison ein Ziel bei Hertha. Wir haben jede Woche ein Ziel. Wir sind eine (…)",
-      "url": "https://www.fussballtransfers.com/a6372872557094110761-bvb-flirt-trifft-transfer-entscheidung",
-      "published": "2026-12-20T15:27:17+00:00",
-      "source": "fussballtransfers.com",
-      "source_id": "fussballtransfers",
-      "tier": 2,
-      "kind": "rss",
-      "score": 4.55,
-      "category": "transfers",
-      "confirmations": [
-        {
-          "source": "fussballtransfers.com",
-          "url": "https://www.fussballtransfers.com/a6372872557094110761-bvb-flirt-trifft-transfer-entscheidung",
-          "tier": 2
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.7,
-        "confirmation": 0.25,
-        "recency": 0.472,
-        "specificity": 0.2,
-        "relevance": 0.333
-      },
-      "image": "https://assets-de.imgfoot.com/media/cache/1200x675/linus-gechter-2627-2.jpg"
     },
     {
       "id": "ba7d0e6abcfb1e6c",
@@ -2895,10 +2866,39 @@
       "components": {
         "credibility": 1.0,
         "confirmation": 0.25,
-        "recency": 0.209,
+        "recency": 0.205,
         "specificity": 0.0,
         "relevance": 0.0
       }
+    },
+    {
+      "id": "c6b566d587c62b32",
+      "title": "Transfer-Absage an den BVB",
+      "summary": "Linus Gechter will die Saison definitiv bei Aufstiegsaspirant Hertha BSC beenden. „Ja, auf jeden Fall. Ich habe diese Saison ein Ziel bei Hertha. Wir haben jede Woche ein Ziel. Wir sind eine (…)",
+      "url": "https://www.fussballtransfers.com/a6372872557094110761-bvb-flirt-trifft-transfer-entscheidung",
+      "published": "2026-12-20T15:27:17+00:00",
+      "source": "fussballtransfers.com",
+      "source_id": "fussballtransfers",
+      "tier": 2,
+      "kind": "rss",
+      "score": 4.53,
+      "category": "transfers",
+      "confirmations": [
+        {
+          "source": "fussballtransfers.com",
+          "url": "https://www.fussballtransfers.com/a6372872557094110761-bvb-flirt-trifft-transfer-entscheidung",
+          "tier": 2
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.7,
+        "confirmation": 0.25,
+        "recency": 0.463,
+        "specificity": 0.2,
+        "relevance": 0.333
+      },
+      "image": "https://assets-de.imgfoot.com/media/cache/1200x675/linus-gechter-2627-2.jpg"
     },
     {
       "id": "f091ef38e877856c",
@@ -2923,7 +2923,7 @@
       "components": {
         "credibility": 1.0,
         "confirmation": 0.25,
-        "recency": 0.194,
+        "recency": 0.19,
         "specificity": 0.0,
         "relevance": 0.0
       }
@@ -3121,39 +3121,10 @@
       "components": {
         "credibility": 1.0,
         "confirmation": 0.25,
-        "recency": 0.179,
+        "recency": 0.175,
         "specificity": 0.0,
         "relevance": 0.0
       }
-    },
-    {
-      "id": "411f2fccf6bc6b5e",
-      "title": "BVB hat bei Pleite in Leipzig ganz andere Probleme als Schiedsrichter Schröder",
-      "summary": "Der BVB hadert nach dem 0:2 in Leipzig mit Schiedsrichter Schröder. Doch die Niederlage hat andere Gründe – und passt in eine besorgniserregende Statistik.",
-      "url": "https://www.waz.de/sport/borussia-dortmund/article413994960/bvb-hat-bei-pleite-in-leipzig-ganz-andere-probleme-als-schiedsrichter-schroeder.html",
-      "published": "2026-12-20T13:00:00+00:00",
-      "source": "WAZ Sport",
-      "source_id": "waz_sport",
-      "tier": 2,
-      "kind": "rss",
-      "score": 4.47,
-      "category": "other",
-      "confirmations": [
-        {
-          "source": "WAZ Sport",
-          "url": "https://www.waz.de/sport/borussia-dortmund/article413994960/bvb-hat-bei-pleite-in-leipzig-ganz-andere-probleme-als-schiedsrichter-schroeder.html",
-          "tier": 2
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.7,
-        "confirmation": 0.25,
-        "recency": 0.429,
-        "specificity": 0.2,
-        "relevance": 0.333
-      },
-      "image": "https://img.sparknews.funkemedien.de/413995530/413995530_1797766232_v16_9_600.jpeg"
     },
     {
       "id": "b3d92a6a4768151c",
@@ -3178,7 +3149,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.067,
+        "recency": 0.066,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -3194,7 +3165,7 @@
       "source_id": "bsky_schwatzgelb",
       "tier": 4,
       "kind": "rss",
-      "score": 4.41,
+      "score": 4.4,
       "category": "other",
       "confirmations": [
         {
@@ -3207,7 +3178,7 @@
       "components": {
         "credibility": 0.6,
         "confirmation": 0.25,
-        "recency": 0.412,
+        "recency": 0.403,
         "specificity": 0.2,
         "relevance": 0.667
       }
@@ -3222,7 +3193,7 @@
       "source_id": "bulinews_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 4.4,
+      "score": 4.39,
       "category": "other",
       "confirmations": [
         {
@@ -3235,7 +3206,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.228,
+        "recency": 0.224,
         "specificity": 0.2,
         "relevance": 0.667
       },
@@ -3251,7 +3222,7 @@
       "source_id": "bulinews_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 4.4,
+      "score": 4.39,
       "category": "other",
       "confirmations": [
         {
@@ -3264,69 +3235,11 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.227,
-        "specificity": 0.2,
-        "relevance": 0.667
-      },
-      "image": "https://bulinews.com/i/1280/23188.jpg"
-    },
-    {
-      "id": "d674754d85b6c907",
-      "title": "Leipzig – BVB 2:0 | Unwürdiger Auftritt am Geburtstag!",
-      "summary": "Leipzig – BVB 2:0 | Unwürdiger Auftritt am Geburtstag! ⸻ RB Leipzig – BVB 2:0: Borussia Dortmund kassiert eine bittere Bundesliga-Niederlage und kommt mit diesem Ergebnis noch viel zu gut weg. Im BVB-Fazit analysiere ich die erschreckende Leistung, beide Platzverweise und die Gründe für Dortmunds Niederlage in Leipzig. Eure Meinung zum BVB-Auftritt? Ab in die Kommentare! ⸻ 💛 Über diesen Kanal – Die Pöhlerz Die Pöhlerz – euer authentischer Fußball-Kanal mit Leidenschaft, Meinung & Emotion.Hier gi",
-      "url": "https://www.youtube.com/watch?v=-MbaEmXCn10",
-      "published": "2026-12-19T21:08:36+00:00",
-      "source": "Die Pöhlerz (YouTube)",
-      "source_id": "yt_poehlerz",
-      "tier": 4,
-      "kind": "youtube",
-      "score": 4.39,
-      "category": "other",
-      "confirmations": [
-        {
-          "source": "Die Pöhlerz (YouTube)",
-          "url": "https://www.youtube.com/watch?v=-MbaEmXCn10",
-          "tier": 4
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.6,
-        "confirmation": 0.25,
-        "recency": 0.233,
-        "specificity": 0.2,
-        "relevance": 1.0
-      },
-      "image": "https://i.ytimg.com/vi/-MbaEmXCn10/hqdefault.jpg"
-    },
-    {
-      "id": "c5a86c2ed591dd2a",
-      "title": "RB Leipzig chief regrets not signing Joane Gadou before Dortmund move",
-      "summary": "RB Leipzig chief Oliver Mintzlaff has admitted that the club made a mistake by not signing Joane Gadou before Borussia Dortmund snapped up the defender from RB Salzburg.",
-      "url": "https://bulinews.com/leipzig-chief-regrets-failing-sign-joane-gadou-before-dortmund-move?bn_feed_preview=1797710460.05b6e746411eb1c17485f26b90aea00310da8419e6ee433bad5ce2bc2258b7fe",
-      "published": "2026-12-19T20:01:00+00:00",
-      "source": "Bulinews Dortmund",
-      "source_id": "bulinews_bvb",
-      "tier": 2,
-      "kind": "rss",
-      "score": 4.39,
-      "category": "other",
-      "confirmations": [
-        {
-          "source": "Bulinews Dortmund",
-          "url": "https://bulinews.com/leipzig-chief-regrets-failing-sign-joane-gadou-before-dortmund-move?bn_feed_preview=1797710460.05b6e746411eb1c17485f26b90aea00310da8419e6ee433bad5ce2bc2258b7fe",
-          "tier": 2
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.7,
-        "confirmation": 0.25,
         "recency": 0.223,
         "specificity": 0.2,
         "relevance": 0.667
       },
-      "image": "https://bulinews.com/i/1280/23185.jpg"
+      "image": "https://bulinews.com/i/1280/23188.jpg"
     },
     {
       "id": "f96a33d437d0652a",
@@ -3351,10 +3264,68 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.059,
+        "recency": 0.058,
         "specificity": 0.2,
         "relevance": 1.0
       }
+    },
+    {
+      "id": "d674754d85b6c907",
+      "title": "Leipzig – BVB 2:0 | Unwürdiger Auftritt am Geburtstag!",
+      "summary": "Leipzig – BVB 2:0 | Unwürdiger Auftritt am Geburtstag! ⸻ RB Leipzig – BVB 2:0: Borussia Dortmund kassiert eine bittere Bundesliga-Niederlage und kommt mit diesem Ergebnis noch viel zu gut weg. Im BVB-Fazit analysiere ich die erschreckende Leistung, beide Platzverweise und die Gründe für Dortmunds Niederlage in Leipzig. Eure Meinung zum BVB-Auftritt? Ab in die Kommentare! ⸻ 💛 Über diesen Kanal – Die Pöhlerz Die Pöhlerz – euer authentischer Fußball-Kanal mit Leidenschaft, Meinung & Emotion.Hier gi",
+      "url": "https://www.youtube.com/watch?v=-MbaEmXCn10",
+      "published": "2026-12-19T21:08:36+00:00",
+      "source": "Die Pöhlerz (YouTube)",
+      "source_id": "yt_poehlerz",
+      "tier": 4,
+      "kind": "youtube",
+      "score": 4.38,
+      "category": "other",
+      "confirmations": [
+        {
+          "source": "Die Pöhlerz (YouTube)",
+          "url": "https://www.youtube.com/watch?v=-MbaEmXCn10",
+          "tier": 4
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.6,
+        "confirmation": 0.25,
+        "recency": 0.229,
+        "specificity": 0.2,
+        "relevance": 1.0
+      },
+      "image": "https://i.ytimg.com/vi/-MbaEmXCn10/hqdefault.jpg"
+    },
+    {
+      "id": "c5a86c2ed591dd2a",
+      "title": "RB Leipzig chief regrets not signing Joane Gadou before Dortmund move",
+      "summary": "RB Leipzig chief Oliver Mintzlaff has admitted that the club made a mistake by not signing Joane Gadou before Borussia Dortmund snapped up the defender from RB Salzburg.",
+      "url": "https://bulinews.com/leipzig-chief-regrets-failing-sign-joane-gadou-before-dortmund-move?bn_feed_preview=1797710460.05b6e746411eb1c17485f26b90aea00310da8419e6ee433bad5ce2bc2258b7fe",
+      "published": "2026-12-19T20:01:00+00:00",
+      "source": "Bulinews Dortmund",
+      "source_id": "bulinews_bvb",
+      "tier": 2,
+      "kind": "rss",
+      "score": 4.38,
+      "category": "other",
+      "confirmations": [
+        {
+          "source": "Bulinews Dortmund",
+          "url": "https://bulinews.com/leipzig-chief-regrets-failing-sign-joane-gadou-before-dortmund-move?bn_feed_preview=1797710460.05b6e746411eb1c17485f26b90aea00310da8419e6ee433bad5ce2bc2258b7fe",
+          "tier": 2
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.7,
+        "confirmation": 0.25,
+        "recency": 0.219,
+        "specificity": 0.2,
+        "relevance": 0.667
+      },
+      "image": "https://bulinews.com/i/1280/23185.jpg"
     },
     {
       "id": "69e603a3c87a94b0",
@@ -3366,7 +3337,7 @@
       "source_id": "x_skysportde",
       "tier": 2,
       "kind": "x",
-      "score": 4.39,
+      "score": 4.38,
       "category": "other",
       "confirmations": [
         {
@@ -3379,7 +3350,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.215,
+        "recency": 0.211,
         "specificity": 0.2,
         "relevance": 0.333
       }
@@ -3407,7 +3378,7 @@
       "components": {
         "credibility": 0.6,
         "confirmation": 0.25,
-        "recency": 0.22,
+        "recency": 0.215,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -3436,44 +3407,10 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.031,
+        "recency": 0.03,
         "specificity": 0.2,
         "relevance": 0.667
       }
-    },
-    {
-      "id": "1738ce52e34634ff",
-      "title": "Confirmed lineups: RB Leipzig vs. Borussia Dortmund",
-      "summary": "RB Leipzig and Borussia Dortmund have announced their starting lineups ahead of Saturday's Bundesliga clash at the Red Bull Arena.",
-      "url": "https://bulinews.com/confirmed-lineups-leipzig-borussia-dortmund?bn_feed_preview=1797697800.3e33f98f068fe3cc1c8c2b92343f07ce43a48eb74fbff827d85dbe7f5ea87fe5",
-      "published": "2026-12-19T16:30:00+00:00",
-      "source": "Bulinews Dortmund",
-      "source_id": "bulinews_bvb",
-      "tier": 2,
-      "kind": "rss",
-      "score": 4.33,
-      "category": "other",
-      "confirmations": [
-        {
-          "source": "Bulinews Dortmund",
-          "url": "https://bulinews.com/confirmed-lineups-leipzig-borussia-dortmund?bn_feed_preview=1797697800.3e33f98f068fe3cc1c8c2b92343f07ce43a48eb74fbff827d85dbe7f5ea87fe5",
-          "tier": 2
-        },
-        {
-          "source": "Bulinews Dortmund",
-          "url": "https://bulinews.com/confirmed-lineups-borussia-dortmund-augsburg-1",
-          "tier": 2
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.7,
-        "confirmation": 0.25,
-        "recency": 0.195,
-        "specificity": 0.2,
-        "relevance": 0.667
-      },
-      "image": "https://bulinews.com/i/1280/23171.jpg"
     },
     {
       "id": "4acfd797182aabce",
@@ -3498,7 +3435,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.028,
+        "recency": 0.027,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -3532,6 +3469,40 @@
         "relevance": 0.667
       },
       "image": "https://cdn.prod.www.11freunde.de/images/50aea18d-ad98-4542-94fd-5e80d07dac81_w1320_r1.778_fpx49_fpy48.png"
+    },
+    {
+      "id": "1738ce52e34634ff",
+      "title": "Confirmed lineups: RB Leipzig vs. Borussia Dortmund",
+      "summary": "RB Leipzig and Borussia Dortmund have announced their starting lineups ahead of Saturday's Bundesliga clash at the Red Bull Arena.",
+      "url": "https://bulinews.com/confirmed-lineups-leipzig-borussia-dortmund?bn_feed_preview=1797697800.3e33f98f068fe3cc1c8c2b92343f07ce43a48eb74fbff827d85dbe7f5ea87fe5",
+      "published": "2026-12-19T16:30:00+00:00",
+      "source": "Bulinews Dortmund",
+      "source_id": "bulinews_bvb",
+      "tier": 2,
+      "kind": "rss",
+      "score": 4.32,
+      "category": "other",
+      "confirmations": [
+        {
+          "source": "Bulinews Dortmund",
+          "url": "https://bulinews.com/confirmed-lineups-leipzig-borussia-dortmund?bn_feed_preview=1797697800.3e33f98f068fe3cc1c8c2b92343f07ce43a48eb74fbff827d85dbe7f5ea87fe5",
+          "tier": 2
+        },
+        {
+          "source": "Bulinews Dortmund",
+          "url": "https://bulinews.com/confirmed-lineups-borussia-dortmund-augsburg-1",
+          "tier": 2
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.7,
+        "confirmation": 0.25,
+        "recency": 0.191,
+        "specificity": 0.2,
+        "relevance": 0.667
+      },
+      "image": "https://bulinews.com/i/1280/23171.jpg"
     },
     {
       "id": "bb41a4698dbaa116",
@@ -3704,35 +3675,6 @@
       "image": "https://bulinews.com/i/1280/23071.jpg"
     },
     {
-      "id": "46d34e6072b7e319",
-      "title": "Dortmund reach full agreement to extend contract of Man United-linked key defender",
-      "summary": "Sky Germany reports that Borussia Dortmund have reached a breakthrough in their contract talks with Waldemar Anton.",
-      "url": "https://bulinews.com/dortmund-reach-full-agreement-extend-contract-man-united-linked-key-defender?bn_feed_preview=1797420600.0930e23a9e17697356802bd2571e1e4803dba215dca1609d9bd2cfb189cea629",
-      "published": "2026-12-16T11:30:00+00:00",
-      "source": "Bulinews Dortmund",
-      "source_id": "bulinews_bvb",
-      "tier": 2,
-      "kind": "rss",
-      "score": 4.3,
-      "category": "other",
-      "confirmations": [
-        {
-          "source": "Bulinews Dortmund",
-          "url": "https://bulinews.com/dortmund-reach-full-agreement-extend-contract-man-united-linked-key-defender?bn_feed_preview=1797420600.0930e23a9e17697356802bd2571e1e4803dba215dca1609d9bd2cfb189cea629",
-          "tier": 2
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.7,
-        "confirmation": 0.25,
-        "recency": 0.01,
-        "specificity": 0.2,
-        "relevance": 1.0
-      },
-      "image": "https://bulinews.com/i/1280/23065.jpg"
-    },
-    {
       "id": "fc7ee24570c8e9b4",
       "title": "RN-Analyse: BVB beim 4:2 gegen Augsburg erst überragend, dann fahrlässig",
       "summary": "DORTMUND, 12.12.26: Der BVB präsentiert sich gegen den FC Augsburg erst überragend, dann fahrlässig. Die Video-Analyse zum 4:2-Sieg. 🚨 Jetzt BVB-Abo sichern - nur ein Euro für acht Wochen: https://www.ruhrnachrichten.de/bvb 📱 Besucht uns auf unseren anderen Kanälen: Facebook: https://www.facebook.com/BVB.News/ Instagram: https://www.instagram.com/rnbvb/ X: https://twitter.com/RNBVB #bvb #rnbvb #borussiadortmund #borussia #dortmund #fussball #bvbvideo #bvbvideos",
@@ -3876,6 +3818,35 @@
         "relevance": 0.667
       },
       "image": "https://images.sportschau.de/image/65d0b513-ab2e-4806-9258-3da64e0fac83/AAABolzgk1M/AAABnSSvrFg/16x9-big/bvb-jubel-212.jpg?width=1920"
+    },
+    {
+      "id": "46d34e6072b7e319",
+      "title": "Dortmund reach full agreement to extend contract of Man United-linked key defender",
+      "summary": "Sky Germany reports that Borussia Dortmund have reached a breakthrough in their contract talks with Waldemar Anton.",
+      "url": "https://bulinews.com/dortmund-reach-full-agreement-extend-contract-man-united-linked-key-defender?bn_feed_preview=1797420600.0930e23a9e17697356802bd2571e1e4803dba215dca1609d9bd2cfb189cea629",
+      "published": "2026-12-16T11:30:00+00:00",
+      "source": "Bulinews Dortmund",
+      "source_id": "bulinews_bvb",
+      "tier": 2,
+      "kind": "rss",
+      "score": 4.29,
+      "category": "other",
+      "confirmations": [
+        {
+          "source": "Bulinews Dortmund",
+          "url": "https://bulinews.com/dortmund-reach-full-agreement-extend-contract-man-united-linked-key-defender?bn_feed_preview=1797420600.0930e23a9e17697356802bd2571e1e4803dba215dca1609d9bd2cfb189cea629",
+          "tier": 2
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.7,
+        "confirmation": 0.25,
+        "recency": 0.01,
+        "specificity": 0.2,
+        "relevance": 1.0
+      },
+      "image": "https://bulinews.com/i/1280/23065.jpg"
     },
     {
       "id": "72b96b8100348d30",
@@ -4216,7 +4187,7 @@
       "components": {
         "credibility": 0.9,
         "confirmation": 0.25,
-        "recency": 0.076,
+        "recency": 0.075,
         "specificity": 0.0,
         "relevance": 0.333
       },
@@ -4232,7 +4203,7 @@
       "source_id": "rn_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 4.25,
+      "score": 4.24,
       "category": "other",
       "confirmations": [
         {
@@ -4245,7 +4216,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.144,
+        "recency": 0.141,
         "specificity": 0.2,
         "relevance": 0.333
       },
@@ -4274,7 +4245,7 @@
       "components": {
         "credibility": 0.9,
         "confirmation": 0.25,
-        "recency": 0.062,
+        "recency": 0.061,
         "specificity": 0.0,
         "relevance": 0.333
       },
@@ -4290,7 +4261,7 @@
       "source_id": "x_skysportde",
       "tier": 2,
       "kind": "x",
-      "score": 4.2,
+      "score": 4.19,
       "category": "other",
       "confirmations": [
         {
@@ -4303,39 +4274,10 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.22,
+        "recency": 0.216,
         "specificity": 0.0,
         "relevance": 0.333
       }
-    },
-    {
-      "id": "ecb52c01ad6cee5f",
-      "title": "BVB seit 2021 sieglos in Leipzig – fällt jetzt der Fluch? | VORSPIEL",
-      "summary": "BVB seit 2021 sieglos in Leipzig – fällt jetzt der Fluch? | VORSPIEL ⸻ RB Leipzig gegen Borussia Dortmund – auf den BVB wartet ein echtes Topspiel in der Bundesliga! Im Pöhlerz-Vorspiel analysiere ich Leipzigs Heimstärke, die personelle Ausgangslage, die mögliche BVB-Aufstellung und die entscheidenden Faktoren für einen Auswärtssieg. Was traut ihr dem BVB in Leipzig zu? 🖤💛 ⸻ 💛 Über diesen Kanal – Die Pöhlerz Die Pöhlerz – euer authentischer Fußball-Kanal mit Leidenschaft, Meinung & Emotion.Hier ",
-      "url": "https://www.youtube.com/watch?v=B2RGZF7O0tc",
-      "published": "2026-12-17T16:00:20+00:00",
-      "source": "Die Pöhlerz (YouTube)",
-      "source_id": "yt_poehlerz",
-      "tier": 4,
-      "kind": "youtube",
-      "score": 4.19,
-      "category": "matchday",
-      "confirmations": [
-        {
-          "source": "Die Pöhlerz (YouTube)",
-          "url": "https://www.youtube.com/watch?v=B2RGZF7O0tc",
-          "tier": 4
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.6,
-        "confirmation": 0.25,
-        "recency": 0.03,
-        "specificity": 0.4,
-        "relevance": 1.0
-      },
-      "image": "https://i.ytimg.com/vi/B2RGZF7O0tc/hqdefault.jpg"
     },
     {
       "id": "ca4bbd65e9724ec0",
@@ -4360,38 +4302,39 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.218,
+        "recency": 0.214,
         "specificity": 0.0,
         "relevance": 0.333
       }
     },
     {
-      "id": "a37853ae544e4dcc",
-      "title": "Harmlose erste Hälfte vom BVB - Leipzig unterhaltsam!🔥⚽ https://t.co/m7BZB5q5SH",
-      "summary": "Harmlose erste Hälfte vom BVB - Leipzig unterhaltsam!🔥⚽ https://t.co/m7BZB5q5SH",
-      "url": "https://x.com/SkySportDE",
-      "published": "2026-12-19T18:21:42+00:00",
-      "source": "Sky Sport News DE",
-      "source_id": "x_skysportde",
-      "tier": 2,
-      "kind": "x",
+      "id": "ecb52c01ad6cee5f",
+      "title": "BVB seit 2021 sieglos in Leipzig – fällt jetzt der Fluch? | VORSPIEL",
+      "summary": "BVB seit 2021 sieglos in Leipzig – fällt jetzt der Fluch? | VORSPIEL ⸻ RB Leipzig gegen Borussia Dortmund – auf den BVB wartet ein echtes Topspiel in der Bundesliga! Im Pöhlerz-Vorspiel analysiere ich Leipzigs Heimstärke, die personelle Ausgangslage, die mögliche BVB-Aufstellung und die entscheidenden Faktoren für einen Auswärtssieg. Was traut ihr dem BVB in Leipzig zu? 🖤💛 ⸻ 💛 Über diesen Kanal – Die Pöhlerz Die Pöhlerz – euer authentischer Fußball-Kanal mit Leidenschaft, Meinung & Emotion.Hier ",
+      "url": "https://www.youtube.com/watch?v=B2RGZF7O0tc",
+      "published": "2026-12-17T16:00:20+00:00",
+      "source": "Die Pöhlerz (YouTube)",
+      "source_id": "yt_poehlerz",
+      "tier": 4,
+      "kind": "youtube",
       "score": 4.18,
-      "category": "other",
+      "category": "matchday",
       "confirmations": [
         {
-          "source": "Sky Sport News DE",
-          "url": "https://x.com/SkySportDE",
-          "tier": 2
+          "source": "Die Pöhlerz (YouTube)",
+          "url": "https://www.youtube.com/watch?v=B2RGZF7O0tc",
+          "tier": 4
         }
       ],
       "confirmation_count": 1,
       "components": {
-        "credibility": 0.8,
+        "credibility": 0.6,
         "confirmation": 0.25,
-        "recency": 0.21,
-        "specificity": 0.0,
-        "relevance": 0.333
-      }
+        "recency": 0.03,
+        "specificity": 0.4,
+        "relevance": 1.0
+      },
+      "image": "https://i.ytimg.com/vi/B2RGZF7O0tc/hqdefault.jpg"
     },
     {
       "id": "dd451746c2b1f3f2",
@@ -4416,11 +4359,39 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.008,
+        "recency": 0.007,
         "specificity": 0.4,
         "relevance": 0.333
       },
       "image": "https://images.podigee-cdn.net/0x,svEkusyvzR4rVeK9KS7RLYi0qNZOiqsugPMvXNlWr018=/https://main.podigee-cdn.net/uploads/u43587/c1264a13-d6e9-49a2-864e-122745c335b3.jpeg"
+    },
+    {
+      "id": "a37853ae544e4dcc",
+      "title": "Harmlose erste Hälfte vom BVB - Leipzig unterhaltsam!🔥⚽ https://t.co/m7BZB5q5SH",
+      "summary": "Harmlose erste Hälfte vom BVB - Leipzig unterhaltsam!🔥⚽ https://t.co/m7BZB5q5SH",
+      "url": "https://x.com/SkySportDE",
+      "published": "2026-12-19T18:21:42+00:00",
+      "source": "Sky Sport News DE",
+      "source_id": "x_skysportde",
+      "tier": 2,
+      "kind": "x",
+      "score": 4.17,
+      "category": "other",
+      "confirmations": [
+        {
+          "source": "Sky Sport News DE",
+          "url": "https://x.com/SkySportDE",
+          "tier": 2
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.8,
+        "confirmation": 0.25,
+        "recency": 0.205,
+        "specificity": 0.0,
+        "relevance": 0.333
+      }
     },
     {
       "id": "688269aee1c15d0d",
@@ -4530,7 +4501,7 @@
       "components": {
         "credibility": 0.5,
         "confirmation": 0.25,
-        "recency": 0.174,
+        "recency": 0.17,
         "specificity": 0.4,
         "relevance": 1.0
       },
@@ -4617,7 +4588,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.075,
+        "recency": 0.074,
         "specificity": 0.2,
         "relevance": 0.667
       },
@@ -4646,7 +4617,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.061,
+        "recency": 0.06,
         "specificity": 0.2,
         "relevance": 0.333
       }
@@ -4719,7 +4690,7 @@
       "source_id": "bvbbuzz",
       "tier": 4,
       "kind": "rss",
-      "score": 4.05,
+      "score": 4.04,
       "category": "other",
       "confirmations": [
         {
@@ -4732,7 +4703,7 @@
       "components": {
         "credibility": 0.5,
         "confirmation": 0.25,
-        "recency": 0.136,
+        "recency": 0.133,
         "specificity": 0.4,
         "relevance": 1.0
       },
@@ -4748,7 +4719,7 @@
       "source_id": "waz_sport",
       "tier": 2,
       "kind": "rss",
-      "score": 4.05,
+      "score": 4.04,
       "category": "other",
       "confirmations": [
         {
@@ -4761,7 +4732,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.219,
+        "recency": 0.215,
         "specificity": 0.2,
         "relevance": 0.333
       },
@@ -4777,7 +4748,7 @@
       "source_id": "fussballtransfers",
       "tier": 2,
       "kind": "rss",
-      "score": 4.03,
+      "score": 4.02,
       "category": "other",
       "confirmations": [
         {
@@ -4790,7 +4761,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.211,
+        "recency": 0.207,
         "specificity": 0.2,
         "relevance": 0.333
       },
@@ -4819,7 +4790,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.033,
+        "recency": 0.032,
         "specificity": 0.2,
         "relevance": 0.667
       },
@@ -4835,7 +4806,7 @@
       "source_id": "bulinews_bvb",
       "tier": 2,
       "kind": "rss",
-      "score": 4.0,
+      "score": 3.99,
       "category": "other",
       "confirmations": [
         {
@@ -4848,7 +4819,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.027,
+        "recency": 0.026,
         "specificity": 0.2,
         "relevance": 0.667
       },
@@ -4877,7 +4848,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.004,
+        "recency": 0.003,
         "specificity": 0.2,
         "relevance": 0.333
       },
@@ -5373,35 +5344,6 @@
       }
     },
     {
-      "id": "17af25703bac1419",
-      "title": "Squad update for Borussia Dortmund ahead of RB Leipzig clash in the Bundesliga",
-      "summary": "The BVB are boosted by the return of two first-team stars!",
-      "url": "https://bvbbuzz.com/squad-update-for-borussia-dortmund-ahead-of-rb-leipzig-clash-in-the-bundesliga-01ma79db1b0x?utm_source=RSS",
-      "published": "2026-12-19T14:27:23+00:00",
-      "source": "BVB Buzz",
-      "source_id": "bvbbuzz",
-      "tier": 4,
-      "kind": "rss",
-      "score": 3.94,
-      "category": "other",
-      "confirmations": [
-        {
-          "source": "BVB Buzz",
-          "url": "https://bvbbuzz.com/squad-update-for-borussia-dortmund-ahead-of-rb-leipzig-clash-in-the-bundesliga-01ma79db1b0x?utm_source=RSS",
-          "tier": 4
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.5,
-        "confirmation": 0.25,
-        "recency": 0.18,
-        "specificity": 0.2,
-        "relevance": 1.0
-      },
-      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4478,h_2518,x_0,y_219/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/395/01ma79hda9gf30x8tndc.jpg"
-    },
-    {
       "id": "994985b7001443d2",
       "title": "Borussia gegen FCA: Lummerland zu Gast beim BVB",
       "summary": "Wer wird am Samstag die Fäden in der Hand halten? Im Westfalenstadion treffen die beiden Puppenspieler Niko Kovac und Manuel Baum mit ihren Mannschaften aufeinander. Die Bühne ist hergerichtet und vielleicht werden die Standards den Ausschlag geben.",
@@ -5663,11 +5605,11 @@
       "image": "https://i.ytimg.com/vi/x1_-7TaNUi4/hqdefault.jpg"
     },
     {
-      "id": "408edab8cac422b3",
-      "title": "RB Leipzig vs Borussia Dortmund Head-To-Head: How the rivals fared in their last 5 meetings?",
-      "summary": "The BVB have struggled to beat Leipzig in recent times!",
-      "url": "https://bvbbuzz.com/rb-leipzig-vs-borussia-dortmund-head-to-head-how-the-rivals-fared-in-their-last-5-meetings-01ma782r23dd?utm_source=RSS",
-      "published": "2026-12-19T13:51:27+00:00",
+      "id": "17af25703bac1419",
+      "title": "Squad update for Borussia Dortmund ahead of RB Leipzig clash in the Bundesliga",
+      "summary": "The BVB are boosted by the return of two first-team stars!",
+      "url": "https://bvbbuzz.com/squad-update-for-borussia-dortmund-ahead-of-rb-leipzig-clash-in-the-bundesliga-01ma79db1b0x?utm_source=RSS",
+      "published": "2026-12-19T14:27:23+00:00",
       "source": "BVB Buzz",
       "source_id": "bvbbuzz",
       "tier": 4,
@@ -5677,7 +5619,7 @@
       "confirmations": [
         {
           "source": "BVB Buzz",
-          "url": "https://bvbbuzz.com/rb-leipzig-vs-borussia-dortmund-head-to-head-how-the-rivals-fared-in-their-last-5-meetings-01ma782r23dd?utm_source=RSS",
+          "url": "https://bvbbuzz.com/squad-update-for-borussia-dortmund-ahead-of-rb-leipzig-clash-in-the-bundesliga-01ma79db1b0x?utm_source=RSS",
           "tier": 4
         }
       ],
@@ -5685,11 +5627,11 @@
       "components": {
         "credibility": 0.5,
         "confirmation": 0.25,
-        "recency": 0.176,
+        "recency": 0.177,
         "specificity": 0.2,
         "relevance": 1.0
       },
-      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4532,h_2549,x_0,y_222/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/395/01ma784g3zkgr8tqt5eg.jpg"
+      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4478,h_2518,x_0,y_219/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/395/01ma79hda9gf30x8tndc.jpg"
     },
     {
       "id": "3e9ad21d9af7e811",
@@ -5807,6 +5749,35 @@
       }
     },
     {
+      "id": "408edab8cac422b3",
+      "title": "RB Leipzig vs Borussia Dortmund Head-To-Head: How the rivals fared in their last 5 meetings?",
+      "summary": "The BVB have struggled to beat Leipzig in recent times!",
+      "url": "https://bvbbuzz.com/rb-leipzig-vs-borussia-dortmund-head-to-head-how-the-rivals-fared-in-their-last-5-meetings-01ma782r23dd?utm_source=RSS",
+      "published": "2026-12-19T13:51:27+00:00",
+      "source": "BVB Buzz",
+      "source_id": "bvbbuzz",
+      "tier": 4,
+      "kind": "rss",
+      "score": 3.92,
+      "category": "other",
+      "confirmations": [
+        {
+          "source": "BVB Buzz",
+          "url": "https://bvbbuzz.com/rb-leipzig-vs-borussia-dortmund-head-to-head-how-the-rivals-fared-in-their-last-5-meetings-01ma782r23dd?utm_source=RSS",
+          "tier": 4
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.5,
+        "confirmation": 0.25,
+        "recency": 0.173,
+        "specificity": 0.2,
+        "relevance": 1.0
+      },
+      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4532,h_2549,x_0,y_222/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/395/01ma784g3zkgr8tqt5eg.jpg"
+    },
+    {
       "id": "298c9e86882bb202",
       "title": "RB Leipzig vs Borussia Dortmund Preview: BVB's last game of the year!",
       "summary": "The Black and Yellow close out a memorable 2026 away to Leipzig!",
@@ -5829,7 +5800,7 @@
       "components": {
         "credibility": 0.5,
         "confirmation": 0.25,
-        "recency": 0.069,
+        "recency": 0.068,
         "specificity": 0.4,
         "relevance": 1.0
       },
@@ -5858,7 +5829,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.026,
+        "recency": 0.025,
         "specificity": 0.4,
         "relevance": 0.0
       }
@@ -5893,35 +5864,6 @@
       "image": "https://bulinews.com/i/1280/23083.jpg"
     },
     {
-      "id": "68853216515ebb3d",
-      "title": "Comment Thread: Dortmund Close Out 2026 vs RB Leipzig",
-      "summary": "When: 12:30 PM EST Where: Red Bull Arena, Leipzig, Germany How: USA: Fandango, Peacock (es). Everywhere else see here. Here are the rules: No spam. I have no interest in whatever crypto scheme you’re shilling. You will be banned. Exercise common sense. We allow profanity, adult humor, and other forms of crudeness within reason, but of course there are [&#8230;]",
-      "url": "https://www.fearthewall.com/bvb-league/25662/comment-thread-dortmund-close-out-2026-vs-rb-leipzig",
-      "published": "2026-12-19T15:41:33+00:00",
-      "source": "Fear The Wall",
-      "source_id": "fearthewall",
-      "tier": 4,
-      "kind": "rss",
-      "score": 3.84,
-      "category": "other",
-      "confirmations": [
-        {
-          "source": "Fear The Wall",
-          "url": "https://www.fearthewall.com/bvb-league/25662/comment-thread-dortmund-close-out-2026-vs-rb-leipzig",
-          "tier": 4
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.6,
-        "confirmation": 0.25,
-        "recency": 0.189,
-        "specificity": 0.4,
-        "relevance": 0.333
-      },
-      "image": "https://platform.fearthewall.com/wp-content/uploads/sites/79/2026/12/gettyimages-2307759171.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
       "id": "3f49cdc2cc4470c4",
       "title": "3 reasons why Borussia Dortmund can beat RB Leipzig",
       "summary": "The BVB play their final game of 2026!",
@@ -5951,6 +5893,35 @@
       "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4176,h_2349,x_0,y_402/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/395/01ma1yvd08bttz1659jf.jpg"
     },
     {
+      "id": "68853216515ebb3d",
+      "title": "Comment Thread: Dortmund Close Out 2026 vs RB Leipzig",
+      "summary": "When: 12:30 PM EST Where: Red Bull Arena, Leipzig, Germany How: USA: Fandango, Peacock (es). Everywhere else see here. Here are the rules: No spam. I have no interest in whatever crypto scheme you’re shilling. You will be banned. Exercise common sense. We allow profanity, adult humor, and other forms of crudeness within reason, but of course there are [&#8230;]",
+      "url": "https://www.fearthewall.com/bvb-league/25662/comment-thread-dortmund-close-out-2026-vs-rb-leipzig",
+      "published": "2026-12-19T15:41:33+00:00",
+      "source": "Fear The Wall",
+      "source_id": "fearthewall",
+      "tier": 4,
+      "kind": "rss",
+      "score": 3.83,
+      "category": "other",
+      "confirmations": [
+        {
+          "source": "Fear The Wall",
+          "url": "https://www.fearthewall.com/bvb-league/25662/comment-thread-dortmund-close-out-2026-vs-rb-leipzig",
+          "tier": 4
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.6,
+        "confirmation": 0.25,
+        "recency": 0.185,
+        "specificity": 0.4,
+        "relevance": 0.333
+      },
+      "image": "https://platform.fearthewall.com/wp-content/uploads/sites/79/2026/12/gettyimages-2307759171.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
       "id": "963c60f36207e5a2",
       "title": "3 reasons why Borussia Dortmund cannot underestimate RB Leipzig",
       "summary": "The BVB have a terrible record against Leipzig in recent times!",
@@ -5973,7 +5944,7 @@
       "components": {
         "credibility": 0.5,
         "confirmation": 0.25,
-        "recency": 0.125,
+        "recency": 0.122,
         "specificity": 0.2,
         "relevance": 1.0
       },
@@ -6117,7 +6088,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.072,
+        "recency": 0.071,
         "specificity": 0.2,
         "relevance": 0.333
       },
@@ -6175,7 +6146,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.059,
+        "recency": 0.058,
         "specificity": 0.2,
         "relevance": 0.0
       }
@@ -6203,68 +6174,11 @@
       "components": {
         "credibility": 0.6,
         "confirmation": 0.25,
-        "recency": 0.076,
+        "recency": 0.074,
         "specificity": 0.2,
         "relevance": 0.667
       },
       "image": "https://platform.fearthewall.com/wp-content/uploads/sites/79/2025/10/gettyimages-2239163476.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "ac2f81b8df72d547",
-      "title": "MOTM Poll: Disasterous Night as BVB Suffer Multiple Red Cards and a 2-0 Defeat",
-      "summary": "Before this game, I was probably more nervous than I was against the game against Bayern. It’s true that Leipzig’s form going into this game wasn’t anything to write home about, but nontheless, Martin Demichelis’ side had scored four goals on average at home this year, making Leipzig the most scoring team in the league. [&#8230;]",
-      "url": "https://www.fearthewall.com/bvb-league/25668/motm-poll-disasterous-night-as-bvb-suffer-multiple-red-cards-and-a-2-0-defeat",
-      "published": "2026-12-19T21:11:29+00:00",
-      "source": "Fear The Wall",
-      "source_id": "fearthewall",
-      "tier": 4,
-      "kind": "rss",
-      "score": 3.73,
-      "category": "other",
-      "confirmations": [
-        {
-          "source": "Fear The Wall",
-          "url": "https://www.fearthewall.com/bvb-league/25668/motm-poll-disasterous-night-as-bvb-suffer-multiple-red-cards-and-a-2-0-defeat",
-          "tier": 4
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.6,
-        "confirmation": 0.25,
-        "recency": 0.234,
-        "specificity": 0.2,
-        "relevance": 0.333
-      },
-      "image": "https://platform.fearthewall.com/wp-content/uploads/sites/79/2026/12/gettyimages-2309957349.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "16d025de77cd925a",
-      "title": "Gewohnte Tristesse in #Leipzig: Unsere #Kurvenfotos vom heutigen Auswärtsspiel des #BVB bei #RBLeipzig 📸. #RBLBVB #BVB",
-      "summary": "Gewohnte Tristesse in #Leipzig: Unsere #Kurvenfotos vom heutigen Auswärtsspiel des #BVB bei #RBLeipzig 📸. #RBLBVB #BVB",
-      "url": "https://bsky.app/profile/schwatzgelb.de/post/3n52gk23p7c2n",
-      "published": "2026-12-19T21:15:00+00:00",
-      "source": "Schwatzgelb (Bluesky)",
-      "source_id": "bsky_schwatzgelb",
-      "tier": 4,
-      "kind": "rss",
-      "score": 3.73,
-      "category": "other",
-      "confirmations": [
-        {
-          "source": "Schwatzgelb (Bluesky)",
-          "url": "https://bsky.app/profile/schwatzgelb.de/post/3n52gk23p7c2n",
-          "tier": 4
-        }
-      ],
-      "confirmation_count": 1,
-      "components": {
-        "credibility": 0.6,
-        "confirmation": 0.25,
-        "recency": 0.234,
-        "specificity": 0.2,
-        "relevance": 0.333
-      }
     },
     {
       "id": "1b833c5f032f820b",
@@ -6289,7 +6203,64 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.06,
+        "recency": 0.059,
+        "specificity": 0.2,
+        "relevance": 0.333
+      }
+    },
+    {
+      "id": "ac2f81b8df72d547",
+      "title": "MOTM Poll: Disasterous Night as BVB Suffer Multiple Red Cards and a 2-0 Defeat",
+      "summary": "Before this game, I was probably more nervous than I was against the game against Bayern. It’s true that Leipzig’s form going into this game wasn’t anything to write home about, but nontheless, Martin Demichelis’ side had scored four goals on average at home this year, making Leipzig the most scoring team in the league. [&#8230;]",
+      "url": "https://www.fearthewall.com/bvb-league/25668/motm-poll-disasterous-night-as-bvb-suffer-multiple-red-cards-and-a-2-0-defeat",
+      "published": "2026-12-19T21:11:29+00:00",
+      "source": "Fear The Wall",
+      "source_id": "fearthewall",
+      "tier": 4,
+      "kind": "rss",
+      "score": 3.72,
+      "category": "other",
+      "confirmations": [
+        {
+          "source": "Fear The Wall",
+          "url": "https://www.fearthewall.com/bvb-league/25668/motm-poll-disasterous-night-as-bvb-suffer-multiple-red-cards-and-a-2-0-defeat",
+          "tier": 4
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.6,
+        "confirmation": 0.25,
+        "recency": 0.229,
+        "specificity": 0.2,
+        "relevance": 0.333
+      },
+      "image": "https://platform.fearthewall.com/wp-content/uploads/sites/79/2026/12/gettyimages-2309957349.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "16d025de77cd925a",
+      "title": "Gewohnte Tristesse in #Leipzig: Unsere #Kurvenfotos vom heutigen Auswärtsspiel des #BVB bei #RBLeipzig 📸. #RBLBVB #BVB",
+      "summary": "Gewohnte Tristesse in #Leipzig: Unsere #Kurvenfotos vom heutigen Auswärtsspiel des #BVB bei #RBLeipzig 📸. #RBLBVB #BVB",
+      "url": "https://bsky.app/profile/schwatzgelb.de/post/3n52gk23p7c2n",
+      "published": "2026-12-19T21:15:00+00:00",
+      "source": "Schwatzgelb (Bluesky)",
+      "source_id": "bsky_schwatzgelb",
+      "tier": 4,
+      "kind": "rss",
+      "score": 3.72,
+      "category": "other",
+      "confirmations": [
+        {
+          "source": "Schwatzgelb (Bluesky)",
+          "url": "https://bsky.app/profile/schwatzgelb.de/post/3n52gk23p7c2n",
+          "tier": 4
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.6,
+        "confirmation": 0.25,
+        "recency": 0.229,
         "specificity": 0.2,
         "relevance": 0.333
       }
@@ -6317,7 +6288,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.032,
+        "recency": 0.031,
         "specificity": 0.2,
         "relevance": 0.333
       }
@@ -6345,7 +6316,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.032,
+        "recency": 0.031,
         "specificity": 0.2,
         "relevance": 0.333
       }
@@ -6373,7 +6344,7 @@
       "components": {
         "credibility": 0.8,
         "confirmation": 0.25,
-        "recency": 0.012,
+        "recency": 0.011,
         "specificity": 0.2,
         "relevance": 0.0
       }
@@ -6520,6 +6491,34 @@
       }
     },
     {
+      "id": "4e21ada182dd0e29",
+      "title": "Kein Kontakt zwischen den Klubs: BVB legt Roméo Ritter bei Wechsel zu Schalke keine Steine in den Weg - Tribuna.com",
+      "summary": "Kein Kontakt zwischen den Klubs: BVB legt Roméo Ritter bei Wechsel zu Schalke keine Steine in den Weg &nbsp;&nbsp; Tribuna.com",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQUZPdDBzRkp4UFdyWGg1TGVsOFVsNkFQUm0zRkZGMzZyd3FJZE1mc2FJdXJtSmlHWnQwenViLTlUTXg5UFBjYklRWWkxejhoZGRwMHlkSUx5M2hNekYyQk9lSlBsbkRuRjAxelVTUVJ5cnVVb2ptR21TYkRjd2pfZjMtVHAyblRaMnJUbmtrWlVZSkxZV0JYWlpiX3hQUWhkQzlOZ19qU3Z1SFdYRHUydGRVb2RUXzUyX2hhUkxIUENGcGxuQzIwb9IBzgFBVV95cUxPRE90UG00ODZGNk8wbElZUXlZa253VG11eVZqSTlzVGRDX1l4dFVJQ0UyNTBqM0txYTAxMVNuOXAtb19ER0REbnZWeFZhdVBYTFZyVm5IeHZLZXpMRnplSlQ2UXI5VTRyc2prZmh4MFVSOUpPZ3F4QWlJWTIyb3VzMUZNU2RVN2FpM2dxZkxscmtCUUlkMlFWZkF5YU10UUY0RXJkR3FCYVdpVjE2ZWM1dU82RlcwVGQ5di1qV1lKNTN5bGV1R0o2T2pYakswZw?oc=5",
+      "published": "2026-12-16T09:58:00+00:00",
+      "source": "Insider-Radar Berger",
+      "source_id": "gnews_berger",
+      "tier": 1,
+      "kind": "rss",
+      "score": 3.63,
+      "category": "transfers",
+      "confirmations": [
+        {
+          "source": "Insider-Radar Berger",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQUZPdDBzRkp4UFdyWGg1TGVsOFVsNkFQUm0zRkZGMzZyd3FJZE1mc2FJdXJtSmlHWnQwenViLTlUTXg5UFBjYklRWWkxejhoZGRwMHlkSUx5M2hNekYyQk9lSlBsbkRuRjAxelVTUVJ5cnVVb2ptR21TYkRjd2pfZjMtVHAyblRaMnJUbmtrWlVZSkxZV0JYWlpiX3hQUWhkQzlOZ19qU3Z1SFdYRHUydGRVb2RUXzUyX2hhUkxIUENGcGxuQzIwb9IBzgFBVV95cUxPRE90UG00ODZGNk8wbElZUXlZa253VG11eVZqSTlzVGRDX1l4dFVJQ0UyNTBqM0txYTAxMVNuOXAtb19ER0REbnZWeFZhdVBYTFZyVm5IeHZLZXpMRnplSlQ2UXI5VTRyc2prZmh4MFVSOUpPZ3F4QWlJWTIyb3VzMUZNU2RVN2FpM2dxZkxscmtCUUlkMlFWZkF5YU10UUY0RXJkR3FCYVdpVjE2ZWM1dU82RlcwVGQ5di1qV1lKNTN5bGV1R0o2T2pYakswZw?oc=5",
+          "tier": 1
+        }
+      ],
+      "confirmation_count": 1,
+      "components": {
+        "credibility": 0.7,
+        "confirmation": 0.25,
+        "recency": 0.009,
+        "specificity": 0.2,
+        "relevance": 0.333
+      }
+    },
+    {
       "id": "7db9500a8b7215c8",
       "title": "FC Red Bull Salzburg bei MLS-Talent offenbar im Rennen! Auch BVB, FC Chelsea und VfB Stuttgart interessiert! - Ligaportal",
       "summary": "FC Red Bull Salzburg bei MLS-Talent offenbar im Rennen! Auch BVB, FC Chelsea und VfB Stuttgart interessiert! &nbsp;&nbsp; Ligaportal",
@@ -6542,7 +6541,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.004,
+        "recency": 0.003,
         "specificity": 0.2,
         "relevance": 0.333
       }
@@ -7233,7 +7232,7 @@
       "source_id": "yt_poehlerz",
       "tier": 4,
       "kind": "youtube",
-      "score": 3.54,
+      "score": 3.53,
       "category": "other",
       "confirmations": [
         {
@@ -7246,7 +7245,7 @@
       "components": {
         "credibility": 0.6,
         "confirmation": 0.25,
-        "recency": 0.239,
+        "recency": 0.234,
         "specificity": 0.0,
         "relevance": 0.333
       },
@@ -7262,7 +7261,7 @@
       "source_id": "bvbbuzz",
       "tier": 4,
       "kind": "rss",
-      "score": 3.52,
+      "score": 3.51,
       "category": "other",
       "confirmations": [
         {
@@ -7275,7 +7274,7 @@
       "components": {
         "credibility": 0.5,
         "confirmation": 0.25,
-        "recency": 0.139,
+        "recency": 0.136,
         "specificity": 0.2,
         "relevance": 0.667
       },
@@ -7475,7 +7474,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.059,
+        "recency": 0.058,
         "specificity": 0.2,
         "relevance": 0.0
       },
@@ -7504,7 +7503,7 @@
       "components": {
         "credibility": 0.7,
         "confirmation": 0.25,
-        "recency": 0.027,
+        "recency": 0.026,
         "specificity": 0.2,
         "relevance": 0.0
       },
@@ -8270,17 +8269,17 @@
     "raw_total": 4061,
     "clusters": 286,
     "by_tier": {
-      "1": 15,
-      "2": 167,
+      "1": 16,
+      "2": 166,
       "3": 19,
       "4": 85
     },
     "by_category": {
       "matchday": 36,
-      "other": 213,
+      "other": 212,
       "official": 5,
       "injury": 8,
-      "transfers": 17,
+      "transfers": 18,
       "background": 7
     },
     "sources_ok": 39,
@@ -8295,13 +8294,13 @@
         "id": "reddit_soccer_bvb",
         "newest_item": "2026-11-10T14:20:25+00:00",
         "days_silent": 40,
-        "fail_runs": 410
+        "fail_runs": 411
       },
       {
         "id": "reddit_bvb",
         "newest_item": "2026-11-17T10:27:46+00:00",
         "days_silent": 34,
-        "fail_runs": 362
+        "fail_runs": 363
       }
     ]
   }
