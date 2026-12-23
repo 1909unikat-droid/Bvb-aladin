@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-22T23:15:33.763886+00:00",
-  "duration_s": 59.53,
+  "fetched_at": "2026-12-23T01:14:44.485914+00:00",
+  "duration_s": 56.6,
   "sources_ok": 39,
   "sources_fail": 2,
   "stale_sources": [
@@ -13,13 +13,13 @@
       "id": "reddit_soccer_bvb",
       "newest_item": "2026-11-10T14:20:25+00:00",
       "days_silent": 42,
-      "fail_runs": 433
+      "fail_runs": 434
     },
     {
       "id": "reddit_bvb",
       "newest_item": "2026-11-17T10:27:46+00:00",
       "days_silent": 35,
-      "fail_runs": 385
+      "fail_runs": 386
     }
   ],
   "items": [
@@ -283,6 +283,20 @@
       "published": "2026-12-16T10:34:52+00:00",
       "source_id": "kicker_bvb",
       "source_name": "kicker BVB",
+      "tier": 2,
+      "credibility": 8,
+      "host": "www.kicker.de",
+      "lang": "de",
+      "kind": "rss"
+    },
+    {
+      "id": "1569b0feaba53ec7",
+      "title": "Ein Treffer vom Mittelkreis, über den sich nur der Gegner freut",
+      "summary": "Christoph Kramer erlebte im November 2014 einen rabenschwarzen Tag gegen den BVB. Das Eigentor der Nummer 23 zum 0:1-Endstand ist eines der kuriosesten der Bundesliga-Geschichte.",
+      "url": "https://www.kicker.de/ein-treffer-vom-mittelkreis-ueber-den-sich-nur-der-gegner-freut-1281430/video#omrss",
+      "published": "2026-12-22T23:01:00+00:00",
+      "source_id": "kicker_bundesliga",
+      "source_name": "kicker Bundesliga",
       "tier": 2,
       "credibility": 8,
       "host": "www.kicker.de",
