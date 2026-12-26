@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-25T21:31:24.653826+00:00",
-  "duration_s": 64.63,
-  "sources_ok": 38,
-  "sources_fail": 3,
+  "fetched_at": "2026-12-26T01:38:38.157299+00:00",
+  "duration_s": 56.81,
+  "sources_ok": 39,
+  "sources_fail": 2,
   "stale_sources": [
     {
       "id": "yt_bvb_nachrichten",
@@ -13,13 +13,13 @@
       "id": "reddit_soccer_bvb",
       "newest_item": "2026-11-10T14:20:25+00:00",
       "days_silent": 45,
-      "fail_runs": 458
+      "fail_runs": 459
     },
     {
       "id": "reddit_bvb",
       "newest_item": "2026-11-17T10:27:46+00:00",
       "days_silent": 38,
-      "fail_runs": 410
+      "fail_runs": 411
     }
   ],
   "items": [
@@ -380,6 +380,21 @@
       "image": "https://www.ruhr24.de/assets/images/45/368/45368116-bvb-stuermer-serhou-guirassy-2giY7u7cH989.jpg"
     },
     {
+      "id": "d76f5973a32d9ca5",
+      "title": "Kuriose Geschenke für den BVB: Was sich in Dortmunds geheimem Depot verbirgt",
+      "summary": "Japanische Puppen, bizarre Schuhe und ein Reiter - der BVB zeigt im Borusseum ungewöhnliche Gastgeschenke aus aller Welt. Einige haben eine verblüffende Geschichte.",
+      "url": "https://www.ruhrnachrichten.de/bvb/kuriose-bvb-geschenke-borusseum-geheimnisse-ausstellung-depot-w1290948-2002351507/",
+      "published": "2026-12-25T23:30:48+00:00",
+      "source_id": "rn_bvb",
+      "source_name": "Ruhr Nachrichten BVB",
+      "tier": 2,
+      "credibility": 8,
+      "host": "www.ruhrnachrichten.de",
+      "lang": "de",
+      "kind": "rss",
+      "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/12/25/23/630_0900_7327278_-320x160.jpg"
+    },
+    {
       "id": "fd31a0d4dc97c1da",
       "title": "BVB gegen AEK Athen: Hier gibt es noch Tickets für das Champions-League-Spiel",
       "summary": "Das BVB-Spiel gegen AEK Athen ist heiß begehrt. Die Ruhr Nachrichten ermöglichen 20 Fans, jeweils zwei der letzten Tickets zu kaufen. So funktioniert‘s.",
@@ -543,21 +558,6 @@
       "lang": "de",
       "kind": "rss",
       "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/12/20/11/630_0900_7319320_-320x160.jpg"
-    },
-    {
-      "id": "085f9774c4025686",
-      "title": "BVB-Podcast 571: Die fatalen Folgen des Dortmund-Aussetzers gegen Leipzig",
-      "summary": "Borussia Dortmund sendet mit dem 0:2 in Leipzig ein fatales Signal und verliert die Tabellenführung. RB deckt die BVB-Schwächen schonungslos auf. Unser Podcast.",
-      "url": "https://www.ruhrnachrichten.de/bvb/bvb-podcast-571-dortmund-aussetzer-leipzig-titeltauglichkeit-analyse-w1290969-2002346901/",
-      "published": "2026-12-21T16:10:18+00:00",
-      "source_id": "rn_bvb",
-      "source_name": "Ruhr Nachrichten BVB",
-      "tier": 2,
-      "credibility": 8,
-      "host": "www.ruhrnachrichten.de",
-      "lang": "de",
-      "kind": "rss",
-      "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/12/21/16/630_0900_7327600_-320x160.jpg"
     },
     {
       "id": "0caffb00dfc8c41e",
@@ -58580,6 +58580,90 @@
       "tier": 2,
       "credibility": 8,
       "host": "bsky.app",
+      "lang": "de",
+      "kind": "rss"
+    },
+    {
+      "id": "83892779c1829f8f",
+      "title": "Jude Bellingham wechselt für 103 Millionen – so viel Geld bleibt dem BVB - Watson",
+      "summary": "Jude Bellingham wechselt für 103 Millionen – so viel Geld bleibt dem BVB &nbsp;&nbsp; Watson",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ISWJvQWlxOXNBaU1fdTRJUmpHM2RSTVNvOVExckRYeFJMTUhteG1TY3JhazNUbnQ1RmhWM0NIaUFYMnE1RzVPdHNDeG9KNDdtY1pfVUEyaG5TQnZrVDZBMHF6WWtWaHkwOG9LN1ZyX0lUZlRiZnNjeVB3?oc=5",
+      "published": "2026-12-20T18:32:47+00:00",
+      "source_id": "gnews_romano",
+      "source_name": "Insider-Radar Romano",
+      "tier": 1,
+      "credibility": 7,
+      "host": "news.google.com",
+      "lang": "de",
+      "kind": "rss"
+    },
+    {
+      "id": "93f9422f9823ba90",
+      "title": "Gregor Kobel: Dortmund hofft auf Verlängerung trotz Real-Interesse - Tu Futbolero",
+      "summary": "Gregor Kobel: Dortmund hofft auf Verlängerung trotz Real-Interesse &nbsp;&nbsp; Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbGhwMzNDYlJRdnVNWHNfeUhTTHE0SURNUFlUaHdRTURCWFZSNVRPa1FTMG5Bd1RwbGZpYWNJa1NpbEloWC14LTZnUngxTGVkeWRlOUoyVnhPYnA0a3doRXlxNXFTcEdHanNDMXk3MkZrR0IwZlJXYmRyR0ZjbzNJeHVQQ1BEODVwenM4OEw5ZEw2ZXpqaG1EWnhwRUVnemw2d0FBeTR5RWY?oc=5",
+      "published": "2026-12-23T19:46:07+00:00",
+      "source_id": "gnews_romano",
+      "source_name": "Insider-Radar Romano",
+      "tier": 1,
+      "credibility": 7,
+      "host": "news.google.com",
+      "lang": "de",
+      "kind": "rss"
+    },
+    {
+      "id": "584ad3f941257ed9",
+      "title": "Schon wieder Abschied auf Zeit? Nach diesen Kriterien sucht der BVB einen neuen Verein für Kaua Prates - Tribuna.com",
+      "summary": "Schon wieder Abschied auf Zeit? Nach diesen Kriterien sucht der BVB einen neuen Verein für Kaua Prates &nbsp;&nbsp; Tribuna.com",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYVhneldCT3lXYUdCU1BiTEpRWmxVaHFPUDMxQzFvb1o0aGx1MURLVmp6MU1HVTZfanFFSjRoM3VZdTRjSTl3RThaeHpBT0lkc1haMnotSFhpWmxFNHJrMkFHaFNoTzFNMS1raDZ1bXBMUXpnNmxiQ0dfaGZLV1ZrYkptbnJxcVI4OHJaMDUxazBFTHFBc0o2cl9iY1BuOHpDV2VyUDY1emx3ajEweElHT25oTWpGbDBJN0RzZFpBSDYwR0FTUXhQd9IBzgFBVV95cUxOMmVtSERIdUZ4d0t5enNTb1hlaXRDaE5jdUtXemRXN3VfNkFoVkNYNUN5el91VlhJYU5ZQkVKMUdHVzJrN3BMb200TVgyajhoS0t1VFFrSDI3UTJQOC0wRW1Sa3BXeFh3Nk1pQTU4WERpbEVRT0w0eGw0WENZT2E4NGpKNmZ5TTVUdHJfbldWOVdaR0x1MnZFcWlsdVQ3OHVLa2pLdXdzaE1USHZENlFTTW1RT3A5SXhaaTI2d2NQa1IwSFNUaHlESkVGdEo2QQ?oc=5",
+      "published": "2026-12-21T18:46:00+00:00",
+      "source_id": "gnews_romano",
+      "source_name": "Insider-Radar Romano",
+      "tier": 1,
+      "credibility": 7,
+      "host": "news.google.com",
+      "lang": "de",
+      "kind": "rss"
+    },
+    {
+      "id": "fc623caa91102c43",
+      "title": "Borussia Dortmund soll Interesse an dem Florenz-Juwel Federico Croci zeigen – ein Wechsel wird aber schwierig - Tribuna.com",
+      "summary": "Borussia Dortmund soll Interesse an dem Florenz-Juwel Federico Croci zeigen – ein Wechsel wird aber schwierig &nbsp;&nbsp; Tribuna.com",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd2xvQzNUU1p3TmJDdHRKTU15TjRtcEUyV1o4d2Z3NU01am5Dd2M3cHJGVDZXSVFKVWNkdEdKQ0owc1BqdnY2TVJWSlpZSlQtVzcyOUhRaHZSZ0lpT19DZlFGcXVuSjY3SFhtVW50MlY4aVdFdGsxcEFzTVJxekh3UlVjMW9kN3VycXRLdTlSNGhOZjRVQ1NTQUdFMnQ3VDBEdGdhRUxpMEdyYmgtbnh4MDFvWXp4TTFNVEJhc2MyVE9oeUp4Rjc0dtIBzgFBVV95cUxPZThTNnlmVmxHb01KbVhQSHJpX1RUR3dnYXVoZ0NyN2JKVEVoRmg2YU5LTDVQQllwdU9wRWRtdkM3RDY1WmcwQW9Say1RVm9DYkZsMHhnSnNlT0t0NFNlRjZlODdCMmRRRjVVTVV4d1FHaVJEQW5IX1RTU0xIeXFqNDhocFIwcC10eXlCRVVCcGxZMk9FRlVxLVN6LW9RMlFRRWxxVDBRc3dLSk5jNHZHcUEwa0lYbmpxQjl6V3pNQzRxWkpMLW83cEpmM3ZfUQ?oc=5",
+      "published": "2026-12-21T12:39:00+00:00",
+      "source_id": "gnews_romano",
+      "source_name": "Insider-Radar Romano",
+      "tier": 1,
+      "credibility": 7,
+      "host": "news.google.com",
+      "lang": "de",
+      "kind": "rss"
+    },
+    {
+      "id": "cba8e681e54d2971",
+      "title": "Kader-Kahlschlag beim BVB? Ole Book plant Abschied von vier Profis - Tribuna.com",
+      "summary": "Kader-Kahlschlag beim BVB? Ole Book plant Abschied von vier Profis &nbsp;&nbsp; Tribuna.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbU9vQWVxNmN3cnlfNXhXM3gyVGYxdHZBcWZfYmcxdVRtYS0yQzZjMndXTVdzUFFKOFd6ejFrUnpIQW1DanhxMFBaM1lSakRZbWlJWjRmQWtEMWtkQkdMODU4bHcyZVlXTkJCZEVJSU9IMlVsd05KVUZfS2ZEdTI2THZ3TFBqRTBvVk9NdkNuSDZEWkpNSWhHRE5ZamE0WlNHaXpUV0F1QdIBrAFBVV95cUxOb1R2QXMzb09YblRoWnNib3V0QldPQ0RyMm5UNVNiNlpjMG5yS1JmYWp0VkdpYzVQNXZ1ekpnWm5mcVN6QngwbGZWVkU2TkQtaExlU29jXzcwLU1UNFZSdmZWZGFNX2pMams5RVNIbU9QRGxidHMtc01USVliZVBEY2c3NmVPZzFZT0JGSzhnRm9YLWRqVGNyY043MGhtU0RTaW1GUTk3anRMbE05?oc=5",
+      "published": "2026-12-25T08:35:00+00:00",
+      "source_id": "gnews_romano",
+      "source_name": "Insider-Radar Romano",
+      "tier": 1,
+      "credibility": 7,
+      "host": "news.google.com",
+      "lang": "de",
+      "kind": "rss"
+    },
+    {
+      "id": "1099c3779274be09",
+      "title": "\"Ein Unterschiedsspieler\": PAOK trauert um den Transfer von Giannis Konstantelias zum BVB - Tribuna.com",
+      "summary": "\"Ein Unterschiedsspieler\": PAOK trauert um den Transfer von Giannis Konstantelias zum BVB &nbsp;&nbsp; Tribuna.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb0tORWYyT1FmTWxMZlBiOWkwMUVlRWhaMld4dzk1SjBtUEUzeHFFbGJyZ2I4UEpOTlFnTHNzRURuOFdrWURKRmxsaEVab1ppZ2RydmtpOXFVY1ZsZzIzb3RjN1ZKOTVIbFVQX3hIWm9oS1UyeFZyc0xnYVgxdUNSbFBlSWJyQS1hYUZrclVQWmswMlNhVWtJdkY0dVQ2Vng2Nm04OXhuNTFocWRJVXdvQU5nQTZCUXdQelBjeXAxeVVlc21k0gHKAUFVX3lxTE5pbUlFekRkVTd3UGozSV9jSVpoaXRIeDk3MVZPOGpIbmJYQXRvRjN6TkRBNC1jZXBGcDlJQWZCYkNIclB6Y1B0VjhscllZTU05cXp4bkcyUG9qUV9waDVNRFZDaTY0aVVsUFB0eHlCRGtjRE90ZWpfNFRmdFpJMkl4d1dMY3NVUy1LRWx2Yzk1bHJnM2E4bE5JbWZ3ckFGSEltQmlEU3RieUdvLXBPYnRWRnEyYVhmUjlYblBadWRtV29NbGZhRTM3RkE?oc=5",
+      "published": "2026-12-25T06:18:00+00:00",
+      "source_id": "gnews_romano",
+      "source_name": "Insider-Radar Romano",
+      "tier": 1,
+      "credibility": 7,
+      "host": "news.google.com",
       "lang": "de",
       "kind": "rss"
     },
