@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-29T10:05:11.849754+00:00",
-  "duration_s": 61.82,
+  "fetched_at": "2026-12-29T12:18:14.033907+00:00",
+  "duration_s": 57.58,
   "sources_ok": 39,
   "sources_fail": 2,
   "stale_sources": [
@@ -13,16 +13,30 @@
       "id": "reddit_soccer_bvb",
       "newest_item": "2026-11-10T14:20:25+00:00",
       "days_silent": 48,
-      "fail_runs": 494
+      "fail_runs": 495
     },
     {
       "id": "reddit_bvb",
       "newest_item": "2026-11-17T10:27:46+00:00",
-      "days_silent": 41,
-      "fail_runs": 446
+      "days_silent": 42,
+      "fail_runs": 447
     }
   ],
   "items": [
+    {
+      "id": "ae588aee421f4e91",
+      "title": "Kaum ein Klub fährt ins Trainingslager: Wann die Bundesligisten wieder loslegen",
+      "summary": "Die 18 Bundesligisten gehen ihre Winterpause unterschiedlich an. Nur ein Team hat ein Trainingslager kommuniziert, ein anderes startet spürbar früher als der Rest.",
+      "url": "https://www.kicker.de/kaum-ein-klub-faehrt-ins-trainingslager-wann-die-bundesligisten-wieder-loslegen-1178107/artikel#omrss",
+      "published": "2026-12-29T12:12:20+00:00",
+      "source_id": "kicker_bvb",
+      "source_name": "kicker BVB",
+      "tier": 2,
+      "credibility": 8,
+      "host": "www.kicker.de",
+      "lang": "de",
+      "kind": "rss"
+    },
     {
       "id": "5e7aa74e64b3150c",
       "title": "Was Terzic in Bilbao auffällt: \"Es ist fast nie ein Handy mit dabei\"",
@@ -43,20 +57,6 @@
       "summary": "Deutschland ist eine Fußball-Nation - und manche Vereine begeistern die Massen besonders. Unter den 18 größten Zuschauer-Magneten der laufenden Saison finden sich auch sechs Klubs, die nicht einmal in der Bundesliga spielen.",
       "url": "https://www.kicker.de/zwei-zweitligisten-in-den-top-10-das-zuschauer-ranking-der-bisherigen-saison-1283962/slideshow#omrss",
       "published": "2026-12-27T22:44:47+00:00",
-      "source_id": "kicker_bvb",
-      "source_name": "kicker BVB",
-      "tier": 2,
-      "credibility": 8,
-      "host": "www.kicker.de",
-      "lang": "de",
-      "kind": "rss"
-    },
-    {
-      "id": "ae588aee421f4e91",
-      "title": "Kaum ein Klub fährt ins Trainingslager: Wann die Bundesligisten wieder loslegen",
-      "summary": "Die 18 Bundesligisten gehen ihre Winterpause unterschiedlich an. Nur ein Team hat ein Trainingslager kommuniziert, ein anderes startet spürbar früher als der Rest.",
-      "url": "https://www.kicker.de/kaum-ein-klub-faehrt-ins-trainingslager-wann-die-bundesligisten-wieder-loslegen-1178107/artikel#omrss",
-      "published": "2026-12-27T11:42:09+00:00",
       "source_id": "kicker_bvb",
       "source_name": "kicker BVB",
       "tier": 2,
@@ -248,6 +248,36 @@
       "kind": "rss"
     },
     {
+      "id": "09b3ffb57d615db3",
+      "title": "BVB: Plötzlich fällt der Name Jeremie Frimpong",
+      "summary": "Rechts hakt es beim BVB. Jeremie Frimpong könnte Abhilfe schaffen, doch ein Transfer birgt neben dem hohen Preis auch ein enormes Risiko.",
+      "url": "https://www.ruhr24.de/bvb/bvb-transfer-news-jeremie-frimpong-fc-liverpool-leihe-wechsel-gehalt-couto-dest-borussia-dortmund-94657737.html",
+      "published": "2026-12-29T11:49:21+00:00",
+      "source_id": "ruhr24_bvb",
+      "source_name": "RUHR24 BVB",
+      "tier": 2,
+      "credibility": 7,
+      "host": "www.ruhr24.de",
+      "lang": "de",
+      "kind": "rss",
+      "image": "https://www.ruhr24.de/assets/images/45/393/45393651-loest-jeremie-frimpong-das-bvb-problem-auf-der-aussenbahn-29dtXYx8H589.jpg"
+    },
+    {
+      "id": "33b97146d4052ff9",
+      "title": "Nur 45 Minuten von Dortmund: Burg-Dorf ist ein Geheimtipp im Winter",
+      "summary": "Dieser Ausflugstipp eignet sich auch im Winter – weil er Natur, Kaffeekultur und Historie miteinander verbindet. Ab dem Ruhrgebiet ist es nicht weit.",
+      "url": "https://www.ruhr24.de/nrw/freizeit-in-nrw/nur-45-minuten-von-dortmund-burg-dorf-ist-ein-geheimtipp-im-winter-94657170.html",
+      "published": "2026-12-29T10:05:00+00:00",
+      "source_id": "ruhr24_bvb",
+      "source_name": "RUHR24 BVB",
+      "tier": 2,
+      "credibility": 7,
+      "host": "www.ruhr24.de",
+      "lang": "de",
+      "kind": "rss",
+      "image": "https://www.ruhr24.de/assets/images/45/371/45371499-typisch-bergische-haeuschen-und-eine-maechtige-burganlage-schloss-burg-liegt-mitten-in-der-bergischen-mittelgebirgslandschaft-2shvbobJIZ89.jpg"
+    },
+    {
       "id": "040920bcefa0263c",
       "title": "Schockfund am Dortmunder Hafen: Polizei sucht Zeugen",
       "summary": "Eine Zeugin entdeckt eine leblose Person im Wasser. Retter kämpfen um ihr Leben.",
@@ -293,19 +323,19 @@
       "image": "https://www.ruhr24.de/assets/images/45/385/45385324-zwei-bvb-stars-haben-lothar-matthaeus-in-der-laufenden-saison-besonders-beeindruckt-2omrl8EhIY89.jpg"
     },
     {
-      "id": "5949c32ea521a146",
-      "title": "BVB-Abgang von Nico Schlotterbeck: Jetzt spricht Fabrizio Romano",
-      "summary": "Verlässt Nico Schlotterbeck den BVB im Winter? Fabrizio Romano lässt die Transfer-Tür einen Spaltbreit offen.",
-      "url": "https://www.ruhr24.de/bvb/bvb-transfer-news-nico-schlotterbeck-manchester-united-vertrag-fabrizio-romano-borussia-dortmund-94656336.html",
-      "published": "2026-12-28T12:20:00+00:00",
-      "source_id": "ruhr24_bvb",
-      "source_name": "RUHR24 BVB",
+      "id": "2ec13181b400a216",
+      "title": "BVB baut sein Trainingszentrum in Brackel aus: „Das wird eine Benchmark“",
+      "summary": "BVB-Trainingsgelände für die Frauen, eine Gesundheitswelt für 25 Millionen Euro, eine Athletikhalle und Upgrades für die Profis: Dortmund baut Trainingszentrum aus.",
+      "url": "https://www.ruhrnachrichten.de/bvb/borussia-dortmund-bvb-trainingszentrum-frauen-gesundheitswelt-w1290668-2002352099/",
+      "published": "2026-12-29T10:09:00+00:00",
+      "source_id": "rn_bvb",
+      "source_name": "Ruhr Nachrichten BVB",
       "tier": 2,
-      "credibility": 7,
-      "host": "www.ruhr24.de",
+      "credibility": 8,
+      "host": "www.ruhrnachrichten.de",
       "lang": "de",
       "kind": "rss",
-      "image": "https://www.ruhr24.de/assets/images/45/380/45380373-hat-seinen-bvb-vertrag-im-april-2026-verlaengert-nico-schlotterbeck-2rRjzm8tRQ89.jpg"
+      "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/12/27/08/630_0900_7336652_-320x160.jpg"
     },
     {
       "id": "75d5d34318e477f1",
@@ -351,21 +381,6 @@
       "lang": "de",
       "kind": "rss",
       "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/12/26/07/630_0900_7330890_-320x160.jpg"
-    },
-    {
-      "id": "2ec13181b400a216",
-      "title": "BVB baut sein Trainingszentrum in Brackel aus: „Das wird eine Benchmark“",
-      "summary": "BVB-Trainingsgelände für die Frauen, eine Gesundheitswelt für 25 Millionen Euro, eine Athletikhalle und Upgrades für die Profis: Dortmund baut Trainingszentrum aus.",
-      "url": "https://www.ruhrnachrichten.de/bvb/borussia-dortmund-bvb-trainingszentrum-frauen-gesundheitswelt-w1290668-2002352099/",
-      "published": "2026-12-28T05:00:00+00:00",
-      "source_id": "rn_bvb",
-      "source_name": "Ruhr Nachrichten BVB",
-      "tier": 2,
-      "credibility": 8,
-      "host": "www.ruhrnachrichten.de",
-      "lang": "de",
-      "kind": "rss",
-      "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/12/27/08/630_0900_7336652_-320x160.jpg"
     },
     {
       "id": "c8e77e74ab00e347",
@@ -486,6 +501,21 @@
       "lang": "de",
       "kind": "rss",
       "image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/12/22/13/630_0900_7330096_-320x160.jpg"
+    },
+    {
+      "id": "114db20b22a0c39d",
+      "title": "Verrückter Winter-Vorstoß bei Adeyemi",
+      "summary": "Könnte Karim Adeyemi den FC Barcelona im Winter schon wieder verlassen? Ein Klub würde jedenfalls nur zu gerne zuschlagen.Karim Adeyemi (24) ist beim FC Barcelona schneller angekommen als die meisten (…)",
+      "url": "https://www.fussballtransfers.com/a5453203224181099707-verrueckter-winter-vorstoss-bei-adeyemi",
+      "published": "2026-12-29T10:30:49+00:00",
+      "source_id": "fussballtransfers",
+      "source_name": "fussballtransfers.com",
+      "tier": 2,
+      "credibility": 7,
+      "host": "www.fussballtransfers.com",
+      "lang": "de",
+      "kind": "rss",
+      "image": "https://assets-de.imgfoot.com/media/cache/1200x675/karim-adeyemi-6b072b8ca3cb7.jpg"
     },
     {
       "id": "212f21ddc0b70023",
@@ -831,21 +861,6 @@
       "lang": "de",
       "kind": "rss",
       "image": "https://www.schwatzgelb.de/imager/bvb-fotos_de/storage/library/2011-2012-europa-london-bvb/960x960/TOM_3843_a12e44e3210bc53d16e237a7c4555e81.jpg"
-    },
-    {
-      "id": "264dc7384542e212",
-      "title": "“He could be the one”: Rooney identifies dream signing to spearhead Man Utd revival",
-      "summary": "Manchester United legend Wayne Rooney believes Jude Bellingham could become the driving force behind the club&#8217;s return to the top of English football, despite the England international being settled at Real Madrid. The 23-year-old has established himself as one of Europe&#8217;s leading midfielders since moving to the Spanish giants from Borussia Dortmund in 2023. However, [&#8230;] The post &#8220;He could be the one&#8221;: Rooney identifies dream signing to spearhead Man Utd revival app",
-      "url": "https://www.caughtoffside.com/2026/12/28/he-could-be-the-one-rooney-identifies-dream-signing-to-spearhead-man-utd-revival/",
-      "published": "2026-12-28T20:00:00+00:00",
-      "source_id": "caughtoffside",
-      "source_name": "CaughtOffside",
-      "tier": 4,
-      "credibility": 5,
-      "host": "www.caughtoffside.com",
-      "lang": "en",
-      "kind": "rss",
-      "image": "https://icdn.caughtoffside.com/2026/04/COS-FeaturedHero-Image-Templates-44-1.jpg"
     },
     {
       "id": "2711f1c87b2b5afb",
@@ -19667,7 +19682,8 @@
       "credibility": 8,
       "host": "bvb-kompakt.podigee.io",
       "lang": "de",
-      "kind": "podcast"
+      "kind": "podcast",
+      "image": "https://images.podigee-cdn.net/0x,s9havRWlzoqwlRkpQZfz6IlMOiu_WQLH8RAZmYfez2sY=/https://main.podigee-cdn.net/uploads/u43587/1d2809a6-ca27-4ff9-b92d-8a44152c2266.jpeg"
     },
     {
       "id": "002c860e968f81b2",
@@ -49132,10 +49148,10 @@
       "image": "https://bulinews.com/i/1280/23261.jpg"
     },
     {
-      "id": "8c017bcddaf57283",
+      "id": "f283b41c3a0bc970",
       "title": "Dortmund dealt blow as DFB confirms Anton suspension",
       "summary": "Waldemar Anton has been handed a three-match suspension following the red card he received during Borussia Dortmund’s defeat to RB Leipzig.",
-      "url": "https://bulinews.com/dortmund-dealt-blow-dfb-confirms-anton-suspension?bn_feed_preview=1797940620.1d5bb491c8a7462221f2d08c82a53d4f1163b38ac8f8d8fcd8446d0e5cfff7c7",
+      "url": "https://bulinews.com/dortmund-dealt-blow-dfb-confirms-anton-suspension",
       "published": "2026-12-22T11:57:00+00:00",
       "source_id": "bulinews_bvb",
       "source_name": "Bulinews Dortmund",
@@ -49627,6 +49643,20 @@
       "image": "https://bulinews.com/i/1280/23026.jpg"
     },
     {
+      "id": "6e96272414d6a9c7",
+      "title": "Borussia Dortmund set to recoup €25m on Yan Couto’s permanent transfer to Como",
+      "summary": "Borussia Dortmund stand to receive a total of €25m for Brazilian right-back Yan Couto, whose loan move to Como looks set to become permanent.",
+      "url": "https://www.getfootballnewsgermany.com/2026/dortmund-couto-como-permanent/",
+      "published": "2026-12-29T10:37:18+00:00",
+      "source_id": "ggfn_bvb",
+      "source_name": "Get German Football News BVB",
+      "tier": 2,
+      "credibility": 7,
+      "host": "www.getfootballnewsgermany.com",
+      "lang": "en",
+      "kind": "rss"
+    },
+    {
       "id": "918093c68690339b",
       "title": "Official | German FA hits Borussia Dortmund’s Waldemar Anton with three-match ban",
       "summary": "The DFB has handed Borussia Dortmund defensive linchpin Waldemar Anton a three-match Bundesliga suspension just days after the German international extended his contract with the club.",
@@ -49744,20 +49774,6 @@
       "summary": "Get German Football News is pleased to supply player ratings for Borussia Dortmund's home Champions League fixture against Inter Milan.",
       "url": "https://www.getfootballnewsgermany.com/2026/dortmund-inter-champions-league-26-ratings/",
       "published": "2026-12-09T22:22:00+00:00",
-      "source_id": "ggfn_bvb",
-      "source_name": "Get German Football News BVB",
-      "tier": 2,
-      "credibility": 7,
-      "host": "www.getfootballnewsgermany.com",
-      "lang": "en",
-      "kind": "rss"
-    },
-    {
-      "id": "8300b194a69c073f",
-      "title": "Eintracht Frankfurt raise asking price for Younes Ebnoutalib €45m amid Borussia Dortmund interest",
-      "summary": "Eintracht Frankfurt have reportedly raised their asking price for Younes Ebnoutalib to at least €45m as Borussia Dortmund monitor the in-form Germany international ahead of a possible summer move.",
-      "url": "https://www.getfootballnewsgermany.com/2026/frankfurt-ebnoutalib-45m/",
-      "published": "2026-12-08T12:12:00+00:00",
       "source_id": "ggfn_bvb",
       "source_name": "Get German Football News BVB",
       "tier": 2,
@@ -57897,6 +57913,21 @@
       "image": "https://img.sparknews.funkemedien.de/410623074/410623074_1769364030_v16_9_600.jpeg"
     },
     {
+      "id": "7d038cf073620e49",
+      "title": "Antrag in der Winterpause: BVB-Liebling Alexander Meyer ist verlobt",
+      "summary": "Die Bundesliga ruht, der BVB startet Anfang Januar ins Training. Ersatztorwart Alexander Meyer nutzte die spielfreie Zeit für einen Antrag.",
+      "url": "https://www.waz.de/sport/borussia-dortmund/article414053012/antrag-in-der-winterpause-bvb-liebling-alexander-meyer-ist-verlobt.html",
+      "published": "2026-12-29T11:35:54+00:00",
+      "source_id": "waz_sport",
+      "source_name": "WAZ Sport",
+      "tier": 2,
+      "credibility": 7,
+      "host": "www.waz.de",
+      "lang": "de",
+      "kind": "rss",
+      "image": "https://img.sparknews.funkemedien.de/414053525/414053525_1798543796_v16_9_600.jpeg"
+    },
+    {
       "id": "4fb7a59513c89203",
       "title": "BVB-Transferticker: Schnappt sich Dortmund einen Bundesliga-Meister mit Tempo?",
       "summary": "Bei Borussia Dortmund haben Sportdirektor Ole Book und Co. die Planung des Winter-Transferfensters eingeleitet. Der BVB-Transferticker.",
@@ -57912,21 +57943,6 @@
       "image": "https://img.sparknews.funkemedien.de/414051786/414051786_1798537268_v16_9_600.jpeg"
     },
     {
-      "id": "5eb659772cedd523",
-      "title": "BVB sucht mit Stellenanzeige neuen Stadionsprecher",
-      "summary": "Borussia Dortmund hat einen Stadionsprecher-Job ausgeschrieben. Es geht um die Heimspiele der U23.",
-      "url": "https://www.waz.de/sport/borussia-dortmund/article414045633/bvb-sucht-neuen-stadionsprecher-mit-stellenanzeige.html",
-      "published": "2026-12-28T12:38:03+00:00",
-      "source_id": "waz_sport",
-      "source_name": "WAZ Sport",
-      "tier": 2,
-      "credibility": 7,
-      "host": "www.waz.de",
-      "lang": "de",
-      "kind": "rss",
-      "image": "https://img.sparknews.funkemedien.de/414045498/414045498_1798461264_v16_9_600.jpeg"
-    },
-    {
       "id": "18359d518303b864",
       "title": "„Revierderby? Wir sehen uns als Westfalen“ – Ricken und Baumann im Interview",
       "summary": "Schalke gegen den BVB, mehr an Fußball geht nicht im Ruhrgebiet. S04-Sportboss Frank Baumann und BVB-Gegenüber Lars Ricken sprechen über das Derby im exklusiven Doppel-Interview.",
@@ -57940,6 +57956,21 @@
       "lang": "de",
       "kind": "rss",
       "image": "https://img.sparknews.funkemedien.de/413855766/413855766_1796380386_v16_9_600.jpeg"
+    },
+    {
+      "id": "5eb659772cedd523",
+      "title": "BVB sucht mit Stellenanzeige neuen Stadionsprecher",
+      "summary": "Borussia Dortmund hat einen Stadionsprecher-Job ausgeschrieben. Es geht um die Heimspiele der U23.",
+      "url": "https://www.waz.de/sport/borussia-dortmund/article414045633/bvb-sucht-neuen-stadionsprecher-mit-stellenanzeige.html",
+      "published": "2026-12-28T12:38:03+00:00",
+      "source_id": "waz_sport",
+      "source_name": "WAZ Sport",
+      "tier": 2,
+      "credibility": 7,
+      "host": "www.waz.de",
+      "lang": "de",
+      "kind": "rss",
+      "image": "https://img.sparknews.funkemedien.de/414045498/414045498_1798461264_v16_9_600.jpeg"
     },
     {
       "id": "346f6f6dcdbfe259",
@@ -58610,6 +58641,20 @@
       "kind": "rss"
     },
     {
+      "id": "dd4cc172568a6838",
+      "title": "Scouts live vor Ort: Auch Bayern fordert BVB im Poker um Amin Chiakha heraus - Tribuna.com",
+      "summary": "Scouts live vor Ort: Auch Bayern fordert BVB im Poker um Amin Chiakha heraus &nbsp;&nbsp; Tribuna.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYmNVd1gtUGtPVzFENjBEV3phaklJMGY1cUh6dk9lTC13c2NGRjBpMjNJT2R1SzFNY0Z4SmVhM1JnZFlxb1cwTlF1bmlaSzhvYm1fbWhXMGFIa3VpUjA3ZV9sUGV0Z3NlNnZBS2N4R0xVSWZuajZNY05CVGVfaDJETFZLNXlBUG9ieVd3WHpNeTVCd19mMGlhQ2daU2hqRGlvVEVvbmdNTzRidmh1WkJ0cVllNzZIQdIBuwFBVV95cUxQN2IyeFczSHZ2SThObzUzUU0yUFdwMUtWZmZGZGFsaW1WaHZ3QmtlaUFzNXg2Z2NxeEJVbnd2elJ2b0pmOVdjVjRMclZJZVhzLTAybUlzYUlBMDVpZzdxVVo4WDVKbVZzcHA4Zy1abzF4Yk4xd1drOXdnbTRaSDBjQmFQMmJqVXdmSW42dmNqSDAxNjBYZ29FVGU2VHVwZVI0LTRJSzljRml0Y0o4Qm4xR2ExMnB2b1JUOUxz?oc=5",
+      "published": "2026-12-26T08:13:00+00:00",
+      "source_id": "gnews_romano",
+      "source_name": "Insider-Radar Romano",
+      "tier": 1,
+      "credibility": 7,
+      "host": "news.google.com",
+      "lang": "de",
+      "kind": "rss"
+    },
+    {
       "id": "93e8f449e16b377c",
       "title": "\"Seit Jahren ist er einer der besten Torhüter Europas\": Darum wählt Matthäus Gregor Kobel in seine Hinrunden-Elf - Tribuna.com",
       "summary": "\"Seit Jahren ist er einer der besten Torhüter Europas\": Darum wählt Matthäus Gregor Kobel in seine Hinrunden-Elf &nbsp;&nbsp; Tribuna.com",
@@ -58643,20 +58688,6 @@
       "summary": "Bittere BVB-Prognose: Insider bremsen Euphorie um Hoffnungsträger &nbsp;&nbsp; fussballdaten.de",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYkMxTzJ1Z0hkVmRENUpyaUtRR0h4dHFaLWFqLUFZWUZWOS1EblN0Y2pLZXFKODhvdmU1QmRxNU5TVF9SVHo4Tks3UkpZQndUU1pQUE55a2FuU2lhNlMwYzBMaUUzRlFEUkx0MkpkVVRkdEthbFNOOHU2MHRSQkhRQ2VfNTFEUlk3XzdDcnpaVjE2MmN1NDNsWXF6N2g1QQ?oc=5",
       "published": "2026-12-25T19:30:00+00:00",
-      "source_id": "gnews_berger",
-      "source_name": "Insider-Radar Berger",
-      "tier": 1,
-      "credibility": 7,
-      "host": "news.google.com",
-      "lang": "de",
-      "kind": "rss"
-    },
-    {
-      "id": "f114ca4f16baa479",
-      "title": "Krisen-Klub an Ex-BVB-Boss Kehl dran! Richtet er den gefallenen Giganten wieder auf? - DerWesten",
-      "summary": "Krisen-Klub an Ex-BVB-Boss Kehl dran! Richtet er den gefallenen Giganten wieder auf? &nbsp;&nbsp; DerWesten",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbHlra2tlSk9HX2lpc3J1dmZ6ZHlFZm4yYllfWEhTdEJmY0pHUlM4YW80ZjJ2VjU4c0R2TVhLY3lralFOeDVyaU1icGVfaktCSUhBaVNiNTVERlN2Q1lGc1BpdUVFMm5ZQVNteWRxYjNvT2ZUNDZ6WlZ5QlVVb0F3U1IzZzdSMjNXNE1Od1RQbmppcGtNb2ZjTWNBeXVIdw?oc=5",
-      "published": "2026-12-22T10:30:42+00:00",
       "source_id": "gnews_berger",
       "source_name": "Insider-Radar Berger",
       "tier": 1,
